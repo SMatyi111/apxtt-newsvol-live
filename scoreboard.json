@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T22:45:29Z",
+ "generated_utc": "2026-11-29T23:24:03Z",
  "log_start_utc": "2026-10-19T00:00:00Z",
  "first_formal_read_utc": "2026-12-14T00:00:00Z",
  "pairs": [
@@ -17,7 +17,7 @@
   "forecasts": true,
   "realized": true
  },
- "forecast_hours": 709,
+ "forecast_hours": 710,
  "late_hours": 0,
  "hours_without_receipt": 1,
  "status": "live",
@@ -64,7 +64,7 @@
   },
   "sh20": {
    "mse_log": 0.4647791995526651,
-   "qlike": 2.8229919865105115,
+   "qlike": 2.822991986510511,
    "mae_pips": 9.851879513776709,
    "hit25": 0.3170731707317073
   }
@@ -105,7 +105,7 @@
    },
    "atr": {
     "mse_log": 0.30377013231932865,
-    "qlike": 0.8089139731182524,
+    "qlike": 0.8089139731182523,
     "mae_pips": 4.761454618985721,
     "hit25": 0.33951497860199714
    },
@@ -213,7 +213,7 @@
    "hours": 697,
    "mean_range_pips": 11.679684351784893,
    "model": {
-    "mse_log": 0.14672839834511742,
+    "mse_log": 0.1467283983451174,
     "qlike": 0.3728166393178103,
     "mae_pips": 3.4648197133423246,
     "hit25": 0.5078909612625538
@@ -279,6 +279,55 @@
  "pass_rule": "PASS if, over scored hours 2026-10-19 00:00 .. 2026-12-13 23:00 UTC, the model's pooled MSE-log is lower than the best free baseline's and the pooled Diebold-Mariano HAC t (lag 24) > 1.96; FAIL if not lower; else INDETERMINATE (needs >= 600 scored hours)",
  "last_forecasts": [
   {
+   "target_hour_utc": "2026-11-30T00:00:00Z",
+   "events": [],
+   "on_time": true,
+   "pairs": {
+    "EURUSD": {
+     "model": 6.399,
+     "atr": 7.721,
+     "sh20": 9.269,
+     "actual": null
+    },
+    "GBPUSD": {
+     "model": 7.772,
+     "atr": 9.579,
+     "sh20": 9.121,
+     "actual": null
+    },
+    "USDJPY": {
+     "model": 13.544,
+     "atr": 7.534,
+     "sh20": 19.352,
+     "actual": null
+    },
+    "USDCHF": {
+     "model": 6.045,
+     "atr": 8.571,
+     "sh20": 9.352,
+     "actual": null
+    },
+    "AUDUSD": {
+     "model": 8.956,
+     "atr": 8.094,
+     "sh20": 12.919,
+     "actual": null
+    },
+    "USDCAD": {
+     "model": 8.43,
+     "atr": 10.759,
+     "sh20": 9.23,
+     "actual": null
+    },
+    "NZDUSD": {
+     "model": 8.083,
+     "atr": 6.753,
+     "sh20": 8.59,
+     "actual": null
+    }
+   }
+  },
+  {
    "target_hour_utc": "2026-11-29T23:00:00Z",
    "events": [],
    "on_time": true,
@@ -336,43 +385,43 @@
      "model": 6.106,
      "atr": 7.683,
      "sh20": 6.434,
-     "actual": null
+     "actual": 9.4
     },
     "GBPUSD": {
      "model": 8.717,
      "atr": 9.487,
      "sh20": 8.851,
-     "actual": null
+     "actual": 5.0
     },
     "USDJPY": {
      "model": 6.529,
      "atr": 7.383,
      "sh20": 8.523,
-     "actual": null
+     "actual": 10.4
     },
     "USDCHF": {
      "model": 9.816,
      "atr": 8.807,
      "sh20": 12.492,
-     "actual": null
+     "actual": 6.4
     },
     "AUDUSD": {
      "model": 7.232,
      "atr": 7.679,
      "sh20": 7.794,
-     "actual": null
+     "actual": 15.2
     },
     "USDCAD": {
      "model": 8.185,
      "atr": 10.47,
      "sh20": 10.258,
-     "actual": null
+     "actual": 14.3
     },
     "NZDUSD": {
      "model": 7.977,
      "atr": 6.425,
      "sh20": 8.954,
-     "actual": null
+     "actual": 12.5
     }
    }
   },
@@ -1402,55 +1451,6 @@
      "atr": 4.793,
      "sh20": 9.063,
      "actual": 42.1
-    }
-   }
-  },
-  {
-   "target_hour_utc": "2026-11-27T00:00:00Z",
-   "events": [],
-   "on_time": true,
-   "pairs": {
-    "EURUSD": {
-     "model": 5.923,
-     "atr": 6.99,
-     "sh20": 9.348,
-     "actual": 9.3
-    },
-    "GBPUSD": {
-     "model": 7.946,
-     "atr": 8.801,
-     "sh20": 8.985,
-     "actual": 14.3
-    },
-    "USDJPY": {
-     "model": 12.822,
-     "atr": 8.147,
-     "sh20": 19.784,
-     "actual": 10.2
-    },
-    "USDCHF": {
-     "model": 9.627,
-     "atr": 7.877,
-     "sh20": 9.72,
-     "actual": 4.9
-    },
-    "AUDUSD": {
-     "model": 7.638,
-     "atr": 6.652,
-     "sh20": 12.886,
-     "actual": 7.8
-    },
-    "USDCAD": {
-     "model": 7.218,
-     "atr": 8.477,
-     "sh20": 9.062,
-     "actual": 11.3
-    },
-    "NZDUSD": {
-     "model": 6.282,
-     "atr": 4.918,
-     "sh20": 8.482,
-     "actual": 8.0
     }
    }
   }
