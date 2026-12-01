@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T18:23:32Z",
+ "generated_utc": "2026-12-01T18:45:31Z",
  "log_start_utc": "2026-10-19T00:00:00Z",
  "first_formal_read_utc": "2026-12-14T00:00:00Z",
  "pairs": [
@@ -258,7 +258,7 @@
  "dm_pooled_mse_log": {
   "atr": {
    "mean_diff": 0.09907893012362708,
-   "hac_t_lag24": 10.916674601386237,
+   "hac_t_lag24": 10.916674601386239,
    "n_hours": 744
   },
   "sh20": {
