@@ -12,6 +12,9 @@ ATR(14) on the hourly chart and the 20-day average range of the same hour.
   committed **before the first scored hour** in [PREREGISTRATION.md](PREREGISTRATION.md) (tag `prereg-v1`).
   Results are published whatever they show.
 - **Log start: Monday 2026-10-19 00:00 UTC. First formal read: 2026-12-14** (8 weeks).
+- **First formal read, 2026-12-14: [READ_2026-12-14.md](READ_2026-12-14.md).** Live log (primary test): **PASS**
+  (940 hours, MSE ratio 0.821, HAC t 3.32). Sealed week replay (one-shot confirmation): **INDETERMINATE**, labelled
+  UNDERPOWERED (121 hours, ratio 0.808, t 1.64). Reported separately, never pooled.
 
 ## Frozen model
 | file | SHA-256 |

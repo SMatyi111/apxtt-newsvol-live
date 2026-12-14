@@ -1,0 +1,1764 @@
+2026-12-14T03:49:30Z   HTTP 503 on AUDJPY/2026/09/07/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T03:49:30Z   HTTP 503 on AUDNZD/2026/09/07/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T03:49:45Z   HTTP 503 on AUDCHF/2026/09/07/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T03:49:45Z   HTTP 503 on AUDCAD/2026/09/07/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T03:49:45Z   HTTP 503 on AUDJPY/2026/09/07/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T03:49:45Z   HTTP 503 on AUDNZD/2026/09/07/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T03:54:55Z   HTTP 503 on NZDCAD/2026/09/07/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T03:54:57Z   HTTP 503 on GBPNZD/2026/09/07/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T03:54:58Z   HTTP 503 on NZDCAD/2026/09/07/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T03:55:07Z   HTTP 503 on GBPNZD/2026/09/07/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T03:55:08Z   HTTP 503 on NZDCAD/2026/09/07/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T03:55:19Z   HTTP 503 on GBPUSD/2026/09/08/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T03:55:31Z   HTTP 503 on GBPNZD/2026/09/07/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T03:55:31Z   HTTP 503 on NZDCAD/2026/09/07/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T03:55:32Z   HTTP 503 on GBPUSD/2026/09/08/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T03:55:40Z   HTTP 503 on GBPJPY/2026/09/09/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T03:55:54Z   HTTP 503 on GBPUSD/2026/09/08/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T03:55:54Z   HTTP 503 on GBPJPY/2026/09/09/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T03:56:04Z   HTTP 503 on GBPJPY/2026/09/09/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T03:56:14Z   HTTP 503 on GBPUSD/2026/09/08/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T03:56:26Z   HTTP 503 on NZDCAD/2026/09/07/BID_candles_min_1.bi5; waiting 60 s
+2026-12-14T03:56:26Z   HTTP 503 on GBPNZD/2026/09/07/BID_candles_min_1.bi5; waiting 60 s
+2026-12-14T03:56:26Z   HTTP 503 on GBPJPY/2026/09/09/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T03:57:03Z   HTTP 503 on GBPUSD/2026/09/08/BID_candles_min_1.bi5; waiting 60 s
+2026-12-14T03:57:07Z   HTTP 503 on GBPJPY/2026/09/09/BID_candles_min_1.bi5; waiting 60 s
+2026-12-14T03:57:51Z   HTTP 503 on NZDCHF/2026/09/07/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T03:57:51Z   HTTP 503 on NZDJPY/2026/09/07/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T03:57:54Z   HTTP 503 on NZDCHF/2026/09/07/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T03:57:54Z   HTTP 503 on NZDJPY/2026/09/07/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T03:58:06Z   HTTP 503 on NZDCHF/2026/09/07/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T03:58:06Z   HTTP 503 on NZDJPY/2026/09/07/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T03:59:58Z forecast 1/123: fetch failed (GBPNZD/2026/09/07/BID_candles_min_1.bi5: TimeoutError('The read operation timed out')); retry in 60 s
+2026-12-14T04:02:32Z forecast 1/123 logged (requests so far 130)
+2026-12-14T04:02:32Z forecast 2/123 logged (requests so far 130)
+2026-12-14T04:04:31Z   HTTP 503 on GBPJPY/2026/09/11/21h_ticks.bi5; waiting 3 s
+2026-12-14T04:04:31Z   HTTP 503 on GBPNZD/2026/09/11/21h_ticks.bi5; waiting 3 s
+2026-12-14T04:04:31Z   HTTP 503 on GBPUSD/2026/09/11/21h_ticks.bi5; waiting 3 s
+2026-12-14T04:04:31Z   HTTP 503 on NZDCAD/2026/09/11/21h_ticks.bi5; waiting 3 s
+2026-12-14T04:04:34Z   HTTP 503 on GBPJPY/2026/09/11/21h_ticks.bi5; waiting 10 s
+2026-12-14T04:04:34Z   HTTP 503 on GBPNZD/2026/09/11/21h_ticks.bi5; waiting 10 s
+2026-12-14T04:04:34Z   HTTP 503 on NZDCAD/2026/09/11/21h_ticks.bi5; waiting 10 s
+2026-12-14T04:04:34Z   HTTP 503 on GBPUSD/2026/09/11/21h_ticks.bi5; waiting 10 s
+2026-12-14T04:05:17Z   HTTP 503 on NZDCHF/2026/09/11/21h_ticks.bi5; waiting 3 s
+2026-12-14T04:05:17Z   HTTP 503 on NZDJPY/2026/09/11/21h_ticks.bi5; waiting 3 s
+2026-12-14T04:05:43Z   HTTP 503 on NZDJPY/2026/09/11/21h_ticks.bi5; waiting 10 s
+2026-12-14T04:05:43Z   HTTP 503 on NZDCHF/2026/09/11/21h_ticks.bi5; waiting 10 s
+2026-12-14T04:05:43Z   HTTP 503 on GBPJPY/2026/09/11/21h_ticks.bi5; waiting 40 s
+2026-12-14T04:05:43Z   HTTP 503 on GBPUSD/2026/09/11/21h_ticks.bi5; waiting 40 s
+2026-12-14T04:05:53Z   HTTP 503 on NZDJPY/2026/09/11/21h_ticks.bi5; waiting 20 s
+2026-12-14T04:06:10Z   HTTP 503 on NZDCHF/2026/09/11/21h_ticks.bi5; waiting 20 s
+2026-12-14T04:07:28Z forecast 3/123 logged (requests so far 187)
+2026-12-14T04:10:56Z forecast 4/123 logged (requests so far 236)
+2026-12-14T04:12:25Z   HTTP 503 on GBPCHF/2026/09/11/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T04:12:25Z   HTTP 503 on GBPCAD/2026/09/11/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T04:12:27Z   HTTP 503 on GBPJPY/2026/09/11/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T04:12:28Z   HTTP 503 on GBPCHF/2026/09/11/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T04:12:28Z   HTTP 503 on GBPCAD/2026/09/11/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T04:12:31Z   HTTP 503 on GBPJPY/2026/09/11/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T04:12:38Z   HTTP 503 on GBPCAD/2026/09/11/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T04:12:58Z   HTTP 503 on GBPCAD/2026/09/11/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T04:12:59Z   HTTP 503 on GBPCHF/2026/09/11/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T04:12:59Z   HTTP 503 on GBPJPY/2026/09/11/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T04:12:59Z   HTTP 503 on GBPUSD/2026/09/11/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T04:13:19Z   HTTP 503 on GBPCHF/2026/09/11/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T04:13:19Z   HTTP 503 on GBPJPY/2026/09/11/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T04:13:47Z   HTTP 503 on GBPUSD/2026/09/11/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T04:13:59Z   HTTP 503 on GBPJPY/2026/09/11/BID_candles_min_1.bi5; waiting 60 s
+2026-12-14T04:14:30Z   HTTP 503 on GBPUSD/2026/09/11/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T04:14:35Z   HTTP 503 on NZDCAD/2026/09/11/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T04:15:17Z forecast 5/123: fetch failed (GBPCAD/2026/09/11/BID_candles_min_1.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T04:17:05Z forecast 5/123 logged (requests so far 271)
+2026-12-14T04:17:32Z   HTTP 503 on EURAUD/2026/09/12/00h_ticks.bi5; waiting 3 s
+2026-12-14T04:17:32Z   HTTP 503 on EURCAD/2026/09/12/00h_ticks.bi5; waiting 3 s
+2026-12-14T04:17:32Z   HTTP 503 on EURCHF/2026/09/12/00h_ticks.bi5; waiting 3 s
+2026-12-14T04:17:34Z   HTTP 503 on EURGBP/2026/09/12/00h_ticks.bi5; waiting 3 s
+2026-12-14T04:17:35Z   HTTP 503 on EURCAD/2026/09/12/00h_ticks.bi5; waiting 10 s
+2026-12-14T04:17:35Z   HTTP 503 on EURCHF/2026/09/12/00h_ticks.bi5; waiting 10 s
+2026-12-14T04:19:01Z   HTTP 503 on GBPUSD/2026/09/12/00h_ticks.bi5; waiting 3 s
+2026-12-14T04:19:44Z forecast 6/123 logged (requests so far 313)
+2026-12-14T04:19:52Z   HTTP 503 on AUDNZD/2026/09/12/01h_ticks.bi5; waiting 3 s
+2026-12-14T04:19:52Z   HTTP 503 on AUDCHF/2026/09/12/01h_ticks.bi5; waiting 3 s
+2026-12-14T04:19:55Z   HTTP 503 on AUDCHF/2026/09/12/01h_ticks.bi5; waiting 10 s
+2026-12-14T04:19:56Z   HTTP 503 on AUDCAD/2026/09/12/01h_ticks.bi5; waiting 3 s
+2026-12-14T04:19:56Z   HTTP 503 on AUDJPY/2026/09/12/01h_ticks.bi5; waiting 3 s
+2026-12-14T04:19:56Z   HTTP 503 on AUDNZD/2026/09/12/01h_ticks.bi5; waiting 10 s
+2026-12-14T04:19:59Z   HTTP 503 on AUDJPY/2026/09/12/01h_ticks.bi5; waiting 10 s
+2026-12-14T04:19:59Z   HTTP 503 on AUDCAD/2026/09/12/01h_ticks.bi5; waiting 10 s
+2026-12-14T04:20:05Z   HTTP 503 on AUDCHF/2026/09/12/01h_ticks.bi5; waiting 20 s
+2026-12-14T04:20:06Z   HTTP 503 on AUDNZD/2026/09/12/01h_ticks.bi5; waiting 20 s
+2026-12-14T04:20:15Z   HTTP 503 on AUDJPY/2026/09/12/01h_ticks.bi5; waiting 20 s
+2026-12-14T04:20:30Z   HTTP 503 on AUDCHF/2026/09/12/01h_ticks.bi5; waiting 40 s
+2026-12-14T04:20:32Z   HTTP 503 on AUDNZD/2026/09/12/01h_ticks.bi5; waiting 40 s
+2026-12-14T04:20:32Z   HTTP 503 on AUDUSD/2026/09/12/01h_ticks.bi5; waiting 3 s
+2026-12-14T04:20:35Z   HTTP 503 on AUDUSD/2026/09/12/01h_ticks.bi5; waiting 10 s
+2026-12-14T04:20:35Z   HTTP 503 on AUDJPY/2026/09/12/01h_ticks.bi5; waiting 40 s
+2026-12-14T04:21:10Z   HTTP 503 on AUDCHF/2026/09/12/01h_ticks.bi5; waiting 60 s
+2026-12-14T04:21:12Z   HTTP 503 on AUDNZD/2026/09/12/01h_ticks.bi5; waiting 60 s
+2026-12-14T04:21:30Z   HTTP 503 on AUDUSD/2026/09/12/01h_ticks.bi5; waiting 40 s
+2026-12-14T04:22:10Z   HTTP 503 on AUDUSD/2026/09/12/01h_ticks.bi5; waiting 60 s
+2026-12-14T04:22:28Z   HTTP 503 on CADCHF/2026/09/12/01h_ticks.bi5; waiting 3 s
+2026-12-14T04:22:31Z   HTTP 503 on CADCHF/2026/09/12/01h_ticks.bi5; waiting 10 s
+2026-12-14T04:22:43Z   HTTP 503 on CADCHF/2026/09/12/01h_ticks.bi5; waiting 20 s
+2026-12-14T04:23:28Z forecast 7/123: fetch failed (AUDCHF/2026/09/12/01h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T04:27:55Z   HTTP 503 on USDJPY/2026/09/12/01h_ticks.bi5; waiting 10 s
+2026-12-14T04:29:52Z   HTTP 503 on USDJPY/2026/09/12/01h_ticks.bi5; waiting 60 s
+2026-12-14T04:30:54Z forecast 7/123 logged (requests so far 368)
+2026-12-14T04:34:32Z forecast 8/123 logged (requests so far 415)
+2026-12-14T04:37:07Z forecast 9/123 logged (requests so far 453)
+2026-12-14T04:37:18Z   HTTP 503 on AUDCAD/2026/09/12/04h_ticks.bi5; waiting 3 s
+2026-12-14T04:37:18Z   HTTP 503 on AUDCHF/2026/09/12/04h_ticks.bi5; waiting 3 s
+2026-12-14T04:37:21Z   HTTP 503 on AUDCAD/2026/09/12/04h_ticks.bi5; waiting 10 s
+2026-12-14T04:37:21Z   HTTP 503 on AUDCHF/2026/09/12/04h_ticks.bi5; waiting 10 s
+2026-12-14T04:37:31Z   HTTP 503 on AUDCAD/2026/09/12/04h_ticks.bi5; waiting 20 s
+2026-12-14T04:38:30Z   HTTP 503 on AUDJPY/2026/09/12/04h_ticks.bi5; waiting 20 s
+2026-12-14T04:38:30Z   HTTP 503 on AUDNZD/2026/09/12/04h_ticks.bi5; waiting 20 s
+2026-12-14T04:38:30Z   HTTP 503 on AUDCHF/2026/09/12/04h_ticks.bi5; waiting 40 s
+2026-12-14T04:38:57Z   HTTP 503 on AUDNZD/2026/09/12/04h_ticks.bi5; waiting 40 s
+2026-12-14T04:42:31Z   HTTP 503 on USDCHF/2026/09/12/04h_ticks.bi5; waiting 3 s
+2026-12-14T04:42:31Z   HTTP 503 on NZDCHF/2026/09/12/04h_ticks.bi5; waiting 20 s
+2026-12-14T04:42:34Z   HTTP 503 on USDCHF/2026/09/12/04h_ticks.bi5; waiting 10 s
+2026-12-14T04:42:35Z   HTTP 503 on USDJPY/2026/09/12/04h_ticks.bi5; waiting 3 s
+2026-12-14T04:42:38Z   HTTP 503 on USDJPY/2026/09/12/04h_ticks.bi5; waiting 10 s
+2026-12-14T04:43:50Z forecast 10/123 logged (requests so far 522)
+2026-12-14T04:44:25Z   HTTP 503 on AUDUSD/2026/09/12/05h_ticks.bi5; waiting 3 s
+2026-12-14T04:44:25Z   HTTP 503 on AUDCAD/2026/09/12/05h_ticks.bi5; waiting 10 s
+2026-12-14T04:44:25Z   HTTP 503 on AUDNZD/2026/09/12/05h_ticks.bi5; waiting 10 s
+2026-12-14T04:44:25Z   HTTP 503 on AUDCHF/2026/09/12/05h_ticks.bi5; waiting 10 s
+2026-12-14T04:44:28Z   HTTP 503 on AUDUSD/2026/09/12/05h_ticks.bi5; waiting 10 s
+2026-12-14T04:44:38Z   HTTP 503 on AUDUSD/2026/09/12/05h_ticks.bi5; waiting 20 s
+2026-12-14T04:44:48Z   HTTP 503 on AUDCHF/2026/09/12/05h_ticks.bi5; waiting 20 s
+2026-12-14T04:44:48Z   HTTP 503 on AUDCAD/2026/09/12/05h_ticks.bi5; waiting 20 s
+2026-12-14T04:44:48Z   HTTP 503 on AUDNZD/2026/09/12/05h_ticks.bi5; waiting 20 s
+2026-12-14T04:45:08Z   HTTP 503 on AUDNZD/2026/09/12/05h_ticks.bi5; waiting 40 s
+2026-12-14T04:45:08Z   HTTP 503 on AUDCHF/2026/09/12/05h_ticks.bi5; waiting 40 s
+2026-12-14T04:45:08Z   HTTP 503 on AUDCAD/2026/09/12/05h_ticks.bi5; waiting 40 s
+2026-12-14T04:45:22Z   HTTP 503 on AUDUSD/2026/09/12/05h_ticks.bi5; waiting 40 s
+2026-12-14T04:45:48Z   HTTP 503 on AUDCAD/2026/09/12/05h_ticks.bi5; waiting 60 s
+2026-12-14T04:45:57Z   HTTP 503 on AUDNZD/2026/09/12/05h_ticks.bi5; waiting 60 s
+2026-12-14T04:45:57Z   HTTP 503 on AUDCHF/2026/09/12/05h_ticks.bi5; waiting 60 s
+2026-12-14T04:46:26Z   HTTP 503 on CADCHF/2026/09/12/05h_ticks.bi5; waiting 3 s
+2026-12-14T04:46:29Z   HTTP 503 on CADCHF/2026/09/12/05h_ticks.bi5; waiting 10 s
+2026-12-14T04:46:58Z   HTTP 503 on CHFJPY/2026/09/12/05h_ticks.bi5; waiting 3 s
+2026-12-14T04:46:58Z   HTTP 503 on CADJPY/2026/09/12/05h_ticks.bi5; waiting 3 s
+2026-12-14T04:46:59Z   HTTP 503 on EURAUD/2026/09/12/05h_ticks.bi5; waiting 3 s
+2026-12-14T04:47:01Z   HTTP 503 on CADJPY/2026/09/12/05h_ticks.bi5; waiting 10 s
+2026-12-14T04:47:01Z   HTTP 503 on CHFJPY/2026/09/12/05h_ticks.bi5; waiting 10 s
+2026-12-14T04:47:02Z   HTTP 503 on EURAUD/2026/09/12/05h_ticks.bi5; waiting 10 s
+2026-12-14T04:48:01Z forecast 11/123: fetch failed (AUDCAD/2026/09/12/05h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T04:51:59Z forecast 11/123 logged (requests so far 560)
+2026-12-14T04:52:29Z   HTTP 503 on AUDNZD/2026/09/12/06h_ticks.bi5; waiting 10 s
+2026-12-14T04:52:34Z   HTTP 503 on CADCHF/2026/09/12/06h_ticks.bi5; waiting 3 s
+2026-12-14T04:52:34Z   HTTP 503 on CADJPY/2026/09/12/06h_ticks.bi5; waiting 3 s
+2026-12-14T04:52:34Z   HTTP 503 on AUDUSD/2026/09/12/06h_ticks.bi5; waiting 3 s
+2026-12-14T04:52:37Z   HTTP 503 on CADCHF/2026/09/12/06h_ticks.bi5; waiting 10 s
+2026-12-14T04:52:37Z   HTTP 503 on CADJPY/2026/09/12/06h_ticks.bi5; waiting 10 s
+2026-12-14T04:52:37Z   HTTP 503 on AUDUSD/2026/09/12/06h_ticks.bi5; waiting 10 s
+2026-12-14T04:52:59Z   HTTP 503 on CADCHF/2026/09/12/06h_ticks.bi5; waiting 20 s
+2026-12-14T04:53:05Z   HTTP 503 on EURAUD/2026/09/12/06h_ticks.bi5; waiting 3 s
+2026-12-14T04:53:55Z   HTTP 503 on EURCAD/2026/09/12/06h_ticks.bi5; waiting 10 s
+2026-12-14T04:53:55Z   HTTP 503 on EURAUD/2026/09/12/06h_ticks.bi5; waiting 20 s
+2026-12-14T04:54:03Z   HTTP 503 on CHFJPY/2026/09/12/06h_ticks.bi5; waiting 20 s
+2026-12-14T04:54:05Z   HTTP 503 on EURCAD/2026/09/12/06h_ticks.bi5; waiting 20 s
+2026-12-14T04:54:14Z   HTTP 503 on CADCHF/2026/09/12/06h_ticks.bi5; waiting 60 s
+2026-12-14T04:54:25Z   HTTP 503 on EURCAD/2026/09/12/06h_ticks.bi5; waiting 40 s
+2026-12-14T04:54:26Z   HTTP 503 on CHFJPY/2026/09/12/06h_ticks.bi5; waiting 40 s
+2026-12-14T04:54:27Z   HTTP 503 on EURCHF/2026/09/12/06h_ticks.bi5; waiting 3 s
+2026-12-14T04:57:28Z forecast 12/123 logged (requests so far 624)
+2026-12-14T05:00:04Z   HTTP 503 on NZDCAD/2026/09/12/07h_ticks.bi5; waiting 10 s
+2026-12-14T05:00:05Z   HTTP 503 on GBPNZD/2026/09/12/07h_ticks.bi5; waiting 10 s
+2026-12-14T05:00:19Z   HTTP 503 on GBPUSD/2026/09/12/07h_ticks.bi5; waiting 10 s
+2026-12-14T05:00:19Z   HTTP 503 on NZDJPY/2026/09/12/07h_ticks.bi5; waiting 3 s
+2026-12-14T05:00:19Z   HTTP 503 on NZDCAD/2026/09/12/07h_ticks.bi5; waiting 20 s
+2026-12-14T05:00:19Z   HTTP 503 on GBPNZD/2026/09/12/07h_ticks.bi5; waiting 20 s
+2026-12-14T05:00:22Z   HTTP 503 on NZDJPY/2026/09/12/07h_ticks.bi5; waiting 10 s
+2026-12-14T05:00:29Z   HTTP 503 on GBPUSD/2026/09/12/07h_ticks.bi5; waiting 20 s
+2026-12-14T05:00:39Z   HTTP 503 on GBPNZD/2026/09/12/07h_ticks.bi5; waiting 40 s
+2026-12-14T05:00:50Z   HTTP 503 on NZDCAD/2026/09/12/07h_ticks.bi5; waiting 40 s
+2026-12-14T05:00:50Z   HTTP 503 on NZDUSD/2026/09/12/07h_ticks.bi5; waiting 3 s
+2026-12-14T05:00:50Z   HTTP 503 on GBPUSD/2026/09/12/07h_ticks.bi5; waiting 40 s
+2026-12-14T05:00:53Z   HTTP 503 on NZDUSD/2026/09/12/07h_ticks.bi5; waiting 10 s
+2026-12-14T05:01:23Z   HTTP 503 on GBPNZD/2026/09/12/07h_ticks.bi5; waiting 60 s
+2026-12-14T05:01:30Z   HTTP 503 on NZDCAD/2026/09/12/07h_ticks.bi5; waiting 60 s
+2026-12-14T05:01:30Z   HTTP 503 on GBPUSD/2026/09/12/07h_ticks.bi5; waiting 60 s
+2026-12-14T05:01:48Z   HTTP 503 on NZDUSD/2026/09/12/07h_ticks.bi5; waiting 40 s
+2026-12-14T05:02:35Z   HTTP 503 on USDCAD/2026/09/12/07h_ticks.bi5; waiting 3 s
+2026-12-14T05:02:49Z   HTTP 503 on NZDUSD/2026/09/12/07h_ticks.bi5; waiting 60 s
+2026-12-14T05:03:57Z forecast 13/123: fetch failed (GBPNZD/2026/09/12/07h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T05:05:59Z forecast 13/123 logged (requests so far 666)
+2026-12-14T05:07:46Z   HTTP 503 on GBPAUD/2026/09/12/08h_ticks.bi5; waiting 3 s
+2026-12-14T05:08:22Z   HTTP 503 on GBPNZD/2026/09/12/08h_ticks.bi5; waiting 3 s
+2026-12-14T05:08:25Z   HTTP 503 on GBPNZD/2026/09/12/08h_ticks.bi5; waiting 10 s
+2026-12-14T05:08:40Z   HTTP 503 on GBPNZD/2026/09/12/08h_ticks.bi5; waiting 20 s
+2026-12-14T05:08:40Z   HTTP 503 on GBPJPY/2026/09/12/08h_ticks.bi5; waiting 10 s
+2026-12-14T05:09:14Z   HTTP 503 on GBPJPY/2026/09/12/08h_ticks.bi5; waiting 20 s
+2026-12-14T05:09:14Z   HTTP 503 on GBPNZD/2026/09/12/08h_ticks.bi5; waiting 40 s
+2026-12-14T05:09:14Z   HTTP 503 on GBPCHF/2026/09/12/08h_ticks.bi5; waiting 20 s
+2026-12-14T05:09:31Z   HTTP 503 on GBPUSD/2026/09/12/08h_ticks.bi5; waiting 20 s
+2026-12-14T05:09:34Z   HTTP 503 on GBPCHF/2026/09/12/08h_ticks.bi5; waiting 40 s
+2026-12-14T05:09:34Z   HTTP 503 on GBPJPY/2026/09/12/08h_ticks.bi5; waiting 40 s
+2026-12-14T05:09:57Z   HTTP 503 on GBPUSD/2026/09/12/08h_ticks.bi5; waiting 40 s
+2026-12-14T05:09:59Z   HTTP 503 on GBPNZD/2026/09/12/08h_ticks.bi5; waiting 60 s
+2026-12-14T05:10:23Z   HTTP 503 on GBPCHF/2026/09/12/08h_ticks.bi5; waiting 60 s
+2026-12-14T05:10:23Z   HTTP 503 on GBPJPY/2026/09/12/08h_ticks.bi5; waiting 60 s
+2026-12-14T05:11:44Z forecast 14/123: fetch failed (GBPCHF/2026/09/12/08h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T05:13:17Z forecast 14/123 logged (requests so far 698)
+2026-12-14T05:15:53Z   HTTP 503 on NZDJPY/2026/09/12/09h_ticks.bi5; waiting 3 s
+2026-12-14T05:15:55Z   HTTP 503 on NZDUSD/2026/09/12/09h_ticks.bi5; waiting 3 s
+2026-12-14T05:15:56Z   HTTP 503 on NZDJPY/2026/09/12/09h_ticks.bi5; waiting 10 s
+2026-12-14T05:15:57Z   HTTP 503 on USDCAD/2026/09/12/09h_ticks.bi5; waiting 3 s
+2026-12-14T05:15:58Z   HTTP 503 on NZDUSD/2026/09/12/09h_ticks.bi5; waiting 10 s
+2026-12-14T05:16:13Z   HTTP 503 on USDJPY/2026/09/12/09h_ticks.bi5; waiting 3 s
+2026-12-14T05:16:17Z   HTTP 503 on USDJPY/2026/09/12/09h_ticks.bi5; waiting 10 s
+2026-12-14T05:16:31Z   HTTP 503 on USDCHF/2026/09/12/09h_ticks.bi5; waiting 10 s
+2026-12-14T05:17:12Z   HTTP 503 on USDJPY/2026/09/12/09h_ticks.bi5; waiting 40 s
+2026-12-14T05:18:02Z   HTTP 503 on USDJPY/2026/09/12/09h_ticks.bi5; waiting 60 s
+2026-12-14T05:19:02Z forecast 15/123 logged (requests so far 755)
+2026-12-14T05:19:11Z forecast 16/123 logged (requests so far 783)
+2026-12-14T05:22:01Z forecast 17/123 logged (requests so far 824)
+2026-12-14T05:24:01Z   HTTP 503 on GBPJPY/2026/09/12/12h_ticks.bi5; waiting 10 s
+2026-12-14T05:24:40Z   HTTP 503 on NZDJPY/2026/09/12/12h_ticks.bi5; waiting 10 s
+2026-12-14T05:25:00Z   HTTP 503 on NZDJPY/2026/09/12/12h_ticks.bi5; waiting 20 s
+2026-12-14T05:25:08Z   HTTP 503 on USDJPY/2026/09/12/12h_ticks.bi5; waiting 10 s
+2026-12-14T05:26:08Z   HTTP 503 on USDJPY/2026/09/12/12h_ticks.bi5; waiting 40 s
+2026-12-14T05:27:48Z forecast 18/123 logged (requests so far 872)
+2026-12-14T05:30:00Z forecast 19/123 logged (requests so far 911)
+2026-12-14T05:31:15Z   HTTP 503 on GBPNZD/2026/09/12/14h_ticks.bi5; waiting 3 s
+2026-12-14T05:31:16Z   HTTP 503 on GBPJPY/2026/09/12/14h_ticks.bi5; waiting 3 s
+2026-12-14T05:31:18Z   HTTP 503 on GBPNZD/2026/09/12/14h_ticks.bi5; waiting 10 s
+2026-12-14T05:31:19Z   HTTP 503 on GBPJPY/2026/09/12/14h_ticks.bi5; waiting 10 s
+2026-12-14T05:31:20Z   HTTP 503 on GBPUSD/2026/09/12/14h_ticks.bi5; waiting 3 s
+2026-12-14T05:33:32Z   HTTP 503 on USDJPY/2026/09/12/14h_ticks.bi5; waiting 20 s
+2026-12-14T05:33:52Z   HTTP 503 on USDJPY/2026/09/12/14h_ticks.bi5; waiting 40 s
+2026-12-14T05:34:37Z   HTTP 503 on USDJPY/2026/09/12/14h_ticks.bi5; waiting 60 s
+2026-12-14T05:35:58Z forecast 20/123: fetch failed (USDJPY/2026/09/12/14h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T05:37:30Z forecast 20/123 logged (requests so far 953)
+2026-12-14T05:40:42Z   HTTP 503 on USDCAD/2026/09/12/15h_ticks.bi5; waiting 10 s
+2026-12-14T05:41:08Z forecast 21/123 logged (requests so far 1004)
+2026-12-14T05:41:11Z   HTTP 503 on AUDJPY/2026/09/12/16h_ticks.bi5; waiting 3 s
+2026-12-14T05:41:11Z   HTTP 503 on AUDCAD/2026/09/12/16h_ticks.bi5; waiting 3 s
+2026-12-14T05:41:11Z   HTTP 503 on AUDCHF/2026/09/12/16h_ticks.bi5; waiting 3 s
+2026-12-14T05:41:11Z   HTTP 503 on AUDNZD/2026/09/12/16h_ticks.bi5; waiting 3 s
+2026-12-14T05:41:14Z   HTTP 503 on AUDCAD/2026/09/12/16h_ticks.bi5; waiting 10 s
+2026-12-14T05:41:14Z   HTTP 503 on AUDJPY/2026/09/12/16h_ticks.bi5; waiting 10 s
+2026-12-14T05:41:14Z   HTTP 503 on AUDCHF/2026/09/12/16h_ticks.bi5; waiting 10 s
+2026-12-14T05:41:14Z   HTTP 503 on AUDNZD/2026/09/12/16h_ticks.bi5; waiting 10 s
+2026-12-14T05:41:28Z   HTTP 503 on AUDCAD/2026/09/12/16h_ticks.bi5; waiting 20 s
+2026-12-14T05:41:28Z   HTTP 503 on AUDNZD/2026/09/12/16h_ticks.bi5; waiting 20 s
+2026-12-14T05:41:28Z   HTTP 503 on AUDCHF/2026/09/12/16h_ticks.bi5; waiting 20 s
+2026-12-14T05:41:48Z   HTTP 503 on AUDNZD/2026/09/12/16h_ticks.bi5; waiting 40 s
+2026-12-14T05:41:48Z   HTTP 503 on AUDCAD/2026/09/12/16h_ticks.bi5; waiting 40 s
+2026-12-14T05:42:05Z   HTTP 503 on AUDCHF/2026/09/12/16h_ticks.bi5; waiting 40 s
+2026-12-14T05:42:09Z   HTTP 503 on AUDJPY/2026/09/12/16h_ticks.bi5; waiting 40 s
+2026-12-14T05:42:43Z   HTTP 503 on AUDNZD/2026/09/12/16h_ticks.bi5; waiting 60 s
+2026-12-14T05:42:44Z   HTTP 503 on AUDCAD/2026/09/12/16h_ticks.bi5; waiting 60 s
+2026-12-14T05:42:45Z   HTTP 503 on AUDCHF/2026/09/12/16h_ticks.bi5; waiting 60 s
+2026-12-14T05:42:49Z   HTTP 503 on AUDJPY/2026/09/12/16h_ticks.bi5; waiting 60 s
+2026-12-14T05:44:33Z forecast 22/123: fetch failed (AUDCHF/2026/09/12/16h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T05:48:21Z forecast 22/123 logged (requests so far 1050)
+2026-12-14T05:48:45Z   HTTP 503 on AUDNZD/2026/09/12/17h_ticks.bi5; waiting 10 s
+2026-12-14T05:48:45Z   HTTP 503 on AUDCAD/2026/09/12/17h_ticks.bi5; waiting 10 s
+2026-12-14T05:48:55Z   HTTP 503 on AUDNZD/2026/09/12/17h_ticks.bi5; waiting 20 s
+2026-12-14T05:48:55Z   HTTP 503 on AUDCAD/2026/09/12/17h_ticks.bi5; waiting 20 s
+2026-12-14T05:49:09Z   HTTP 503 on AUDUSD/2026/09/12/17h_ticks.bi5; waiting 3 s
+2026-12-14T05:49:09Z   HTTP 503 on CADCHF/2026/09/12/17h_ticks.bi5; waiting 3 s
+2026-12-14T05:49:12Z   HTTP 503 on CADCHF/2026/09/12/17h_ticks.bi5; waiting 10 s
+2026-12-14T05:49:12Z   HTTP 503 on AUDUSD/2026/09/12/17h_ticks.bi5; waiting 10 s
+2026-12-14T05:49:16Z   HTTP 503 on AUDNZD/2026/09/12/17h_ticks.bi5; waiting 40 s
+2026-12-14T05:49:16Z   HTTP 503 on AUDCAD/2026/09/12/17h_ticks.bi5; waiting 40 s
+2026-12-14T05:49:22Z   HTTP 503 on AUDUSD/2026/09/12/17h_ticks.bi5; waiting 20 s
+2026-12-14T05:49:42Z   HTTP 503 on AUDUSD/2026/09/12/17h_ticks.bi5; waiting 40 s
+2026-12-14T05:50:12Z   HTTP 503 on AUDNZD/2026/09/12/17h_ticks.bi5; waiting 60 s
+2026-12-14T05:50:12Z   HTTP 503 on CADCHF/2026/09/12/17h_ticks.bi5; waiting 40 s
+2026-12-14T05:50:35Z   HTTP 503 on CADJPY/2026/09/12/17h_ticks.bi5; waiting 3 s
+2026-12-14T05:52:08Z forecast 23/123: fetch failed (AUDCAD/2026/09/12/17h_ticks.bi5: TimeoutError('The read operation timed out')); retry in 60 s
+2026-12-14T05:53:39Z forecast 23/123 logged (requests so far 1057)
+2026-12-14T05:56:24Z   HTTP 503 on USDCAD/2026/09/12/18h_ticks.bi5; waiting 3 s
+2026-12-14T05:56:27Z   HTTP 503 on USDCAD/2026/09/12/18h_ticks.bi5; waiting 10 s
+2026-12-14T05:56:41Z   HTTP 503 on NZDUSD/2026/09/12/18h_ticks.bi5; waiting 10 s
+2026-12-14T05:56:47Z   HTTP 503 on USDCAD/2026/09/12/18h_ticks.bi5; waiting 20 s
+2026-12-14T05:58:14Z   HTTP 503 on USDCAD/2026/09/12/18h_ticks.bi5; waiting 60 s
+2026-12-14T05:59:21Z forecast 24/123: fetch failed (USDCAD/2026/09/12/18h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T06:00:50Z forecast 24/123 logged (requests so far 1103)
+2026-12-14T06:04:36Z forecast 25/123 logged (requests so far 1154)
+2026-12-14T06:05:26Z   HTTP 503 on CADJPY/2026/09/12/20h_ticks.bi5; waiting 10 s
+2026-12-14T06:05:27Z   HTTP 503 on AUDUSD/2026/09/12/20h_ticks.bi5; waiting 10 s
+2026-12-14T06:05:28Z   HTTP 503 on CADCHF/2026/09/12/20h_ticks.bi5; waiting 10 s
+2026-12-14T06:05:41Z   HTTP 503 on EURAUD/2026/09/12/20h_ticks.bi5; waiting 3 s
+2026-12-14T06:05:41Z   HTTP 503 on AUDUSD/2026/09/12/20h_ticks.bi5; waiting 20 s
+2026-12-14T06:05:41Z   HTTP 503 on CADCHF/2026/09/12/20h_ticks.bi5; waiting 20 s
+2026-12-14T06:05:50Z   HTTP 503 on CADJPY/2026/09/12/20h_ticks.bi5; waiting 20 s
+2026-12-14T06:05:50Z   HTTP 503 on EURAUD/2026/09/12/20h_ticks.bi5; waiting 10 s
+2026-12-14T06:06:06Z   HTTP 503 on EURAUD/2026/09/12/20h_ticks.bi5; waiting 20 s
+2026-12-14T06:06:06Z   HTTP 503 on AUDUSD/2026/09/12/20h_ticks.bi5; waiting 40 s
+2026-12-14T06:06:07Z   HTTP 503 on CADCHF/2026/09/12/20h_ticks.bi5; waiting 40 s
+2026-12-14T06:06:31Z   HTTP 503 on EURAUD/2026/09/12/20h_ticks.bi5; waiting 40 s
+2026-12-14T06:07:03Z   HTTP 503 on AUDUSD/2026/09/12/20h_ticks.bi5; waiting 60 s
+2026-12-14T06:07:03Z   HTTP 503 on EURCHF/2026/09/12/20h_ticks.bi5; waiting 3 s
+2026-12-14T06:07:03Z   HTTP 503 on CADCHF/2026/09/12/20h_ticks.bi5; waiting 60 s
+2026-12-14T06:07:06Z   HTTP 503 on EURCHF/2026/09/12/20h_ticks.bi5; waiting 10 s
+2026-12-14T06:07:24Z   HTTP 503 on EURAUD/2026/09/12/20h_ticks.bi5; waiting 60 s
+2026-12-14T06:07:24Z   HTTP 503 on EURCHF/2026/09/12/20h_ticks.bi5; waiting 20 s
+2026-12-14T06:09:55Z forecast 26/123 logged (requests so far 1217)
+2026-12-14T06:13:07Z   HTTP 503 on USDCHF/2026/09/12/21h_ticks.bi5; waiting 10 s
+2026-12-14T06:14:59Z   HTTP 503 on USDCHF/2026/09/12/21h_ticks.bi5; waiting 60 s
+2026-12-14T06:16:01Z forecast 27/123 logged (requests so far 1266)
+2026-12-14T06:19:05Z forecast 28/123 logged (requests so far 1307)
+2026-12-14T06:21:00Z   HTTP 503 on GBPNZD/2026/09/12/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T06:21:03Z   HTTP 503 on GBPNZD/2026/09/12/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T06:21:05Z   HTTP 503 on GBPCHF/2026/09/12/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T06:21:13Z   HTTP 503 on GBPNZD/2026/09/12/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T06:21:14Z   HTTP 503 on GBPJPY/2026/09/12/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T06:21:29Z   HTTP 503 on GBPCHF/2026/09/12/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T06:21:30Z   HTTP 503 on GBPJPY/2026/09/12/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T06:21:33Z   HTTP 503 on GBPNZD/2026/09/12/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T06:21:51Z   HTTP 503 on GBPUSD/2026/09/12/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T06:22:14Z   HTTP 503 on GBPNZD/2026/09/12/BID_candles_min_1.bi5; waiting 60 s
+2026-12-14T06:22:45Z   HTTP 503 on GBPCHF/2026/09/12/BID_candles_min_1.bi5; waiting 60 s
+2026-12-14T06:22:46Z   HTTP 503 on GBPUSD/2026/09/12/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T06:23:24Z   HTTP 503 on NZDCAD/2026/09/12/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T06:23:26Z   HTTP 503 on GBPUSD/2026/09/12/BID_candles_min_1.bi5; waiting 60 s
+2026-12-14T06:23:37Z   HTTP 503 on NZDCAD/2026/09/12/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T06:23:41Z   HTTP 503 on NZDCHF/2026/09/12/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T06:23:48Z   HTTP 503 on NZDCHF/2026/09/12/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T06:24:16Z   HTTP 503 on NZDJPY/2026/09/12/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T06:24:19Z   HTTP 503 on NZDJPY/2026/09/12/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T06:26:23Z forecast 29/123: fetch failed (GBPCHF/2026/09/12/BID_candles_min_1.bi5: TimeoutError('The read operation timed out')); retry in 60 s
+2026-12-14T06:28:39Z forecast 29/123 logged (requests so far 1349)
+2026-12-14T06:30:03Z   HTTP 503 on GBPAUD/2026/09/13/00h_ticks.bi5; waiting 3 s
+2026-12-14T06:30:16Z   HTTP 503 on EURNZD/2026/09/13/00h_ticks.bi5; waiting 10 s
+2026-12-14T06:30:24Z   HTTP 503 on EURUSD/2026/09/13/00h_ticks.bi5; waiting 10 s
+2026-12-14T06:30:38Z   HTTP 503 on EURUSD/2026/09/13/00h_ticks.bi5; waiting 20 s
+2026-12-14T06:30:46Z   HTTP 503 on EURNZD/2026/09/13/00h_ticks.bi5; waiting 20 s
+2026-12-14T06:30:51Z   HTTP 503 on GBPAUD/2026/09/13/00h_ticks.bi5; waiting 20 s
+2026-12-14T06:30:59Z   HTTP 503 on EURUSD/2026/09/13/00h_ticks.bi5; waiting 40 s
+2026-12-14T06:31:14Z   HTTP 503 on EURNZD/2026/09/13/00h_ticks.bi5; waiting 40 s
+2026-12-14T06:31:24Z   HTTP 503 on EURAUD/2026/09/13/00h_ticks.bi5; waiting 40 s
+2026-12-14T06:31:24Z   HTTP 503 on GBPAUD/2026/09/13/00h_ticks.bi5; waiting 40 s
+2026-12-14T06:31:55Z   HTTP 503 on EURNZD/2026/09/13/00h_ticks.bi5; waiting 60 s
+2026-12-14T06:32:05Z   HTTP 503 on EURAUD/2026/09/13/00h_ticks.bi5; waiting 60 s
+2026-12-14T06:32:22Z   HTTP 503 on GBPAUD/2026/09/13/00h_ticks.bi5; waiting 60 s
+2026-12-14T06:33:37Z forecast 30/123: fetch failed (EURUSD/2026/09/13/00h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T06:35:39Z forecast 30/123 logged (requests so far 1396)
+2026-12-14T06:36:39Z   HTTP 503 on EURNZD/2026/09/13/01h_ticks.bi5; waiting 3 s
+2026-12-14T06:36:42Z   HTTP 503 on EURNZD/2026/09/13/01h_ticks.bi5; waiting 10 s
+2026-12-14T06:36:44Z   HTTP 503 on EURUSD/2026/09/13/01h_ticks.bi5; waiting 3 s
+2026-12-14T06:36:45Z   HTTP 503 on EURCHF/2026/09/13/01h_ticks.bi5; waiting 10 s
+2026-12-14T06:36:48Z   HTTP 503 on EURUSD/2026/09/13/01h_ticks.bi5; waiting 10 s
+2026-12-14T06:36:55Z   HTTP 503 on EURCHF/2026/09/13/01h_ticks.bi5; waiting 20 s
+2026-12-14T06:37:15Z   HTTP 503 on EURCHF/2026/09/13/01h_ticks.bi5; waiting 40 s
+2026-12-14T06:37:16Z   HTTP 503 on EURJPY/2026/09/13/01h_ticks.bi5; waiting 10 s
+2026-12-14T06:37:27Z   HTTP 503 on GBPJPY/2026/09/13/01h_ticks.bi5; waiting 3 s
+2026-12-14T06:37:45Z   HTTP 503 on GBPNZD/2026/09/13/01h_ticks.bi5; waiting 3 s
+2026-12-14T06:37:45Z   HTTP 503 on GBPUSD/2026/09/13/01h_ticks.bi5; waiting 3 s
+2026-12-14T06:37:59Z   HTTP 503 on EURCHF/2026/09/13/01h_ticks.bi5; waiting 60 s
+2026-12-14T06:38:23Z   HTTP 503 on GBPNZD/2026/09/13/01h_ticks.bi5; waiting 20 s
+2026-12-14T06:38:36Z   HTTP 503 on NZDCAD/2026/09/13/01h_ticks.bi5; waiting 10 s
+2026-12-14T06:38:43Z   HTTP 503 on GBPNZD/2026/09/13/01h_ticks.bi5; waiting 40 s
+2026-12-14T06:38:47Z   HTTP 503 on NZDCAD/2026/09/13/01h_ticks.bi5; waiting 20 s
+2026-12-14T06:38:51Z   HTTP 503 on GBPJPY/2026/09/13/01h_ticks.bi5; waiting 40 s
+2026-12-14T06:39:05Z   HTTP 503 on NZDCHF/2026/09/13/01h_ticks.bi5; waiting 3 s
+2026-12-14T06:39:07Z   HTTP 503 on NZDCAD/2026/09/13/01h_ticks.bi5; waiting 40 s
+2026-12-14T06:39:08Z   HTTP 503 on NZDCHF/2026/09/13/01h_ticks.bi5; waiting 10 s
+2026-12-14T06:39:31Z   HTTP 503 on GBPJPY/2026/09/13/01h_ticks.bi5; waiting 60 s
+2026-12-14T06:39:53Z   HTTP 503 on NZDCAD/2026/09/13/01h_ticks.bi5; waiting 60 s
+2026-12-14T06:40:56Z forecast 31/123: fetch failed (EURCHF/2026/09/13/01h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T06:42:59Z forecast 31/123 logged (requests so far 1425)
+2026-12-14T06:46:14Z forecast 32/123 logged (requests so far 1470)
+2026-12-14T06:46:53Z   HTTP 503 on USDJPY/2026/09/13/03h_ticks.bi5; waiting 3 s
+2026-12-14T06:46:56Z   HTTP 503 on USDCAD/2026/09/13/03h_ticks.bi5; waiting 3 s
+2026-12-14T06:46:56Z   HTTP 503 on USDCHF/2026/09/13/03h_ticks.bi5; waiting 3 s
+2026-12-14T06:46:56Z   HTTP 503 on USDJPY/2026/09/13/03h_ticks.bi5; waiting 10 s
+2026-12-14T06:46:59Z   HTTP 503 on USDCAD/2026/09/13/03h_ticks.bi5; waiting 10 s
+2026-12-14T06:47:18Z   HTTP 503 on USDJPY/2026/09/13/03h_ticks.bi5; waiting 20 s
+2026-12-14T06:47:18Z   HTTP 503 on USDCAD/2026/09/13/03h_ticks.bi5; waiting 20 s
+2026-12-14T06:47:38Z   HTTP 503 on USDJPY/2026/09/13/03h_ticks.bi5; waiting 40 s
+2026-12-14T06:47:38Z   HTTP 503 on USDCAD/2026/09/13/03h_ticks.bi5; waiting 40 s
+2026-12-14T06:48:20Z   HTTP 503 on USDJPY/2026/09/13/03h_ticks.bi5; waiting 60 s
+2026-12-14T06:48:20Z   HTTP 503 on USDCAD/2026/09/13/03h_ticks.bi5; waiting 60 s
+2026-12-14T06:49:41Z forecast 33/123: fetch failed (USDCAD/2026/09/13/03h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T06:51:14Z forecast 33/123 logged (requests so far 1498)
+2026-12-14T06:54:27Z forecast 34/123 logged (requests so far 1541)
+2026-12-14T06:54:27Z   HTTP 503 on AUDCAD/2026/09/13/05h_ticks.bi5; waiting 3 s
+2026-12-14T06:54:27Z   HTTP 503 on AUDCHF/2026/09/13/05h_ticks.bi5; waiting 3 s
+2026-12-14T06:54:31Z   HTTP 503 on AUDCAD/2026/09/13/05h_ticks.bi5; waiting 10 s
+2026-12-14T06:54:44Z   HTTP 503 on AUDNZD/2026/09/13/05h_ticks.bi5; waiting 3 s
+2026-12-14T06:54:44Z   HTTP 503 on AUDJPY/2026/09/13/05h_ticks.bi5; waiting 3 s
+2026-12-14T06:54:44Z   HTTP 503 on AUDCHF/2026/09/13/05h_ticks.bi5; waiting 10 s
+2026-12-14T06:54:44Z   HTTP 503 on AUDCAD/2026/09/13/05h_ticks.bi5; waiting 20 s
+2026-12-14T06:54:47Z   HTTP 503 on AUDNZD/2026/09/13/05h_ticks.bi5; waiting 10 s
+2026-12-14T06:54:47Z   HTTP 503 on AUDJPY/2026/09/13/05h_ticks.bi5; waiting 10 s
+2026-12-14T06:55:07Z   HTTP 503 on AUDCAD/2026/09/13/05h_ticks.bi5; waiting 40 s
+2026-12-14T06:55:17Z   HTTP 503 on AUDNZD/2026/09/13/05h_ticks.bi5; waiting 20 s
+2026-12-14T06:55:17Z   HTTP 503 on AUDJPY/2026/09/13/05h_ticks.bi5; waiting 20 s
+2026-12-14T06:55:38Z   HTTP 503 on AUDJPY/2026/09/13/05h_ticks.bi5; waiting 40 s
+2026-12-14T06:55:38Z   HTTP 503 on AUDNZD/2026/09/13/05h_ticks.bi5; waiting 40 s
+2026-12-14T06:55:53Z   HTTP 503 on AUDCAD/2026/09/13/05h_ticks.bi5; waiting 60 s
+2026-12-14T06:55:56Z   HTTP 503 on CADCHF/2026/09/13/05h_ticks.bi5; waiting 3 s
+2026-12-14T06:55:59Z   HTTP 503 on CADCHF/2026/09/13/05h_ticks.bi5; waiting 10 s
+2026-12-14T06:56:21Z   HTTP 503 on CADCHF/2026/09/13/05h_ticks.bi5; waiting 20 s
+2026-12-14T06:56:21Z   HTTP 503 on AUDJPY/2026/09/13/05h_ticks.bi5; waiting 60 s
+2026-12-14T06:56:40Z   HTTP 503 on AUDNZD/2026/09/13/05h_ticks.bi5; waiting 60 s
+2026-12-14T06:58:14Z forecast 35/123: fetch failed (AUDJPY/2026/09/13/05h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T07:02:02Z forecast 35/123 logged (requests so far 1587)
+2026-12-14T07:02:02Z   HTTP 503 on AUDCHF/2026/09/13/06h_ticks.bi5; waiting 3 s
+2026-12-14T07:02:02Z   HTTP 503 on AUDCAD/2026/09/13/06h_ticks.bi5; waiting 3 s
+2026-12-14T07:02:02Z   HTTP 503 on AUDJPY/2026/09/13/06h_ticks.bi5; waiting 3 s
+2026-12-14T07:02:02Z   HTTP 503 on AUDNZD/2026/09/13/06h_ticks.bi5; waiting 3 s
+2026-12-14T07:02:24Z   HTTP 503 on AUDUSD/2026/09/13/06h_ticks.bi5; waiting 3 s
+2026-12-14T07:02:40Z   HTTP 503 on AUDJPY/2026/09/13/06h_ticks.bi5; waiting 20 s
+2026-12-14T07:03:02Z   HTTP 503 on AUDUSD/2026/09/13/06h_ticks.bi5; waiting 20 s
+2026-12-14T07:03:28Z   HTTP 503 on CADJPY/2026/09/13/06h_ticks.bi5; waiting 20 s
+2026-12-14T07:03:32Z   HTTP 503 on AUDUSD/2026/09/13/06h_ticks.bi5; waiting 40 s
+2026-12-14T07:03:32Z   HTTP 503 on CADCHF/2026/09/13/06h_ticks.bi5; waiting 20 s
+2026-12-14T07:03:56Z   HTTP 503 on CADJPY/2026/09/13/06h_ticks.bi5; waiting 40 s
+2026-12-14T07:03:57Z   HTTP 503 on CADCHF/2026/09/13/06h_ticks.bi5; waiting 40 s
+2026-12-14T07:03:57Z   HTTP 503 on AUDJPY/2026/09/13/06h_ticks.bi5; waiting 60 s
+2026-12-14T07:04:14Z   HTTP 503 on AUDUSD/2026/09/13/06h_ticks.bi5; waiting 60 s
+2026-12-14T07:04:40Z   HTTP 503 on CADJPY/2026/09/13/06h_ticks.bi5; waiting 60 s
+2026-12-14T07:04:40Z   HTTP 503 on CADCHF/2026/09/13/06h_ticks.bi5; waiting 60 s
+2026-12-14T07:06:01Z forecast 36/123: fetch failed (AUDJPY/2026/09/13/06h_ticks.bi5: URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))); retry in 60 s
+2026-12-14T07:09:43Z forecast 36/123 logged (requests so far 1628)
+2026-12-14T07:10:11Z   HTTP 503 on CHFJPY/2026/09/13/07h_ticks.bi5; waiting 3 s
+2026-12-14T07:10:14Z   HTTP 503 on CHFJPY/2026/09/13/07h_ticks.bi5; waiting 10 s
+2026-12-14T07:10:30Z   HTTP 503 on CHFJPY/2026/09/13/07h_ticks.bi5; waiting 20 s
+2026-12-14T07:10:31Z   HTTP 503 on AUDUSD/2026/09/13/07h_ticks.bi5; waiting 10 s
+2026-12-14T07:10:31Z   HTTP 503 on CADCHF/2026/09/13/07h_ticks.bi5; waiting 10 s
+2026-12-14T07:10:43Z   HTTP 503 on CADJPY/2026/09/13/07h_ticks.bi5; waiting 10 s
+2026-12-14T07:10:43Z   HTTP 503 on AUDUSD/2026/09/13/07h_ticks.bi5; waiting 20 s
+2026-12-14T07:10:46Z   HTTP 503 on CADCHF/2026/09/13/07h_ticks.bi5; waiting 20 s
+2026-12-14T07:10:50Z   HTTP 503 on CHFJPY/2026/09/13/07h_ticks.bi5; waiting 40 s
+2026-12-14T07:10:53Z   HTTP 503 on CADJPY/2026/09/13/07h_ticks.bi5; waiting 20 s
+2026-12-14T07:11:12Z   HTTP 503 on AUDUSD/2026/09/13/07h_ticks.bi5; waiting 40 s
+2026-12-14T07:11:12Z   HTTP 503 on CADCHF/2026/09/13/07h_ticks.bi5; waiting 40 s
+2026-12-14T07:11:13Z   HTTP 503 on CADJPY/2026/09/13/07h_ticks.bi5; waiting 40 s
+2026-12-14T07:11:44Z   HTTP 503 on CHFJPY/2026/09/13/07h_ticks.bi5; waiting 60 s
+2026-12-14T07:12:12Z   HTTP 503 on EURAUD/2026/09/13/07h_ticks.bi5; waiting 3 s
+2026-12-14T07:12:12Z   HTTP 503 on AUDUSD/2026/09/13/07h_ticks.bi5; waiting 60 s
+2026-12-14T07:12:15Z   HTTP 503 on EURAUD/2026/09/13/07h_ticks.bi5; waiting 10 s
+2026-12-14T07:12:32Z   HTTP 503 on EURAUD/2026/09/13/07h_ticks.bi5; waiting 20 s
+2026-12-14T07:12:49Z   HTTP 503 on EURCAD/2026/09/13/07h_ticks.bi5; waiting 3 s
+2026-12-14T07:12:52Z   HTTP 503 on EURCAD/2026/09/13/07h_ticks.bi5; waiting 10 s
+2026-12-14T07:13:16Z   HTTP 503 on EURAUD/2026/09/13/07h_ticks.bi5; waiting 40 s
+2026-12-14T07:13:16Z   HTTP 503 on EURCAD/2026/09/13/07h_ticks.bi5; waiting 20 s
+2026-12-14T07:14:52Z forecast 37/123: fetch failed (CADCHF/2026/09/13/07h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T07:17:18Z   HTTP 503 on NZDCAD/2026/09/13/07h_ticks.bi5; waiting 10 s
+2026-12-14T07:17:24Z   HTTP 503 on NZDUSD/2026/09/13/07h_ticks.bi5; waiting 3 s
+2026-12-14T07:17:27Z   HTTP 503 on NZDUSD/2026/09/13/07h_ticks.bi5; waiting 10 s
+2026-12-14T07:17:45Z   HTTP 503 on USDCHF/2026/09/13/07h_ticks.bi5; waiting 3 s
+2026-12-14T07:17:48Z   HTTP 503 on NZDUSD/2026/09/13/07h_ticks.bi5; waiting 20 s
+2026-12-14T07:17:48Z   HTTP 503 on USDCHF/2026/09/13/07h_ticks.bi5; waiting 10 s
+2026-12-14T07:18:59Z forecast 37/123 logged (requests so far 1673)
+2026-12-14T07:19:22Z   HTTP 503 on EURAUD/2026/09/13/08h_ticks.bi5; waiting 3 s
+2026-12-14T07:19:22Z   HTTP 503 on EURCAD/2026/09/13/08h_ticks.bi5; waiting 3 s
+2026-12-14T07:19:22Z   HTTP 503 on EURCHF/2026/09/13/08h_ticks.bi5; waiting 3 s
+2026-12-14T07:19:23Z   HTTP 503 on EURGBP/2026/09/13/08h_ticks.bi5; waiting 3 s
+2026-12-14T07:19:25Z   HTTP 503 on EURAUD/2026/09/13/08h_ticks.bi5; waiting 10 s
+2026-12-14T07:19:25Z   HTTP 503 on EURCAD/2026/09/13/08h_ticks.bi5; waiting 10 s
+2026-12-14T07:19:26Z   HTTP 503 on EURCHF/2026/09/13/08h_ticks.bi5; waiting 10 s
+2026-12-14T07:19:26Z   HTTP 503 on EURGBP/2026/09/13/08h_ticks.bi5; waiting 10 s
+2026-12-14T07:19:46Z   HTTP 503 on EURAUD/2026/09/13/08h_ticks.bi5; waiting 20 s
+2026-12-14T07:19:46Z   HTTP 503 on EURCAD/2026/09/13/08h_ticks.bi5; waiting 20 s
+2026-12-14T07:19:46Z   HTTP 503 on EURCHF/2026/09/13/08h_ticks.bi5; waiting 20 s
+2026-12-14T07:20:13Z   HTTP 503 on EURCAD/2026/09/13/08h_ticks.bi5; waiting 40 s
+2026-12-14T07:20:13Z   HTTP 503 on EURCHF/2026/09/13/08h_ticks.bi5; waiting 40 s
+2026-12-14T07:20:13Z   HTTP 503 on EURAUD/2026/09/13/08h_ticks.bi5; waiting 40 s
+2026-12-14T07:21:01Z   HTTP 503 on EURJPY/2026/09/13/08h_ticks.bi5; waiting 3 s
+2026-12-14T07:21:02Z   HTTP 503 on EURAUD/2026/09/13/08h_ticks.bi5; waiting 60 s
+2026-12-14T07:21:02Z   HTTP 503 on EURCAD/2026/09/13/08h_ticks.bi5; waiting 60 s
+2026-12-14T07:21:05Z   HTTP 503 on EURJPY/2026/09/13/08h_ticks.bi5; waiting 10 s
+2026-12-14T07:22:54Z forecast 38/123: fetch failed (EURCAD/2026/09/13/08h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T07:24:54Z forecast 38/123 logged (requests so far 1701)
+2026-12-14T07:26:55Z   HTTP 503 on GBPAUD/2026/09/13/09h_ticks.bi5; waiting 10 s
+2026-12-14T07:27:09Z   HTTP 503 on GBPCAD/2026/09/13/09h_ticks.bi5; waiting 10 s
+2026-12-14T07:27:10Z   HTTP 503 on GBPAUD/2026/09/13/09h_ticks.bi5; waiting 20 s
+2026-12-14T07:27:10Z   HTTP 503 on GBPNZD/2026/09/13/09h_ticks.bi5; waiting 3 s
+2026-12-14T07:27:10Z   HTTP 503 on GBPUSD/2026/09/13/09h_ticks.bi5; waiting 3 s
+2026-12-14T07:27:13Z   HTTP 503 on GBPNZD/2026/09/13/09h_ticks.bi5; waiting 10 s
+2026-12-14T07:27:13Z   HTTP 503 on GBPUSD/2026/09/13/09h_ticks.bi5; waiting 10 s
+2026-12-14T07:27:31Z   HTTP 503 on GBPCAD/2026/09/13/09h_ticks.bi5; waiting 20 s
+2026-12-14T07:27:31Z   HTTP 503 on GBPAUD/2026/09/13/09h_ticks.bi5; waiting 40 s
+2026-12-14T07:27:31Z   HTTP 503 on GBPUSD/2026/09/13/09h_ticks.bi5; waiting 20 s
+2026-12-14T07:27:31Z   HTTP 503 on GBPNZD/2026/09/13/09h_ticks.bi5; waiting 20 s
+2026-12-14T07:27:59Z   HTTP 503 on GBPUSD/2026/09/13/09h_ticks.bi5; waiting 40 s
+2026-12-14T07:27:59Z   HTTP 503 on GBPNZD/2026/09/13/09h_ticks.bi5; waiting 40 s
+2026-12-14T07:27:59Z   HTTP 503 on GBPCAD/2026/09/13/09h_ticks.bi5; waiting 40 s
+2026-12-14T07:28:29Z   HTTP 503 on NZDCAD/2026/09/13/09h_ticks.bi5; waiting 3 s
+2026-12-14T07:28:32Z   HTTP 503 on NZDCAD/2026/09/13/09h_ticks.bi5; waiting 10 s
+2026-12-14T07:28:39Z   HTTP 503 on GBPCAD/2026/09/13/09h_ticks.bi5; waiting 60 s
+2026-12-14T07:28:56Z   HTTP 503 on GBPNZD/2026/09/13/09h_ticks.bi5; waiting 60 s
+2026-12-14T07:28:56Z   HTTP 503 on GBPUSD/2026/09/13/09h_ticks.bi5; waiting 60 s
+2026-12-14T07:28:56Z   HTTP 503 on NZDCAD/2026/09/13/09h_ticks.bi5; waiting 20 s
+2026-12-14T07:30:17Z forecast 39/123: fetch failed (GBPNZD/2026/09/13/09h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T07:31:47Z forecast 39/123 logged (requests so far 1744)
+2026-12-14T07:32:33Z   HTTP 503 on CHFJPY/2026/09/13/10h_ticks.bi5; waiting 3 s
+2026-12-14T07:33:19Z   HTTP 503 on GBPCHF/2026/09/13/10h_ticks.bi5; waiting 3 s
+2026-12-14T07:33:21Z   HTTP 503 on GBPJPY/2026/09/13/10h_ticks.bi5; waiting 3 s
+2026-12-14T07:34:51Z   HTTP 503 on USDJPY/2026/09/13/10h_ticks.bi5; waiting 10 s
+2026-12-14T07:35:02Z   HTTP 503 on USDJPY/2026/09/13/10h_ticks.bi5; waiting 20 s
+2026-12-14T07:35:22Z   HTTP 503 on USDJPY/2026/09/13/10h_ticks.bi5; waiting 40 s
+2026-12-14T07:36:27Z   HTTP 503 on USDJPY/2026/09/13/10h_ticks.bi5; waiting 60 s
+2026-12-14T07:37:27Z forecast 40/123 logged (requests so far 1792)
+2026-12-14T07:38:09Z forecast 41/123 logged (requests so far 1821)
+2026-12-14T07:42:09Z forecast 42/123 logged (requests so far 1876)
+2026-12-14T07:42:55Z   HTTP 503 on AUDUSD/2026/09/13/13h_ticks.bi5; waiting 3 s
+2026-12-14T07:42:55Z   HTTP 503 on CADCHF/2026/09/13/13h_ticks.bi5; waiting 3 s
+2026-12-14T07:43:19Z   HTTP 503 on CADJPY/2026/09/13/13h_ticks.bi5; waiting 3 s
+2026-12-14T07:43:19Z   HTTP 503 on CHFJPY/2026/09/13/13h_ticks.bi5; waiting 3 s
+2026-12-14T07:43:23Z   HTTP 503 on CHFJPY/2026/09/13/13h_ticks.bi5; waiting 10 s
+2026-12-14T07:43:23Z   HTTP 503 on CADJPY/2026/09/13/13h_ticks.bi5; waiting 10 s
+2026-12-14T07:43:25Z   HTTP 503 on EURAUD/2026/09/13/13h_ticks.bi5; waiting 3 s
+2026-12-14T07:43:25Z   HTTP 503 on EURCAD/2026/09/13/13h_ticks.bi5; waiting 3 s
+2026-12-14T07:43:28Z   HTTP 503 on EURAUD/2026/09/13/13h_ticks.bi5; waiting 10 s
+2026-12-14T07:43:28Z   HTTP 503 on EURCAD/2026/09/13/13h_ticks.bi5; waiting 10 s
+2026-12-14T07:43:33Z   HTTP 503 on CHFJPY/2026/09/13/13h_ticks.bi5; waiting 20 s
+2026-12-14T07:43:33Z   HTTP 503 on CADJPY/2026/09/13/13h_ticks.bi5; waiting 20 s
+2026-12-14T07:43:39Z   HTTP 503 on EURAUD/2026/09/13/13h_ticks.bi5; waiting 20 s
+2026-12-14T07:43:57Z   HTTP 503 on EURCHF/2026/09/13/13h_ticks.bi5; waiting 3 s
+2026-12-14T07:44:34Z   HTTP 503 on EURGBP/2026/09/13/13h_ticks.bi5; waiting 3 s
+2026-12-14T07:44:37Z   HTTP 503 on EURGBP/2026/09/13/13h_ticks.bi5; waiting 10 s
+2026-12-14T07:45:00Z   HTTP 503 on EURGBP/2026/09/13/13h_ticks.bi5; waiting 20 s
+2026-12-14T07:45:00Z   HTTP 503 on CADJPY/2026/09/13/13h_ticks.bi5; waiting 60 s
+2026-12-14T07:45:00Z   HTTP 503 on CHFJPY/2026/09/13/13h_ticks.bi5; waiting 60 s
+2026-12-14T07:45:00Z   HTTP 503 on EURAUD/2026/09/13/13h_ticks.bi5; waiting 60 s
+2026-12-14T07:48:20Z forecast 43/123 logged (requests so far 1946)
+2026-12-14T07:51:04Z   HTTP 503 on NZDCAD/2026/09/13/14h_ticks.bi5; waiting 10 s
+2026-12-14T07:51:14Z   HTTP 503 on NZDJPY/2026/09/13/14h_ticks.bi5; waiting 10 s
+2026-12-14T07:51:28Z   HTTP 503 on NZDJPY/2026/09/13/14h_ticks.bi5; waiting 20 s
+2026-12-14T07:51:33Z   HTTP 503 on USDCHF/2026/09/13/14h_ticks.bi5; waiting 3 s
+2026-12-14T07:51:36Z   HTTP 503 on USDCHF/2026/09/13/14h_ticks.bi5; waiting 10 s
+2026-12-14T07:51:52Z   HTTP 503 on NZDJPY/2026/09/13/14h_ticks.bi5; waiting 40 s
+2026-12-14T07:52:05Z   HTTP 503 on USDJPY/2026/09/13/14h_ticks.bi5; waiting 10 s
+2026-12-14T07:52:16Z   HTTP 503 on USDJPY/2026/09/13/14h_ticks.bi5; waiting 20 s
+2026-12-14T07:52:43Z   HTTP 503 on NZDJPY/2026/09/13/14h_ticks.bi5; waiting 60 s
+2026-12-14T07:52:43Z   HTTP 503 on USDJPY/2026/09/13/14h_ticks.bi5; waiting 40 s
+2026-12-14T07:52:43Z   HTTP 503 on USDCHF/2026/09/13/14h_ticks.bi5; waiting 40 s
+2026-12-14T07:53:23Z   HTTP 503 on USDJPY/2026/09/13/14h_ticks.bi5; waiting 60 s
+2026-12-14T07:53:27Z   HTTP 503 on USDCHF/2026/09/13/14h_ticks.bi5; waiting 60 s
+2026-12-14T07:54:30Z forecast 44/123: fetch failed (NZDJPY/2026/09/13/14h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T07:56:03Z forecast 44/123 logged (requests so far 1991)
+2026-12-14T07:59:21Z forecast 45/123 logged (requests so far 2038)
+2026-12-14T07:59:24Z   HTTP 503 on AUDJPY/2026/09/13/16h_ticks.bi5; waiting 3 s
+2026-12-14T07:59:24Z   HTTP 503 on AUDCHF/2026/09/13/16h_ticks.bi5; waiting 3 s
+2026-12-14T07:59:26Z   HTTP 503 on AUDCAD/2026/09/13/16h_ticks.bi5; waiting 3 s
+2026-12-14T07:59:26Z   HTTP 503 on AUDNZD/2026/09/13/16h_ticks.bi5; waiting 3 s
+2026-12-14T07:59:27Z   HTTP 503 on AUDJPY/2026/09/13/16h_ticks.bi5; waiting 10 s
+2026-12-14T07:59:27Z   HTTP 503 on AUDCHF/2026/09/13/16h_ticks.bi5; waiting 10 s
+2026-12-14T07:59:29Z   HTTP 503 on AUDNZD/2026/09/13/16h_ticks.bi5; waiting 10 s
+2026-12-14T07:59:29Z   HTTP 503 on AUDCAD/2026/09/13/16h_ticks.bi5; waiting 10 s
+2026-12-14T07:59:37Z   HTTP 503 on AUDJPY/2026/09/13/16h_ticks.bi5; waiting 20 s
+2026-12-14T07:59:37Z   HTTP 503 on AUDCHF/2026/09/13/16h_ticks.bi5; waiting 20 s
+2026-12-14T07:59:42Z   HTTP 503 on AUDNZD/2026/09/13/16h_ticks.bi5; waiting 20 s
+2026-12-14T08:00:00Z   HTTP 503 on AUDJPY/2026/09/13/16h_ticks.bi5; waiting 40 s
+2026-12-14T08:00:00Z   HTTP 503 on AUDCHF/2026/09/13/16h_ticks.bi5; waiting 40 s
+2026-12-14T08:00:02Z   HTTP 503 on AUDNZD/2026/09/13/16h_ticks.bi5; waiting 40 s
+2026-12-14T08:00:24Z   HTTP 503 on AUDCAD/2026/09/13/16h_ticks.bi5; waiting 40 s
+2026-12-14T08:00:43Z   HTTP 503 on AUDJPY/2026/09/13/16h_ticks.bi5; waiting 60 s
+2026-12-14T08:00:43Z   HTTP 503 on AUDNZD/2026/09/13/16h_ticks.bi5; waiting 60 s
+2026-12-14T08:01:13Z   HTTP 503 on AUDCAD/2026/09/13/16h_ticks.bi5; waiting 60 s
+2026-12-14T08:02:46Z forecast 46/123: fetch failed (AUDCHF/2026/09/13/16h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T08:05:47Z forecast 46/123 logged (requests so far 2072)
+2026-12-14T08:07:28Z   HTTP 503 on EURUSD/2026/09/13/17h_ticks.bi5; waiting 3 s
+2026-12-14T08:07:29Z   HTTP 503 on GBPAUD/2026/09/13/17h_ticks.bi5; waiting 3 s
+2026-12-14T08:07:29Z   HTTP 503 on GBPCAD/2026/09/13/17h_ticks.bi5; waiting 3 s
+2026-12-14T08:07:31Z   HTTP 503 on EURUSD/2026/09/13/17h_ticks.bi5; waiting 10 s
+2026-12-14T08:07:32Z   HTTP 503 on GBPCAD/2026/09/13/17h_ticks.bi5; waiting 10 s
+2026-12-14T08:07:44Z   HTTP 503 on GBPAUD/2026/09/13/17h_ticks.bi5; waiting 10 s
+2026-12-14T08:07:44Z   HTTP 503 on GBPCHF/2026/09/13/17h_ticks.bi5; waiting 3 s
+2026-12-14T08:07:44Z   HTTP 503 on EURUSD/2026/09/13/17h_ticks.bi5; waiting 20 s
+2026-12-14T08:07:47Z   HTTP 503 on GBPCHF/2026/09/13/17h_ticks.bi5; waiting 10 s
+2026-12-14T08:07:54Z   HTTP 503 on GBPAUD/2026/09/13/17h_ticks.bi5; waiting 20 s
+2026-12-14T08:08:07Z   HTTP 503 on GBPCHF/2026/09/13/17h_ticks.bi5; waiting 20 s
+2026-12-14T08:08:07Z   HTTP 503 on GBPJPY/2026/09/13/17h_ticks.bi5; waiting 3 s
+2026-12-14T08:08:33Z   HTTP 503 on GBPJPY/2026/09/13/17h_ticks.bi5; waiting 10 s
+2026-12-14T08:08:33Z   HTTP 503 on GBPAUD/2026/09/13/17h_ticks.bi5; waiting 40 s
+2026-12-14T08:08:40Z   HTTP 503 on GBPCHF/2026/09/13/17h_ticks.bi5; waiting 40 s
+2026-12-14T08:08:43Z   HTTP 503 on GBPJPY/2026/09/13/17h_ticks.bi5; waiting 20 s
+2026-12-14T08:09:01Z   HTTP 503 on EURUSD/2026/09/13/17h_ticks.bi5; waiting 60 s
+2026-12-14T08:09:12Z   HTTP 503 on GBPJPY/2026/09/13/17h_ticks.bi5; waiting 40 s
+2026-12-14T08:09:13Z   HTTP 503 on GBPAUD/2026/09/13/17h_ticks.bi5; waiting 60 s
+2026-12-14T08:10:18Z   HTTP 503 on GBPNZD/2026/09/13/17h_ticks.bi5; waiting 3 s
+2026-12-14T08:10:34Z   HTTP 503 on GBPNZD/2026/09/13/17h_ticks.bi5; waiting 10 s
+2026-12-14T08:11:00Z forecast 47/123: fetch failed (EURUSD/2026/09/13/17h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T08:13:20Z   HTTP 503 on USDJPY/2026/09/13/17h_ticks.bi5; waiting 3 s
+2026-12-14T08:13:34Z forecast 47/123 logged (requests so far 2115)
+2026-12-14T08:16:21Z forecast 48/123 logged (requests so far 2156)
+2026-12-14T08:17:02Z   HTTP 503 on NZDCAD/2026/09/13/19h_ticks.bi5; waiting 3 s
+2026-12-14T08:17:02Z   HTTP 503 on GBPJPY/2026/09/13/19h_ticks.bi5; waiting 3 s
+2026-12-14T08:17:05Z   HTTP 503 on GBPJPY/2026/09/13/19h_ticks.bi5; waiting 10 s
+2026-12-14T08:17:21Z   HTTP 503 on NZDCAD/2026/09/13/19h_ticks.bi5; waiting 10 s
+2026-12-14T08:17:21Z   HTTP 503 on GBPJPY/2026/09/13/19h_ticks.bi5; waiting 20 s
+2026-12-14T08:17:58Z   HTTP 503 on NZDCHF/2026/09/13/19h_ticks.bi5; waiting 10 s
+2026-12-14T08:17:58Z   HTTP 503 on GBPJPY/2026/09/13/19h_ticks.bi5; waiting 40 s
+2026-12-14T08:18:09Z   HTTP 503 on NZDCHF/2026/09/13/19h_ticks.bi5; waiting 20 s
+2026-12-14T08:18:24Z   HTTP 503 on GBPNZD/2026/09/13/19h_ticks.bi5; waiting 20 s
+2026-12-14T08:18:29Z   HTTP 503 on NZDCHF/2026/09/13/19h_ticks.bi5; waiting 40 s
+2026-12-14T08:18:42Z   HTTP 503 on GBPJPY/2026/09/13/19h_ticks.bi5; waiting 60 s
+2026-12-14T08:18:44Z   HTTP 503 on GBPNZD/2026/09/13/19h_ticks.bi5; waiting 40 s
+2026-12-14T08:20:33Z forecast 49/123: fetch failed (GBPJPY/2026/09/13/19h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T08:22:03Z forecast 49/123 logged (requests so far 2178)
+2026-12-14T08:24:51Z   HTTP 503 on NZDCHF/2026/09/13/20h_ticks.bi5; waiting 10 s
+2026-12-14T08:24:51Z   HTTP 503 on USDCAD/2026/09/13/20h_ticks.bi5; waiting 3 s
+2026-12-14T08:24:51Z   HTTP 503 on USDCHF/2026/09/13/20h_ticks.bi5; waiting 3 s
+2026-12-14T08:24:54Z   HTTP 503 on USDCHF/2026/09/13/20h_ticks.bi5; waiting 10 s
+2026-12-14T08:25:03Z   HTTP 503 on USDCAD/2026/09/13/20h_ticks.bi5; waiting 10 s
+2026-12-14T08:25:03Z   HTTP 503 on NZDCHF/2026/09/13/20h_ticks.bi5; waiting 20 s
+2026-12-14T08:25:04Z   HTTP 503 on USDCHF/2026/09/13/20h_ticks.bi5; waiting 20 s
+2026-12-14T08:25:14Z   HTTP 503 on USDCAD/2026/09/13/20h_ticks.bi5; waiting 20 s
+2026-12-14T08:25:24Z   HTTP 503 on NZDCHF/2026/09/13/20h_ticks.bi5; waiting 40 s
+2026-12-14T08:25:24Z   HTTP 503 on USDJPY/2026/09/13/20h_ticks.bi5; waiting 3 s
+2026-12-14T08:25:42Z   HTTP 503 on USDCAD/2026/09/13/20h_ticks.bi5; waiting 40 s
+2026-12-14T08:26:04Z   HTTP 503 on NZDCHF/2026/09/13/20h_ticks.bi5; waiting 60 s
+2026-12-14T08:26:04Z   HTTP 503 on USDJPY/2026/09/13/20h_ticks.bi5; waiting 20 s
+2026-12-14T08:26:30Z   HTTP 503 on USDCAD/2026/09/13/20h_ticks.bi5; waiting 60 s
+2026-12-14T08:27:51Z forecast 50/123: fetch failed (USDCAD/2026/09/13/20h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T08:29:44Z forecast 50/123 logged (requests so far 2227)
+2026-12-14T08:30:16Z   HTTP 503 on EURGBP/2026/09/13/21h_ticks.bi5; waiting 3 s
+2026-12-14T08:30:19Z   HTTP 503 on EURGBP/2026/09/13/21h_ticks.bi5; waiting 10 s
+2026-12-14T08:30:37Z   HTTP 503 on EURUSD/2026/09/13/21h_ticks.bi5; waiting 3 s
+2026-12-14T08:30:39Z   HTTP 503 on EURGBP/2026/09/13/21h_ticks.bi5; waiting 20 s
+2026-12-14T08:30:40Z   HTTP 503 on EURUSD/2026/09/13/21h_ticks.bi5; waiting 10 s
+2026-12-14T08:32:24Z   HTTP 503 on NZDCHF/2026/09/13/21h_ticks.bi5; waiting 10 s
+2026-12-14T08:32:29Z   HTTP 503 on USDCAD/2026/09/13/21h_ticks.bi5; waiting 10 s
+2026-12-14T08:32:39Z   HTTP 503 on USDJPY/2026/09/13/21h_ticks.bi5; waiting 3 s
+2026-12-14T08:32:48Z   HTTP 503 on USDCHF/2026/09/13/21h_ticks.bi5; waiting 10 s
+2026-12-14T08:33:01Z   HTTP 503 on USDCAD/2026/09/13/21h_ticks.bi5; waiting 20 s
+2026-12-14T08:33:01Z   HTTP 503 on USDJPY/2026/09/13/21h_ticks.bi5; waiting 10 s
+2026-12-14T08:33:08Z   HTTP 503 on USDCHF/2026/09/13/21h_ticks.bi5; waiting 20 s
+2026-12-14T08:33:20Z   HTTP 503 on NZDCHF/2026/09/13/21h_ticks.bi5; waiting 40 s
+2026-12-14T08:33:32Z   HTTP 503 on USDCHF/2026/09/13/21h_ticks.bi5; waiting 40 s
+2026-12-14T08:33:43Z   HTTP 503 on USDCAD/2026/09/13/21h_ticks.bi5; waiting 40 s
+2026-12-14T08:34:22Z   HTTP 503 on USDCHF/2026/09/13/21h_ticks.bi5; waiting 60 s
+2026-12-14T08:34:23Z   HTTP 503 on USDCAD/2026/09/13/21h_ticks.bi5; waiting 60 s
+2026-12-14T08:34:51Z   HTTP 503 on USDJPY/2026/09/13/21h_ticks.bi5; waiting 60 s
+2026-12-14T08:36:01Z forecast 51/123: fetch failed (NZDCHF/2026/09/13/21h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T08:37:35Z forecast 51/123 logged (requests so far 2265)
+2026-12-14T08:40:49Z   HTTP 503 on NZDCAD/2026/09/13/22h_ticks.bi5; waiting 10 s
+2026-12-14T08:40:53Z   HTTP 503 on NZDUSD/2026/09/13/22h_ticks.bi5; waiting 3 s
+2026-12-14T08:41:10Z   HTTP 503 on NZDUSD/2026/09/13/22h_ticks.bi5; waiting 10 s
+2026-12-14T08:41:10Z   HTTP 503 on NZDCAD/2026/09/13/22h_ticks.bi5; waiting 20 s
+2026-12-14T08:41:10Z   HTTP 503 on GBPUSD/2026/09/13/22h_ticks.bi5; waiting 20 s
+2026-12-14T08:41:17Z   HTTP 503 on NZDJPY/2026/09/13/22h_ticks.bi5; waiting 10 s
+2026-12-14T08:41:20Z   HTTP 503 on NZDUSD/2026/09/13/22h_ticks.bi5; waiting 20 s
+2026-12-14T08:41:48Z   HTTP 503 on NZDCAD/2026/09/13/22h_ticks.bi5; waiting 40 s
+2026-12-14T08:41:48Z   HTTP 503 on NZDUSD/2026/09/13/22h_ticks.bi5; waiting 40 s
+2026-12-14T08:41:50Z   HTTP 503 on GBPUSD/2026/09/13/22h_ticks.bi5; waiting 40 s
+2026-12-14T08:42:28Z   HTTP 503 on NZDUSD/2026/09/13/22h_ticks.bi5; waiting 60 s
+2026-12-14T08:42:37Z   HTTP 503 on NZDCAD/2026/09/13/22h_ticks.bi5; waiting 60 s
+2026-12-14T08:42:37Z   HTTP 503 on GBPUSD/2026/09/13/22h_ticks.bi5; waiting 60 s
+2026-12-14T08:44:30Z forecast 52/123: fetch failed (GBPUSD/2026/09/13/22h_ticks.bi5: URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))); retry in 60 s
+2026-12-14T08:46:03Z forecast 52/123 logged (requests so far 2307)
+2026-12-14T08:49:16Z forecast 53/123 logged (requests so far 2351)
+2026-12-14T08:49:33Z forecast 54/123 logged (requests so far 2379)
+2026-12-14T08:49:35Z   HTTP 503 on AUDUSD/2026/09/14/01h_ticks.bi5; waiting 3 s
+2026-12-14T08:49:35Z   HTTP 503 on CADCHF/2026/09/14/01h_ticks.bi5; waiting 3 s
+2026-12-14T08:49:35Z   HTTP 503 on CADJPY/2026/09/14/01h_ticks.bi5; waiting 3 s
+2026-12-14T08:50:07Z   HTTP 503 on CHFJPY/2026/09/14/01h_ticks.bi5; waiting 10 s
+2026-12-14T08:50:13Z   HTTP 503 on AUDUSD/2026/09/14/01h_ticks.bi5; waiting 20 s
+2026-12-14T08:50:13Z   HTTP 503 on CADCHF/2026/09/14/01h_ticks.bi5; waiting 20 s
+2026-12-14T08:50:17Z   HTTP 503 on CHFJPY/2026/09/14/01h_ticks.bi5; waiting 20 s
+2026-12-14T08:50:47Z   HTTP 503 on AUDUSD/2026/09/14/01h_ticks.bi5; waiting 40 s
+2026-12-14T08:50:47Z   HTTP 503 on CADCHF/2026/09/14/01h_ticks.bi5; waiting 40 s
+2026-12-14T08:50:47Z   HTTP 503 on CHFJPY/2026/09/14/01h_ticks.bi5; waiting 40 s
+2026-12-14T08:54:15Z forecast 55/123 logged (requests so far 2438)
+2026-12-14T08:56:28Z   HTTP 503 on NZDCAD/2026/09/14/02h_ticks.bi5; waiting 3 s
+2026-12-14T08:56:49Z   HTTP 503 on USDCAD/2026/09/14/02h_ticks.bi5; waiting 3 s
+2026-12-14T08:56:55Z   HTTP 503 on NZDUSD/2026/09/14/02h_ticks.bi5; waiting 3 s
+2026-12-14T08:56:55Z   HTTP 503 on USDCAD/2026/09/14/02h_ticks.bi5; waiting 10 s
+2026-12-14T08:56:58Z   HTTP 503 on NZDUSD/2026/09/14/02h_ticks.bi5; waiting 10 s
+2026-12-14T08:57:14Z   HTTP 503 on USDCAD/2026/09/14/02h_ticks.bi5; waiting 20 s
+2026-12-14T08:57:14Z   HTTP 503 on NZDUSD/2026/09/14/02h_ticks.bi5; waiting 20 s
+2026-12-14T08:57:34Z   HTTP 503 on NZDUSD/2026/09/14/02h_ticks.bi5; waiting 40 s
+2026-12-14T08:57:53Z   HTTP 503 on USDCAD/2026/09/14/02h_ticks.bi5; waiting 40 s
+2026-12-14T08:58:04Z   HTTP 503 on USDCHF/2026/09/14/02h_ticks.bi5; waiting 20 s
+2026-12-14T08:58:16Z   HTTP 503 on NZDUSD/2026/09/14/02h_ticks.bi5; waiting 60 s
+2026-12-14T08:58:56Z   HTTP 503 on USDCAD/2026/09/14/02h_ticks.bi5; waiting 60 s
+2026-12-14T09:00:10Z forecast 56/123: fetch failed (NZDUSD/2026/09/14/02h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T09:01:41Z forecast 56/123 logged (requests so far 2481)
+2026-12-14T09:04:19Z   HTTP 503 on GBPCHF/2026/09/14/03h_ticks.bi5; waiting 10 s
+2026-12-14T09:04:21Z   HTTP 503 on GBPNZD/2026/09/14/03h_ticks.bi5; waiting 10 s
+2026-12-14T09:04:39Z   HTTP 503 on GBPCHF/2026/09/14/03h_ticks.bi5; waiting 20 s
+2026-12-14T09:04:41Z   HTTP 503 on NZDCAD/2026/09/14/03h_ticks.bi5; waiting 3 s
+2026-12-14T09:04:44Z   HTTP 503 on GBPUSD/2026/09/14/03h_ticks.bi5; waiting 10 s
+2026-12-14T09:04:44Z   HTTP 503 on NZDCAD/2026/09/14/03h_ticks.bi5; waiting 10 s
+2026-12-14T09:04:54Z   HTTP 503 on NZDCAD/2026/09/14/03h_ticks.bi5; waiting 20 s
+2026-12-14T09:04:54Z   HTTP 503 on GBPUSD/2026/09/14/03h_ticks.bi5; waiting 20 s
+2026-12-14T09:05:13Z   HTTP 503 on GBPCHF/2026/09/14/03h_ticks.bi5; waiting 40 s
+2026-12-14T09:05:14Z   HTTP 503 on NZDCAD/2026/09/14/03h_ticks.bi5; waiting 40 s
+2026-12-14T09:05:14Z   HTTP 503 on GBPUSD/2026/09/14/03h_ticks.bi5; waiting 40 s
+2026-12-14T09:05:14Z   HTTP 503 on NZDJPY/2026/09/14/03h_ticks.bi5; waiting 3 s
+2026-12-14T09:06:03Z   HTTP 503 on NZDJPY/2026/09/14/03h_ticks.bi5; waiting 20 s
+2026-12-14T09:06:03Z   HTTP 503 on NZDCAD/2026/09/14/03h_ticks.bi5; waiting 60 s
+2026-12-14T09:06:24Z   HTTP 503 on NZDJPY/2026/09/14/03h_ticks.bi5; waiting 40 s
+2026-12-14T09:07:16Z forecast 57/123: fetch failed (GBPCHF/2026/09/14/03h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T09:09:27Z forecast 57/123 logged (requests so far 2522)
+2026-12-14T09:13:12Z forecast 58/123 logged (requests so far 2573)
+2026-12-14T09:13:26Z   HTTP 503 on CADCHF/2026/09/14/05h_ticks.bi5; waiting 3 s
+2026-12-14T09:13:26Z   HTTP 503 on CADJPY/2026/09/14/05h_ticks.bi5; waiting 3 s
+2026-12-14T09:13:29Z   HTTP 503 on CADJPY/2026/09/14/05h_ticks.bi5; waiting 10 s
+2026-12-14T09:13:42Z   HTTP 503 on EURAUD/2026/09/14/05h_ticks.bi5; waiting 3 s
+2026-12-14T09:13:45Z   HTTP 503 on CADCHF/2026/09/14/05h_ticks.bi5; waiting 10 s
+2026-12-14T09:13:45Z   HTTP 503 on CADJPY/2026/09/14/05h_ticks.bi5; waiting 20 s
+2026-12-14T09:13:45Z   HTTP 503 on EURAUD/2026/09/14/05h_ticks.bi5; waiting 10 s
+2026-12-14T09:13:46Z   HTTP 503 on EURCAD/2026/09/14/05h_ticks.bi5; waiting 3 s
+2026-12-14T09:13:49Z   HTTP 503 on EURCAD/2026/09/14/05h_ticks.bi5; waiting 10 s
+2026-12-14T09:14:05Z   HTTP 503 on EURCAD/2026/09/14/05h_ticks.bi5; waiting 20 s
+2026-12-14T09:14:28Z   HTTP 503 on CADJPY/2026/09/14/05h_ticks.bi5; waiting 40 s
+2026-12-14T09:14:28Z   HTTP 503 on EURCAD/2026/09/14/05h_ticks.bi5; waiting 40 s
+2026-12-14T09:15:13Z   HTTP 503 on EURCAD/2026/09/14/05h_ticks.bi5; waiting 60 s
+2026-12-14T09:15:22Z   HTTP 503 on EURJPY/2026/09/14/05h_ticks.bi5; waiting 3 s
+2026-12-14T09:15:25Z   HTTP 503 on EURJPY/2026/09/14/05h_ticks.bi5; waiting 10 s
+2026-12-14T09:15:43Z   HTTP 503 on EURCHF/2026/09/14/05h_ticks.bi5; waiting 10 s
+2026-12-14T09:17:08Z forecast 59/123: fetch failed (EURCAD/2026/09/14/05h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T09:19:06Z   HTTP 503 on NZDJPY/2026/09/14/05h_ticks.bi5; waiting 10 s
+2026-12-14T09:19:09Z   HTTP 503 on USDCHF/2026/09/14/05h_ticks.bi5; waiting 3 s
+2026-12-14T09:19:12Z   HTTP 503 on USDCHF/2026/09/14/05h_ticks.bi5; waiting 10 s
+2026-12-14T09:19:14Z   HTTP 503 on NZDUSD/2026/09/14/05h_ticks.bi5; waiting 10 s
+2026-12-14T09:19:16Z   HTTP 503 on NZDJPY/2026/09/14/05h_ticks.bi5; waiting 20 s
+2026-12-14T09:21:03Z forecast 59/123 logged (requests so far 2618)
+2026-12-14T09:21:18Z   HTTP 503 on CADCHF/2026/09/14/06h_ticks.bi5; waiting 3 s
+2026-12-14T09:21:19Z   HTTP 503 on CHFJPY/2026/09/14/06h_ticks.bi5; waiting 3 s
+2026-12-14T09:21:21Z   HTTP 503 on CADCHF/2026/09/14/06h_ticks.bi5; waiting 10 s
+2026-12-14T09:21:48Z   HTTP 503 on CADCHF/2026/09/14/06h_ticks.bi5; waiting 20 s
+2026-12-14T09:21:48Z   HTTP 503 on AUDUSD/2026/09/14/06h_ticks.bi5; waiting 10 s
+2026-12-14T09:21:48Z   HTTP 503 on CADJPY/2026/09/14/06h_ticks.bi5; waiting 10 s
+2026-12-14T09:21:57Z   HTTP 503 on CHFJPY/2026/09/14/06h_ticks.bi5; waiting 20 s
+2026-12-14T09:21:59Z   HTTP 503 on CADJPY/2026/09/14/06h_ticks.bi5; waiting 20 s
+2026-12-14T09:22:17Z   HTTP 503 on AUDUSD/2026/09/14/06h_ticks.bi5; waiting 20 s
+2026-12-14T09:22:17Z   HTTP 503 on CADCHF/2026/09/14/06h_ticks.bi5; waiting 40 s
+2026-12-14T09:22:17Z   HTTP 503 on CHFJPY/2026/09/14/06h_ticks.bi5; waiting 40 s
+2026-12-14T09:22:19Z   HTTP 503 on CADJPY/2026/09/14/06h_ticks.bi5; waiting 40 s
+2026-12-14T09:22:47Z   HTTP 503 on AUDUSD/2026/09/14/06h_ticks.bi5; waiting 40 s
+2026-12-14T09:23:07Z   HTTP 503 on CADCHF/2026/09/14/06h_ticks.bi5; waiting 60 s
+2026-12-14T09:25:02Z forecast 60/123: fetch failed (CADCHF/2026/09/14/06h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T09:28:19Z forecast 60/123 logged (requests so far 2658)
+2026-12-14T09:28:37Z   HTTP 503 on EURAUD/2026/09/14/07h_ticks.bi5; waiting 3 s
+2026-12-14T09:28:37Z   HTTP 503 on EURCAD/2026/09/14/07h_ticks.bi5; waiting 3 s
+2026-12-14T09:28:38Z   HTTP 503 on EURCHF/2026/09/14/07h_ticks.bi5; waiting 3 s
+2026-12-14T09:28:40Z   HTTP 503 on EURAUD/2026/09/14/07h_ticks.bi5; waiting 10 s
+2026-12-14T09:28:51Z   HTTP 503 on EURAUD/2026/09/14/07h_ticks.bi5; waiting 20 s
+2026-12-14T09:28:51Z   HTTP 503 on EURCHF/2026/09/14/07h_ticks.bi5; waiting 10 s
+2026-12-14T09:29:14Z   HTTP 503 on CADJPY/2026/09/14/07h_ticks.bi5; waiting 10 s
+2026-12-14T09:29:14Z   HTTP 503 on EURCHF/2026/09/14/07h_ticks.bi5; waiting 20 s
+2026-12-14T09:29:14Z   HTTP 503 on EURAUD/2026/09/14/07h_ticks.bi5; waiting 40 s
+2026-12-14T09:29:15Z   HTTP 503 on EURCAD/2026/09/14/07h_ticks.bi5; waiting 20 s
+2026-12-14T09:29:37Z   HTTP 503 on CADJPY/2026/09/14/07h_ticks.bi5; waiting 20 s
+2026-12-14T09:29:37Z   HTTP 503 on EURCHF/2026/09/14/07h_ticks.bi5; waiting 40 s
+2026-12-14T09:29:37Z   HTTP 503 on EURCAD/2026/09/14/07h_ticks.bi5; waiting 40 s
+2026-12-14T09:30:02Z   HTTP 503 on CADJPY/2026/09/14/07h_ticks.bi5; waiting 40 s
+2026-12-14T09:31:19Z   HTTP 503 on EURJPY/2026/09/14/07h_ticks.bi5; waiting 3 s
+2026-12-14T09:31:41Z forecast 61/123: fetch failed (EURAUD/2026/09/14/07h_ticks.bi5: TimeoutError('The read operation timed out')); retry in 60 s
+2026-12-14T09:33:23Z forecast 61/123 logged (requests so far 2675)
+2026-12-14T09:37:30Z forecast 62/123 logged (requests so far 2727)
+2026-12-14T09:37:54Z   HTTP 503 on AUDUSD/2026/09/14/09h_ticks.bi5; waiting 3 s
+2026-12-14T09:37:56Z   HTTP 503 on CADCHF/2026/09/14/09h_ticks.bi5; waiting 3 s
+2026-12-14T09:37:56Z   HTTP 503 on CADJPY/2026/09/14/09h_ticks.bi5; waiting 3 s
+2026-12-14T09:37:56Z   HTTP 503 on CHFJPY/2026/09/14/09h_ticks.bi5; waiting 3 s
+2026-12-14T09:37:59Z   HTTP 503 on CADCHF/2026/09/14/09h_ticks.bi5; waiting 10 s
+2026-12-14T09:38:09Z   HTTP 503 on CADCHF/2026/09/14/09h_ticks.bi5; waiting 20 s
+2026-12-14T09:38:26Z   HTTP 503 on EURCAD/2026/09/14/09h_ticks.bi5; waiting 3 s
+2026-12-14T09:38:27Z   HTTP 503 on EURAUD/2026/09/14/09h_ticks.bi5; waiting 3 s
+2026-12-14T09:38:29Z   HTTP 503 on CADCHF/2026/09/14/09h_ticks.bi5; waiting 40 s
+2026-12-14T09:38:30Z   HTTP 503 on EURCAD/2026/09/14/09h_ticks.bi5; waiting 10 s
+2026-12-14T09:38:30Z   HTTP 503 on EURAUD/2026/09/14/09h_ticks.bi5; waiting 10 s
+2026-12-14T09:38:40Z   HTTP 503 on EURCAD/2026/09/14/09h_ticks.bi5; waiting 20 s
+2026-12-14T09:38:52Z   HTTP 503 on EURAUD/2026/09/14/09h_ticks.bi5; waiting 20 s
+2026-12-14T09:39:07Z   HTTP 503 on EURCHF/2026/09/14/09h_ticks.bi5; waiting 3 s
+2026-12-14T09:39:07Z   HTTP 503 on EURCAD/2026/09/14/09h_ticks.bi5; waiting 40 s
+2026-12-14T09:39:09Z   HTTP 503 on CADCHF/2026/09/14/09h_ticks.bi5; waiting 60 s
+2026-12-14T09:39:10Z   HTTP 503 on EURCHF/2026/09/14/09h_ticks.bi5; waiting 10 s
+2026-12-14T09:39:12Z   HTTP 503 on EURAUD/2026/09/14/09h_ticks.bi5; waiting 40 s
+2026-12-14T09:39:48Z   HTTP 503 on EURCAD/2026/09/14/09h_ticks.bi5; waiting 60 s
+2026-12-14T09:39:52Z   HTTP 503 on EURAUD/2026/09/14/09h_ticks.bi5; waiting 60 s
+2026-12-14T09:40:06Z   HTTP 503 on EURCHF/2026/09/14/09h_ticks.bi5; waiting 40 s
+2026-12-14T09:40:09Z   HTTP 503 on EURGBP/2026/09/14/09h_ticks.bi5; waiting 3 s
+2026-12-14T09:41:01Z forecast 63/123: fetch failed (CADCHF/2026/09/14/09h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T09:44:51Z forecast 63/123 logged (requests so far 2767)
+2026-12-14T09:46:01Z   HTTP 503 on EURJPY/2026/09/14/10h_ticks.bi5; waiting 3 s
+2026-12-14T09:46:05Z   HTTP 503 on EURJPY/2026/09/14/10h_ticks.bi5; waiting 10 s
+2026-12-14T09:46:27Z   HTTP 503 on EURGBP/2026/09/14/10h_ticks.bi5; waiting 10 s
+2026-12-14T09:46:33Z   HTTP 503 on EURNZD/2026/09/14/10h_ticks.bi5; waiting 10 s
+2026-12-14T09:46:35Z   HTTP 503 on EURJPY/2026/09/14/10h_ticks.bi5; waiting 20 s
+2026-12-14T09:46:52Z   HTTP 503 on EURGBP/2026/09/14/10h_ticks.bi5; waiting 20 s
+2026-12-14T09:46:52Z   HTTP 503 on EURNZD/2026/09/14/10h_ticks.bi5; waiting 20 s
+2026-12-14T09:46:52Z   HTTP 503 on EURCAD/2026/09/14/10h_ticks.bi5; waiting 20 s
+2026-12-14T09:46:55Z   HTTP 503 on EURJPY/2026/09/14/10h_ticks.bi5; waiting 40 s
+2026-12-14T09:47:12Z   HTTP 503 on EURNZD/2026/09/14/10h_ticks.bi5; waiting 40 s
+2026-12-14T09:47:44Z   HTTP 503 on EURJPY/2026/09/14/10h_ticks.bi5; waiting 60 s
+2026-12-14T09:49:05Z forecast 64/123: fetch failed (EURJPY/2026/09/14/10h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T09:50:44Z forecast 64/123 logged (requests so far 2793)
+2026-12-14T09:52:07Z   HTTP 503 on EURCHF/2026/09/14/11h_ticks.bi5; waiting 3 s
+2026-12-14T09:53:27Z   HTTP 503 on NZDCAD/2026/09/14/11h_ticks.bi5; waiting 3 s
+2026-12-14T09:53:28Z   HTTP 503 on GBPNZD/2026/09/14/11h_ticks.bi5; waiting 10 s
+2026-12-14T09:53:28Z   HTTP 503 on NZDCHF/2026/09/14/11h_ticks.bi5; waiting 3 s
+2026-12-14T09:53:30Z   HTTP 503 on NZDCAD/2026/09/14/11h_ticks.bi5; waiting 10 s
+2026-12-14T09:53:31Z   HTTP 503 on NZDCHF/2026/09/14/11h_ticks.bi5; waiting 10 s
+2026-12-14T09:53:34Z   HTTP 503 on GBPUSD/2026/09/14/11h_ticks.bi5; waiting 10 s
+2026-12-14T09:53:47Z   HTTP 503 on GBPUSD/2026/09/14/11h_ticks.bi5; waiting 20 s
+2026-12-14T09:54:09Z   HTTP 503 on NZDJPY/2026/09/14/11h_ticks.bi5; waiting 3 s
+2026-12-14T09:54:09Z   HTTP 503 on GBPUSD/2026/09/14/11h_ticks.bi5; waiting 40 s
+2026-12-14T09:54:11Z   HTTP 503 on NZDUSD/2026/09/14/11h_ticks.bi5; waiting 3 s
+2026-12-14T09:54:12Z   HTTP 503 on NZDJPY/2026/09/14/11h_ticks.bi5; waiting 10 s
+2026-12-14T09:54:14Z   HTTP 503 on NZDUSD/2026/09/14/11h_ticks.bi5; waiting 10 s
+2026-12-14T09:54:22Z   HTTP 503 on NZDJPY/2026/09/14/11h_ticks.bi5; waiting 20 s
+2026-12-14T09:54:39Z   HTTP 503 on GBPNZD/2026/09/14/11h_ticks.bi5; waiting 40 s
+2026-12-14T09:54:39Z   HTTP 503 on NZDUSD/2026/09/14/11h_ticks.bi5; waiting 20 s
+2026-12-14T09:54:43Z   HTTP 503 on NZDJPY/2026/09/14/11h_ticks.bi5; waiting 40 s
+2026-12-14T09:54:49Z   HTTP 503 on GBPUSD/2026/09/14/11h_ticks.bi5; waiting 60 s
+2026-12-14T09:55:22Z   HTTP 503 on USDCAD/2026/09/14/11h_ticks.bi5; waiting 3 s
+2026-12-14T09:55:25Z   HTTP 503 on USDCAD/2026/09/14/11h_ticks.bi5; waiting 10 s
+2026-12-14T09:55:28Z   HTTP 503 on GBPNZD/2026/09/14/11h_ticks.bi5; waiting 60 s
+2026-12-14T09:55:29Z   HTTP 503 on NZDJPY/2026/09/14/11h_ticks.bi5; waiting 60 s
+2026-12-14T09:55:44Z   HTTP 503 on USDCAD/2026/09/14/11h_ticks.bi5; waiting 20 s
+2026-12-14T09:56:06Z   HTTP 503 on USDCAD/2026/09/14/11h_ticks.bi5; waiting 40 s
+2026-12-14T09:56:18Z   HTTP 503 on USDCHF/2026/09/14/11h_ticks.bi5; waiting 10 s
+2026-12-14T09:56:28Z   HTTP 503 on USDCHF/2026/09/14/11h_ticks.bi5; waiting 20 s
+2026-12-14T09:56:47Z   HTTP 503 on USDCAD/2026/09/14/11h_ticks.bi5; waiting 60 s
+2026-12-14T09:56:48Z   HTTP 503 on USDCHF/2026/09/14/11h_ticks.bi5; waiting 40 s
+2026-12-14T09:58:09Z forecast 65/123: fetch failed (GBPNZD/2026/09/14/11h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T09:59:43Z forecast 65/123 logged (requests so far 2834)
+2026-12-14T10:02:32Z   HTTP 503 on NZDUSD/2026/09/14/12h_ticks.bi5; waiting 3 s
+2026-12-14T10:02:35Z   HTTP 503 on USDCHF/2026/09/14/12h_ticks.bi5; waiting 3 s
+2026-12-14T10:02:38Z   HTTP 503 on USDCHF/2026/09/14/12h_ticks.bi5; waiting 10 s
+2026-12-14T10:02:53Z   HTTP 503 on USDCAD/2026/09/14/12h_ticks.bi5; waiting 3 s
+2026-12-14T10:02:53Z   HTTP 503 on NZDCHF/2026/09/14/12h_ticks.bi5; waiting 10 s
+2026-12-14T10:02:53Z   HTTP 503 on NZDUSD/2026/09/14/12h_ticks.bi5; waiting 10 s
+2026-12-14T10:02:53Z   HTTP 503 on USDCHF/2026/09/14/12h_ticks.bi5; waiting 20 s
+2026-12-14T10:02:56Z   HTTP 503 on USDCAD/2026/09/14/12h_ticks.bi5; waiting 10 s
+2026-12-14T10:03:10Z   HTTP 503 on NZDCHF/2026/09/14/12h_ticks.bi5; waiting 20 s
+2026-12-14T10:03:11Z   HTTP 503 on NZDUSD/2026/09/14/12h_ticks.bi5; waiting 20 s
+2026-12-14T10:03:11Z   HTTP 503 on USDCAD/2026/09/14/12h_ticks.bi5; waiting 20 s
+2026-12-14T10:03:13Z   HTTP 503 on USDCHF/2026/09/14/12h_ticks.bi5; waiting 40 s
+2026-12-14T10:03:35Z   HTTP 503 on NZDUSD/2026/09/14/12h_ticks.bi5; waiting 40 s
+2026-12-14T10:03:36Z   HTTP 503 on NZDCHF/2026/09/14/12h_ticks.bi5; waiting 40 s
+2026-12-14T10:03:36Z   HTTP 503 on USDCAD/2026/09/14/12h_ticks.bi5; waiting 40 s
+2026-12-14T10:04:01Z   HTTP 503 on USDCHF/2026/09/14/12h_ticks.bi5; waiting 60 s
+2026-12-14T10:04:36Z   HTTP 503 on NZDUSD/2026/09/14/12h_ticks.bi5; waiting 60 s
+2026-12-14T10:04:36Z   HTTP 503 on USDCAD/2026/09/14/12h_ticks.bi5; waiting 60 s
+2026-12-14T10:04:36Z   HTTP 503 on NZDCHF/2026/09/14/12h_ticks.bi5; waiting 60 s
+2026-12-14T10:06:41Z forecast 66/123: fetch failed (NZDUSD/2026/09/14/12h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T10:08:11Z forecast 66/123 logged (requests so far 2884)
+2026-12-14T10:11:07Z forecast 67/123 logged (requests so far 2925)
+2026-12-14T10:11:22Z   HTTP 503 on AUDNZD/2026/09/14/14h_ticks.bi5; waiting 3 s
+2026-12-14T10:11:22Z   HTTP 503 on AUDCAD/2026/09/14/14h_ticks.bi5; waiting 3 s
+2026-12-14T10:11:25Z   HTTP 503 on AUDNZD/2026/09/14/14h_ticks.bi5; waiting 10 s
+2026-12-14T10:11:25Z   HTTP 503 on AUDCAD/2026/09/14/14h_ticks.bi5; waiting 10 s
+2026-12-14T10:11:26Z   HTTP 503 on AUDUSD/2026/09/14/14h_ticks.bi5; waiting 3 s
+2026-12-14T10:11:29Z   HTTP 503 on AUDUSD/2026/09/14/14h_ticks.bi5; waiting 10 s
+2026-12-14T10:11:45Z   HTTP 503 on CADJPY/2026/09/14/14h_ticks.bi5; waiting 3 s
+2026-12-14T10:11:46Z   HTTP 503 on AUDNZD/2026/09/14/14h_ticks.bi5; waiting 20 s
+2026-12-14T10:11:58Z   HTTP 503 on AUDUSD/2026/09/14/14h_ticks.bi5; waiting 20 s
+2026-12-14T10:11:58Z   HTTP 503 on CADJPY/2026/09/14/14h_ticks.bi5; waiting 10 s
+2026-12-14T10:11:58Z   HTTP 503 on CADCHF/2026/09/14/14h_ticks.bi5; waiting 10 s
+2026-12-14T10:12:15Z   HTTP 503 on AUDNZD/2026/09/14/14h_ticks.bi5; waiting 40 s
+2026-12-14T10:12:16Z   HTTP 503 on CADJPY/2026/09/14/14h_ticks.bi5; waiting 20 s
+2026-12-14T10:12:16Z   HTTP 503 on CADCHF/2026/09/14/14h_ticks.bi5; waiting 20 s
+2026-12-14T10:12:18Z   HTTP 503 on AUDUSD/2026/09/14/14h_ticks.bi5; waiting 40 s
+2026-12-14T10:12:36Z   HTTP 503 on CADCHF/2026/09/14/14h_ticks.bi5; waiting 40 s
+2026-12-14T10:12:58Z   HTTP 503 on AUDUSD/2026/09/14/14h_ticks.bi5; waiting 60 s
+2026-12-14T10:13:13Z   HTTP 503 on AUDNZD/2026/09/14/14h_ticks.bi5; waiting 60 s
+2026-12-14T10:15:06Z forecast 68/123: fetch failed (AUDNZD/2026/09/14/14h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T10:18:09Z forecast 68/123 logged (requests so far 2956)
+2026-12-14T10:18:33Z   HTTP 503 on AUDCAD/2026/09/14/15h_ticks.bi5; waiting 10 s
+2026-12-14T10:18:33Z   HTTP 503 on AUDCHF/2026/09/14/15h_ticks.bi5; waiting 10 s
+2026-12-14T10:18:37Z   HTTP 503 on AUDNZD/2026/09/14/15h_ticks.bi5; waiting 10 s
+2026-12-14T10:18:43Z   HTTP 503 on AUDCHF/2026/09/14/15h_ticks.bi5; waiting 20 s
+2026-12-14T10:19:05Z   HTTP 503 on CADJPY/2026/09/14/15h_ticks.bi5; waiting 3 s
+2026-12-14T10:19:15Z   HTTP 503 on CADCHF/2026/09/14/15h_ticks.bi5; waiting 10 s
+2026-12-14T10:19:36Z   HTTP 503 on CADCHF/2026/09/14/15h_ticks.bi5; waiting 20 s
+2026-12-14T10:19:36Z   HTTP 503 on AUDCAD/2026/09/14/15h_ticks.bi5; waiting 40 s
+2026-12-14T10:19:43Z   HTTP 503 on CADJPY/2026/09/14/15h_ticks.bi5; waiting 20 s
+2026-12-14T10:19:58Z   HTTP 503 on AUDCHF/2026/09/14/15h_ticks.bi5; waiting 60 s
+2026-12-14T10:20:03Z   HTTP 503 on CADJPY/2026/09/14/15h_ticks.bi5; waiting 40 s
+2026-12-14T10:20:24Z   HTTP 503 on AUDCAD/2026/09/14/15h_ticks.bi5; waiting 60 s
+2026-12-14T10:20:56Z   HTTP 503 on CADCHF/2026/09/14/15h_ticks.bi5; waiting 60 s
+2026-12-14T10:20:59Z   HTTP 503 on CHFJPY/2026/09/14/15h_ticks.bi5; waiting 3 s
+2026-12-14T10:22:17Z forecast 69/123: fetch failed (AUDCHF/2026/09/14/15h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T10:26:16Z forecast 69/123 logged (requests so far 3001)
+2026-12-14T10:26:41Z   HTTP 503 on AUDNZD/2026/09/14/16h_ticks.bi5; waiting 10 s
+2026-12-14T10:26:41Z   HTTP 503 on AUDCHF/2026/09/14/16h_ticks.bi5; waiting 10 s
+2026-12-14T10:26:42Z   HTTP 503 on AUDJPY/2026/09/14/16h_ticks.bi5; waiting 10 s
+2026-12-14T10:26:42Z   HTTP 503 on AUDCAD/2026/09/14/16h_ticks.bi5; waiting 10 s
+2026-12-14T10:26:57Z   HTTP 503 on AUDCHF/2026/09/14/16h_ticks.bi5; waiting 20 s
+2026-12-14T10:26:57Z   HTTP 503 on AUDNZD/2026/09/14/16h_ticks.bi5; waiting 20 s
+2026-12-14T10:27:19Z   HTTP 503 on AUDNZD/2026/09/14/16h_ticks.bi5; waiting 40 s
+2026-12-14T10:27:22Z   HTTP 503 on AUDCHF/2026/09/14/16h_ticks.bi5; waiting 40 s
+2026-12-14T10:27:40Z   HTTP 503 on AUDJPY/2026/09/14/16h_ticks.bi5; waiting 40 s
+2026-12-14T10:27:47Z   HTTP 503 on AUDCAD/2026/09/14/16h_ticks.bi5; waiting 40 s
+2026-12-14T10:28:12Z   HTTP 503 on AUDCHF/2026/09/14/16h_ticks.bi5; waiting 60 s
+2026-12-14T10:28:20Z   HTTP 503 on AUDJPY/2026/09/14/16h_ticks.bi5; waiting 60 s
+2026-12-14T10:28:24Z   HTTP 503 on AUDUSD/2026/09/14/16h_ticks.bi5; waiting 3 s
+2026-12-14T10:28:36Z   HTTP 503 on AUDUSD/2026/09/14/16h_ticks.bi5; waiting 10 s
+2026-12-14T10:28:36Z   HTTP 503 on AUDCAD/2026/09/14/16h_ticks.bi5; waiting 60 s
+2026-12-14T10:29:26Z   HTTP 503 on CADJPY/2026/09/14/16h_ticks.bi5; waiting 3 s
+2026-12-14T10:29:29Z   HTTP 503 on CADJPY/2026/09/14/16h_ticks.bi5; waiting 10 s
+2026-12-14T10:29:40Z   HTTP 503 on CADJPY/2026/09/14/16h_ticks.bi5; waiting 20 s
+2026-12-14T10:29:54Z   HTTP 503 on AUDUSD/2026/09/14/16h_ticks.bi5; waiting 40 s
+2026-12-14T10:30:58Z forecast 70/123: fetch failed (AUDCAD/2026/09/14/16h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T10:35:01Z forecast 70/123 logged (requests so far 3042)
+2026-12-14T10:35:55Z   HTTP 503 on EURJPY/2026/09/14/17h_ticks.bi5; waiting 3 s
+2026-12-14T10:35:58Z   HTTP 503 on EURJPY/2026/09/14/17h_ticks.bi5; waiting 10 s
+2026-12-14T10:35:58Z   HTTP 503 on EURNZD/2026/09/14/17h_ticks.bi5; waiting 3 s
+2026-12-14T10:36:02Z   HTTP 503 on EURUSD/2026/09/14/17h_ticks.bi5; waiting 3 s
+2026-12-14T10:36:06Z   HTTP 503 on EURUSD/2026/09/14/17h_ticks.bi5; waiting 10 s
+2026-12-14T10:36:25Z   HTTP 503 on GBPAUD/2026/09/14/17h_ticks.bi5; waiting 3 s
+2026-12-14T10:36:28Z   HTTP 503 on GBPAUD/2026/09/14/17h_ticks.bi5; waiting 10 s
+2026-12-14T10:36:31Z   HTTP 503 on EURJPY/2026/09/14/17h_ticks.bi5; waiting 20 s
+2026-12-14T10:36:31Z   HTTP 503 on EURUSD/2026/09/14/17h_ticks.bi5; waiting 20 s
+2026-12-14T10:36:39Z   HTTP 503 on GBPAUD/2026/09/14/17h_ticks.bi5; waiting 20 s
+2026-12-14T10:36:39Z   HTTP 503 on EURCHF/2026/09/14/17h_ticks.bi5; waiting 20 s
+2026-12-14T10:36:55Z   HTTP 503 on EURJPY/2026/09/14/17h_ticks.bi5; waiting 40 s
+2026-12-14T10:36:59Z   HTTP 503 on GBPAUD/2026/09/14/17h_ticks.bi5; waiting 40 s
+2026-12-14T10:36:59Z   HTTP 503 on EURCHF/2026/09/14/17h_ticks.bi5; waiting 40 s
+2026-12-14T10:37:39Z   HTTP 503 on GBPAUD/2026/09/14/17h_ticks.bi5; waiting 60 s
+2026-12-14T10:37:39Z   HTTP 503 on EURCHF/2026/09/14/17h_ticks.bi5; waiting 60 s
+2026-12-14T10:37:46Z   HTTP 503 on EURJPY/2026/09/14/17h_ticks.bi5; waiting 60 s
+2026-12-14T10:37:46Z   HTTP 503 on EURUSD/2026/09/14/17h_ticks.bi5; waiting 60 s
+2026-12-14T10:39:39Z forecast 71/123: fetch failed (EURCHF/2026/09/14/17h_ticks.bi5: URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))); retry in 60 s
+2026-12-14T10:42:22Z forecast 71/123 logged (requests so far 3077)
+2026-12-14T10:43:47Z   HTTP 503 on EURNZD/2026/09/14/18h_ticks.bi5; waiting 3 s
+2026-12-14T10:43:50Z   HTTP 503 on EURNZD/2026/09/14/18h_ticks.bi5; waiting 10 s
+2026-12-14T10:43:52Z   HTTP 503 on EURCAD/2026/09/14/18h_ticks.bi5; waiting 10 s
+2026-12-14T10:44:08Z   HTTP 503 on EURNZD/2026/09/14/18h_ticks.bi5; waiting 20 s
+2026-12-14T10:44:08Z   HTTP 503 on EURCAD/2026/09/14/18h_ticks.bi5; waiting 20 s
+2026-12-14T10:44:24Z   HTTP 503 on EURUSD/2026/09/14/18h_ticks.bi5; waiting 3 s
+2026-12-14T10:44:27Z   HTTP 503 on EURJPY/2026/09/14/18h_ticks.bi5; waiting 10 s
+2026-12-14T10:44:27Z   HTTP 503 on EURUSD/2026/09/14/18h_ticks.bi5; waiting 10 s
+2026-12-14T10:44:28Z   HTTP 503 on EURNZD/2026/09/14/18h_ticks.bi5; waiting 40 s
+2026-12-14T10:44:46Z   HTTP 503 on EURJPY/2026/09/14/18h_ticks.bi5; waiting 20 s
+2026-12-14T10:44:46Z   HTTP 503 on EURUSD/2026/09/14/18h_ticks.bi5; waiting 20 s
+2026-12-14T10:44:48Z   HTTP 503 on EURCAD/2026/09/14/18h_ticks.bi5; waiting 40 s
+2026-12-14T10:45:07Z   HTTP 503 on EURUSD/2026/09/14/18h_ticks.bi5; waiting 40 s
+2026-12-14T10:45:09Z   HTTP 503 on EURNZD/2026/09/14/18h_ticks.bi5; waiting 60 s
+2026-12-14T10:45:47Z   HTTP 503 on EURUSD/2026/09/14/18h_ticks.bi5; waiting 60 s
+2026-12-14T10:46:03Z   HTTP 503 on EURJPY/2026/09/14/18h_ticks.bi5; waiting 60 s
+2026-12-14T10:47:22Z forecast 72/123: fetch failed (EURJPY/2026/09/14/18h_ticks.bi5: URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))); retry in 60 s
+2026-12-14T10:48:55Z forecast 72/123 logged (requests so far 3106)
+2026-12-14T10:51:44Z   HTTP 503 on NZDCAD/2026/09/14/19h_ticks.bi5; waiting 3 s
+2026-12-14T10:51:45Z   HTTP 503 on NZDJPY/2026/09/14/19h_ticks.bi5; waiting 3 s
+2026-12-14T10:51:56Z   HTTP 503 on USDCAD/2026/09/14/19h_ticks.bi5; waiting 3 s
+2026-12-14T10:51:58Z   HTTP 503 on NZDJPY/2026/09/14/19h_ticks.bi5; waiting 10 s
+2026-12-14T10:51:58Z   HTTP 503 on GBPNZD/2026/09/14/19h_ticks.bi5; waiting 20 s
+2026-12-14T10:51:59Z   HTTP 503 on USDCAD/2026/09/14/19h_ticks.bi5; waiting 10 s
+2026-12-14T10:52:00Z   HTTP 503 on USDCHF/2026/09/14/19h_ticks.bi5; waiting 3 s
+2026-12-14T10:52:16Z   HTTP 503 on NZDJPY/2026/09/14/19h_ticks.bi5; waiting 20 s
+2026-12-14T10:52:18Z   HTTP 503 on GBPNZD/2026/09/14/19h_ticks.bi5; waiting 40 s
+2026-12-14T10:52:37Z   HTTP 503 on NZDJPY/2026/09/14/19h_ticks.bi5; waiting 40 s
+2026-12-14T10:52:52Z   HTTP 503 on USDCHF/2026/09/14/19h_ticks.bi5; waiting 20 s
+2026-12-14T10:52:54Z   HTTP 503 on USDCAD/2026/09/14/19h_ticks.bi5; waiting 40 s
+2026-12-14T10:52:59Z   HTTP 503 on GBPNZD/2026/09/14/19h_ticks.bi5; waiting 60 s
+2026-12-14T10:53:12Z   HTTP 503 on USDCHF/2026/09/14/19h_ticks.bi5; waiting 40 s
+2026-12-14T10:53:17Z   HTTP 503 on NZDJPY/2026/09/14/19h_ticks.bi5; waiting 60 s
+2026-12-14T10:53:43Z   HTTP 503 on USDCAD/2026/09/14/19h_ticks.bi5; waiting 60 s
+2026-12-14T10:54:02Z   HTTP 503 on USDCHF/2026/09/14/19h_ticks.bi5; waiting 60 s
+2026-12-14T10:54:03Z   HTTP 503 on USDJPY/2026/09/14/19h_ticks.bi5; waiting 3 s
+2026-12-14T10:54:06Z   HTTP 503 on USDJPY/2026/09/14/19h_ticks.bi5; waiting 10 s
+2026-12-14T10:54:36Z   HTTP 503 on USDJPY/2026/09/14/19h_ticks.bi5; waiting 20 s
+2026-12-14T10:55:08Z forecast 73/123: fetch failed (GBPNZD/2026/09/14/19h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T10:56:39Z forecast 73/123 logged (requests so far 3141)
+2026-12-14T11:00:03Z   HTTP 503 on USDCAD/2026/09/14/20h_ticks.bi5; waiting 10 s
+2026-12-14T11:00:34Z forecast 74/123 logged (requests so far 3192)
+2026-12-14T11:00:46Z   HTTP 503 on AUDNZD/2026/09/14/21h_ticks.bi5; waiting 3 s
+2026-12-14T11:00:49Z   HTTP 503 on AUDNZD/2026/09/14/21h_ticks.bi5; waiting 10 s
+2026-12-14T11:01:00Z   HTTP 503 on AUDNZD/2026/09/14/21h_ticks.bi5; waiting 20 s
+2026-12-14T11:01:03Z   HTTP 503 on AUDCHF/2026/09/14/21h_ticks.bi5; waiting 10 s
+2026-12-14T11:01:03Z   HTTP 503 on AUDCAD/2026/09/14/21h_ticks.bi5; waiting 10 s
+2026-12-14T11:01:27Z   HTTP 503 on AUDUSD/2026/09/14/21h_ticks.bi5; waiting 3 s
+2026-12-14T11:01:38Z   HTTP 503 on AUDNZD/2026/09/14/21h_ticks.bi5; waiting 40 s
+2026-12-14T11:01:38Z   HTTP 503 on AUDUSD/2026/09/14/21h_ticks.bi5; waiting 10 s
+2026-12-14T11:01:38Z   HTTP 503 on AUDJPY/2026/09/14/21h_ticks.bi5; waiting 20 s
+2026-12-14T11:02:00Z   HTTP 503 on AUDUSD/2026/09/14/21h_ticks.bi5; waiting 20 s
+2026-12-14T11:02:00Z   HTTP 503 on AUDJPY/2026/09/14/21h_ticks.bi5; waiting 40 s
+2026-12-14T11:02:27Z   HTTP 503 on AUDUSD/2026/09/14/21h_ticks.bi5; waiting 40 s
+2026-12-14T11:05:57Z forecast 75/123 logged (requests so far 3254)
+2026-12-14T11:08:49Z forecast 76/123 logged (requests so far 3299)
+2026-12-14T11:09:02Z   HTTP 503 on CADCHF/2026/09/14/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T11:09:05Z   HTTP 503 on CADCHF/2026/09/14/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T11:09:24Z   HTTP 503 on AUDUSD/2026/09/14/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T11:09:24Z   HTTP 503 on CADJPY/2026/09/14/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T11:09:24Z   HTTP 503 on CHFJPY/2026/09/14/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T11:09:24Z   HTTP 503 on CADCHF/2026/09/14/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T11:09:27Z   HTTP 503 on AUDUSD/2026/09/14/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T11:09:27Z   HTTP 503 on CADJPY/2026/09/14/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T11:09:27Z   HTTP 503 on CHFJPY/2026/09/14/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T11:09:40Z   HTTP 503 on CHFJPY/2026/09/14/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T11:09:40Z   HTTP 503 on CADJPY/2026/09/14/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T11:09:40Z   HTTP 503 on AUDUSD/2026/09/14/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T11:09:44Z   HTTP 503 on CADCHF/2026/09/14/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T11:10:21Z   HTTP 503 on CADJPY/2026/09/14/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T11:10:21Z   HTTP 503 on CHFJPY/2026/09/14/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T11:10:21Z   HTTP 503 on AUDUSD/2026/09/14/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T11:10:25Z   HTTP 503 on CADCHF/2026/09/14/BID_candles_min_1.bi5; waiting 60 s
+2026-12-14T11:12:37Z forecast 77/123: fetch failed (CADCHF/2026/09/14/BID_candles_min_1.bi5: URLError(TimeoutError('_ssl.c:993: The handshake operation timed out'))); retry in 60 s
+2026-12-14T11:14:00Z   HTTP 503 on GBPCAD/2026/09/14/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T11:14:47Z   HTTP 503 on USDJPY/2026/09/14/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T11:15:30Z forecast 77/123 logged (requests so far 3331)
+2026-12-14T11:16:03Z   HTTP 503 on AUDUSD/2026/09/15/00h_ticks.bi5; waiting 3 s
+2026-12-14T11:16:03Z   HTTP 503 on CADJPY/2026/09/15/00h_ticks.bi5; waiting 3 s
+2026-12-14T11:16:17Z   HTTP 503 on EURAUD/2026/09/15/00h_ticks.bi5; waiting 3 s
+2026-12-14T11:16:18Z   HTTP 503 on EURCAD/2026/09/15/00h_ticks.bi5; waiting 3 s
+2026-12-14T11:16:27Z   HTTP 503 on EURCHF/2026/09/15/00h_ticks.bi5; waiting 3 s
+2026-12-14T11:16:47Z   HTTP 503 on EURGBP/2026/09/15/00h_ticks.bi5; waiting 3 s
+2026-12-14T11:16:47Z   HTTP 503 on EURCHF/2026/09/15/00h_ticks.bi5; waiting 10 s
+2026-12-14T11:16:50Z   HTTP 503 on EURGBP/2026/09/15/00h_ticks.bi5; waiting 10 s
+2026-12-14T11:16:55Z   HTTP 503 on EURAUD/2026/09/15/00h_ticks.bi5; waiting 20 s
+2026-12-14T11:16:56Z   HTTP 503 on EURCAD/2026/09/15/00h_ticks.bi5; waiting 20 s
+2026-12-14T11:16:57Z   HTTP 503 on EURCHF/2026/09/15/00h_ticks.bi5; waiting 20 s
+2026-12-14T11:17:18Z   HTTP 503 on EURAUD/2026/09/15/00h_ticks.bi5; waiting 40 s
+2026-12-14T11:17:18Z   HTTP 503 on EURCAD/2026/09/15/00h_ticks.bi5; waiting 40 s
+2026-12-14T11:17:18Z   HTTP 503 on EURCHF/2026/09/15/00h_ticks.bi5; waiting 40 s
+2026-12-14T11:17:55Z   HTTP 503 on EURGBP/2026/09/15/00h_ticks.bi5; waiting 40 s
+2026-12-14T11:17:58Z   HTTP 503 on EURAUD/2026/09/15/00h_ticks.bi5; waiting 60 s
+2026-12-14T11:18:15Z   HTTP 503 on EURCHF/2026/09/15/00h_ticks.bi5; waiting 60 s
+2026-12-14T11:18:15Z   HTTP 503 on EURCAD/2026/09/15/00h_ticks.bi5; waiting 60 s
+2026-12-14T11:19:07Z   HTTP 503 on EURNZD/2026/09/15/00h_ticks.bi5; waiting 3 s
+2026-12-14T11:19:10Z   HTTP 503 on EURNZD/2026/09/15/00h_ticks.bi5; waiting 10 s
+2026-12-14T11:19:24Z   HTTP 503 on EURNZD/2026/09/15/00h_ticks.bi5; waiting 20 s
+2026-12-14T11:20:45Z forecast 78/123: fetch failed (EURAUD/2026/09/15/00h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T11:24:09Z forecast 78/123 logged (requests so far 3373)
+2026-12-14T11:24:26Z   HTTP 503 on AUDUSD/2026/09/15/01h_ticks.bi5; waiting 3 s
+2026-12-14T11:24:33Z   HTTP 503 on AUDNZD/2026/09/15/01h_ticks.bi5; waiting 10 s
+2026-12-14T11:24:49Z   HTTP 503 on CADCHF/2026/09/15/01h_ticks.bi5; waiting 3 s
+2026-12-14T11:24:50Z   HTTP 503 on AUDCAD/2026/09/15/01h_ticks.bi5; waiting 10 s
+2026-12-14T11:24:53Z   HTTP 503 on CADCHF/2026/09/15/01h_ticks.bi5; waiting 10 s
+2026-12-14T11:24:54Z   HTTP 503 on CADJPY/2026/09/15/01h_ticks.bi5; waiting 3 s
+2026-12-14T11:24:57Z   HTTP 503 on CADJPY/2026/09/15/01h_ticks.bi5; waiting 10 s
+2026-12-14T11:25:13Z   HTTP 503 on CADJPY/2026/09/15/01h_ticks.bi5; waiting 20 s
+2026-12-14T11:25:13Z   HTTP 503 on CHFJPY/2026/09/15/01h_ticks.bi5; waiting 3 s
+2026-12-14T11:25:17Z   HTTP 503 on EURAUD/2026/09/15/01h_ticks.bi5; waiting 3 s
+2026-12-14T11:25:20Z   HTTP 503 on EURAUD/2026/09/15/01h_ticks.bi5; waiting 10 s
+2026-12-14T11:25:30Z   HTTP 503 on EURAUD/2026/09/15/01h_ticks.bi5; waiting 20 s
+2026-12-14T11:25:49Z   HTTP 503 on AUDNZD/2026/09/15/01h_ticks.bi5; waiting 40 s
+2026-12-14T11:25:50Z   HTTP 503 on EURAUD/2026/09/15/01h_ticks.bi5; waiting 40 s
+2026-12-14T11:25:51Z   HTTP 503 on CHFJPY/2026/09/15/01h_ticks.bi5; waiting 20 s
+2026-12-14T11:25:51Z   HTTP 503 on EURCAD/2026/09/15/01h_ticks.bi5; waiting 3 s
+2026-12-14T11:26:22Z   HTTP 503 on EURCHF/2026/09/15/01h_ticks.bi5; waiting 3 s
+2026-12-14T11:26:25Z   HTTP 503 on EURCHF/2026/09/15/01h_ticks.bi5; waiting 10 s
+2026-12-14T11:26:30Z   HTTP 503 on EURAUD/2026/09/15/01h_ticks.bi5; waiting 60 s
+2026-12-14T11:26:49Z   HTTP 503 on EURGBP/2026/09/15/01h_ticks.bi5; waiting 3 s
+2026-12-14T11:26:49Z   HTTP 503 on EURJPY/2026/09/15/01h_ticks.bi5; waiting 3 s
+2026-12-14T11:26:52Z   HTTP 503 on EURGBP/2026/09/15/01h_ticks.bi5; waiting 10 s
+2026-12-14T11:26:52Z   HTTP 503 on EURJPY/2026/09/15/01h_ticks.bi5; waiting 10 s
+2026-12-14T11:27:05Z   HTTP 503 on EURGBP/2026/09/15/01h_ticks.bi5; waiting 20 s
+2026-12-14T11:27:05Z   HTTP 503 on EURJPY/2026/09/15/01h_ticks.bi5; waiting 20 s
+2026-12-14T11:27:29Z   HTTP 503 on EURGBP/2026/09/15/01h_ticks.bi5; waiting 40 s
+2026-12-14T11:27:29Z   HTTP 503 on EURJPY/2026/09/15/01h_ticks.bi5; waiting 40 s
+2026-12-14T11:27:30Z   HTTP 503 on EURNZD/2026/09/15/01h_ticks.bi5; waiting 3 s
+2026-12-14T11:27:33Z   HTTP 503 on EURNZD/2026/09/15/01h_ticks.bi5; waiting 10 s
+2026-12-14T11:29:14Z forecast 79/123: fetch failed (AUDNZD/2026/09/15/01h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T11:32:54Z forecast 79/123 logged (requests so far 3411)
+2026-12-14T11:33:54Z   HTTP 503 on GBPCHF/2026/09/15/02h_ticks.bi5; waiting 3 s
+2026-12-14T11:33:54Z   HTTP 503 on GBPJPY/2026/09/15/02h_ticks.bi5; waiting 3 s
+2026-12-14T11:33:57Z   HTTP 503 on GBPCHF/2026/09/15/02h_ticks.bi5; waiting 10 s
+2026-12-14T11:34:11Z   HTTP 503 on GBPAUD/2026/09/15/02h_ticks.bi5; waiting 3 s
+2026-12-14T11:34:11Z   HTTP 503 on GBPCAD/2026/09/15/02h_ticks.bi5; waiting 3 s
+2026-12-14T11:34:11Z   HTTP 503 on GBPJPY/2026/09/15/02h_ticks.bi5; waiting 10 s
+2026-12-14T11:34:11Z   HTTP 503 on GBPCHF/2026/09/15/02h_ticks.bi5; waiting 20 s
+2026-12-14T11:34:14Z   HTTP 503 on GBPAUD/2026/09/15/02h_ticks.bi5; waiting 10 s
+2026-12-14T11:34:14Z   HTTP 503 on GBPCAD/2026/09/15/02h_ticks.bi5; waiting 10 s
+2026-12-14T11:34:28Z   HTTP 503 on GBPJPY/2026/09/15/02h_ticks.bi5; waiting 20 s
+2026-12-14T11:34:28Z   HTTP 503 on GBPCAD/2026/09/15/02h_ticks.bi5; waiting 20 s
+2026-12-14T11:34:30Z   HTTP 503 on GBPAUD/2026/09/15/02h_ticks.bi5; waiting 20 s
+2026-12-14T11:34:31Z   HTTP 503 on GBPCHF/2026/09/15/02h_ticks.bi5; waiting 40 s
+2026-12-14T11:34:48Z   HTTP 503 on GBPCAD/2026/09/15/02h_ticks.bi5; waiting 40 s
+2026-12-14T11:35:05Z   HTTP 503 on GBPJPY/2026/09/15/02h_ticks.bi5; waiting 40 s
+2026-12-14T11:35:05Z   HTTP 503 on GBPAUD/2026/09/15/02h_ticks.bi5; waiting 40 s
+2026-12-14T11:35:28Z   HTTP 503 on GBPCAD/2026/09/15/02h_ticks.bi5; waiting 60 s
+2026-12-14T11:35:30Z   HTTP 503 on GBPCHF/2026/09/15/02h_ticks.bi5; waiting 60 s
+2026-12-14T11:37:21Z forecast 80/123: fetch failed (GBPCAD/2026/09/15/02h_ticks.bi5: URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))); retry in 60 s
+2026-12-14T11:39:11Z forecast 80/123 logged (requests so far 3443)
+2026-12-14T11:41:45Z   HTTP 503 on NZDCAD/2026/09/15/03h_ticks.bi5; waiting 3 s
+2026-12-14T11:41:54Z   HTTP 503 on GBPCHF/2026/09/15/03h_ticks.bi5; waiting 10 s
+2026-12-14T11:41:54Z   HTTP 503 on NZDCHF/2026/09/15/03h_ticks.bi5; waiting 3 s
+2026-12-14T11:41:54Z   HTTP 503 on NZDJPY/2026/09/15/03h_ticks.bi5; waiting 3 s
+2026-12-14T11:41:54Z   HTTP 503 on NZDCAD/2026/09/15/03h_ticks.bi5; waiting 10 s
+2026-12-14T11:41:57Z   HTTP 503 on NZDJPY/2026/09/15/03h_ticks.bi5; waiting 10 s
+2026-12-14T11:41:57Z   HTTP 503 on NZDCHF/2026/09/15/03h_ticks.bi5; waiting 10 s
+2026-12-14T11:42:04Z   HTTP 503 on NZDCAD/2026/09/15/03h_ticks.bi5; waiting 20 s
+2026-12-14T11:42:04Z   HTTP 503 on GBPCHF/2026/09/15/03h_ticks.bi5; waiting 20 s
+2026-12-14T11:42:31Z   HTTP 503 on NZDCHF/2026/09/15/03h_ticks.bi5; waiting 20 s
+2026-12-14T11:42:31Z   HTTP 503 on NZDJPY/2026/09/15/03h_ticks.bi5; waiting 20 s
+2026-12-14T11:43:05Z   HTTP 503 on NZDJPY/2026/09/15/03h_ticks.bi5; waiting 40 s
+2026-12-14T11:43:05Z   HTTP 503 on NZDCHF/2026/09/15/03h_ticks.bi5; waiting 40 s
+2026-12-14T11:43:19Z   HTTP 503 on GBPCHF/2026/09/15/03h_ticks.bi5; waiting 60 s
+2026-12-14T11:44:15Z   HTTP 503 on NZDUSD/2026/09/15/03h_ticks.bi5; waiting 3 s
+2026-12-14T11:44:18Z   HTTP 503 on NZDUSD/2026/09/15/03h_ticks.bi5; waiting 10 s
+2026-12-14T11:45:16Z forecast 81/123: fetch failed (NZDCAD/2026/09/15/03h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T11:46:49Z forecast 81/123 logged (requests so far 3484)
+2026-12-14T11:49:23Z   HTTP 503 on NZDUSD/2026/09/15/04h_ticks.bi5; waiting 3 s
+2026-12-14T11:49:26Z   HTTP 503 on NZDUSD/2026/09/15/04h_ticks.bi5; waiting 10 s
+2026-12-14T11:49:35Z   HTTP 503 on USDCAD/2026/09/15/04h_ticks.bi5; waiting 3 s
+2026-12-14T11:49:53Z   HTTP 503 on USDJPY/2026/09/15/04h_ticks.bi5; waiting 3 s
+2026-12-14T11:49:53Z   HTTP 503 on NZDUSD/2026/09/15/04h_ticks.bi5; waiting 20 s
+2026-12-14T11:49:53Z   HTTP 503 on USDCAD/2026/09/15/04h_ticks.bi5; waiting 10 s
+2026-12-14T11:49:53Z   HTTP 503 on USDCHF/2026/09/15/04h_ticks.bi5; waiting 3 s
+2026-12-14T11:49:56Z   HTTP 503 on USDJPY/2026/09/15/04h_ticks.bi5; waiting 10 s
+2026-12-14T11:49:56Z   HTTP 503 on USDCHF/2026/09/15/04h_ticks.bi5; waiting 10 s
+2026-12-14T11:50:03Z   HTTP 503 on USDCAD/2026/09/15/04h_ticks.bi5; waiting 20 s
+2026-12-14T11:50:17Z   HTTP 503 on NZDUSD/2026/09/15/04h_ticks.bi5; waiting 40 s
+2026-12-14T11:50:23Z   HTTP 503 on USDCAD/2026/09/15/04h_ticks.bi5; waiting 40 s
+2026-12-14T11:51:00Z   HTTP 503 on NZDUSD/2026/09/15/04h_ticks.bi5; waiting 60 s
+2026-12-14T11:51:03Z   HTTP 503 on USDCAD/2026/09/15/04h_ticks.bi5; waiting 60 s
+2026-12-14T11:52:07Z forecast 82/123 logged (requests so far 3542)
+2026-12-14T11:55:00Z forecast 83/123 logged (requests so far 3585)
+2026-12-14T11:57:06Z   HTTP 503 on GBPCHF/2026/09/15/06h_ticks.bi5; waiting 10 s
+2026-12-14T11:57:06Z   HTTP 503 on GBPAUD/2026/09/15/06h_ticks.bi5; waiting 10 s
+2026-12-14T11:57:16Z   HTTP 503 on GBPAUD/2026/09/15/06h_ticks.bi5; waiting 20 s
+2026-12-14T11:57:31Z   HTTP 503 on GBPNZD/2026/09/15/06h_ticks.bi5; waiting 3 s
+2026-12-14T11:57:33Z   HTTP 503 on GBPUSD/2026/09/15/06h_ticks.bi5; waiting 3 s
+2026-12-14T11:57:34Z   HTTP 503 on GBPNZD/2026/09/15/06h_ticks.bi5; waiting 10 s
+2026-12-14T11:57:36Z   HTTP 503 on GBPAUD/2026/09/15/06h_ticks.bi5; waiting 40 s
+2026-12-14T11:57:56Z   HTTP 503 on NZDCHF/2026/09/15/06h_ticks.bi5; waiting 3 s
+2026-12-14T11:58:01Z   HTTP 503 on GBPCHF/2026/09/15/06h_ticks.bi5; waiting 40 s
+2026-12-14T11:58:25Z   HTTP 503 on NZDCAD/2026/09/15/06h_ticks.bi5; waiting 10 s
+2026-12-14T11:58:26Z   HTTP 503 on GBPAUD/2026/09/15/06h_ticks.bi5; waiting 60 s
+2026-12-14T11:58:44Z   HTTP 503 on NZDCAD/2026/09/15/06h_ticks.bi5; waiting 20 s
+2026-12-14T11:58:44Z   HTTP 503 on NZDCHF/2026/09/15/06h_ticks.bi5; waiting 20 s
+2026-12-14T11:59:22Z   HTTP 503 on NZDJPY/2026/09/15/06h_ticks.bi5; waiting 3 s
+2026-12-14T11:59:26Z   HTTP 503 on NZDUSD/2026/09/15/06h_ticks.bi5; waiting 3 s
+2026-12-14T11:59:29Z   HTTP 503 on NZDUSD/2026/09/15/06h_ticks.bi5; waiting 10 s
+2026-12-14T11:59:52Z   HTTP 503 on NZDUSD/2026/09/15/06h_ticks.bi5; waiting 20 s
+2026-12-14T12:00:13Z   HTTP 503 on NZDUSD/2026/09/15/06h_ticks.bi5; waiting 40 s
+2026-12-14T12:00:14Z   HTTP 503 on NZDCAD/2026/09/15/06h_ticks.bi5; waiting 60 s
+2026-12-14T12:00:14Z   HTTP 503 on NZDJPY/2026/09/15/06h_ticks.bi5; waiting 20 s
+2026-12-14T12:01:56Z forecast 84/123: fetch failed (GBPAUD/2026/09/15/06h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T12:03:06Z   HTTP 503 on GBPCHF/2026/09/15/06h_ticks.bi5; waiting 3 s
+2026-12-14T12:03:06Z   HTTP 503 on NZDCAD/2026/09/15/06h_ticks.bi5; waiting 3 s
+2026-12-14T12:03:09Z   HTTP 503 on GBPCHF/2026/09/15/06h_ticks.bi5; waiting 10 s
+2026-12-14T12:03:57Z forecast 84/123 logged (requests so far 3620)
+2026-12-14T12:05:36Z   HTTP 503 on EURCAD/2026/09/15/07h_ticks.bi5; waiting 10 s
+2026-12-14T12:05:40Z   HTTP 503 on EURUSD/2026/09/15/07h_ticks.bi5; waiting 3 s
+2026-12-14T12:05:43Z   HTTP 503 on EURUSD/2026/09/15/07h_ticks.bi5; waiting 10 s
+2026-12-14T12:06:01Z   HTTP 503 on EURNZD/2026/09/15/07h_ticks.bi5; waiting 10 s
+2026-12-14T12:06:01Z   HTTP 503 on EURJPY/2026/09/15/07h_ticks.bi5; waiting 10 s
+2026-12-14T12:06:04Z   HTTP 503 on GBPAUD/2026/09/15/07h_ticks.bi5; waiting 3 s
+2026-12-14T12:06:07Z   HTTP 503 on GBPAUD/2026/09/15/07h_ticks.bi5; waiting 10 s
+2026-12-14T12:06:10Z   HTTP 503 on GBPCAD/2026/09/15/07h_ticks.bi5; waiting 3 s
+2026-12-14T12:06:11Z   HTTP 503 on EURNZD/2026/09/15/07h_ticks.bi5; waiting 20 s
+2026-12-14T12:06:11Z   HTTP 503 on EURJPY/2026/09/15/07h_ticks.bi5; waiting 20 s
+2026-12-14T12:06:24Z   HTTP 503 on GBPCAD/2026/09/15/07h_ticks.bi5; waiting 10 s
+2026-12-14T12:06:24Z   HTTP 503 on GBPAUD/2026/09/15/07h_ticks.bi5; waiting 20 s
+2026-12-14T12:06:59Z forecast 85/123 logged (requests so far 3668)
+2026-12-14T12:07:05Z   HTTP 503 on AUDUSD/2026/09/15/08h_ticks.bi5; waiting 3 s
+2026-12-14T12:07:17Z   HTTP 503 on EURAUD/2026/09/15/08h_ticks.bi5; waiting 3 s
+2026-12-14T12:07:17Z   HTTP 503 on EURCAD/2026/09/15/08h_ticks.bi5; waiting 3 s
+2026-12-14T12:07:18Z   HTTP 503 on AUDUSD/2026/09/15/08h_ticks.bi5; waiting 10 s
+2026-12-14T12:07:37Z   HTTP 503 on CADJPY/2026/09/15/08h_ticks.bi5; waiting 10 s
+2026-12-14T12:08:01Z   HTTP 503 on CADJPY/2026/09/15/08h_ticks.bi5; waiting 20 s
+2026-12-14T12:08:17Z   HTTP 503 on AUDUSD/2026/09/15/08h_ticks.bi5; waiting 40 s
+2026-12-14T12:08:40Z   HTTP 503 on CADJPY/2026/09/15/08h_ticks.bi5; waiting 40 s
+2026-12-14T12:08:41Z   HTTP 503 on EURCAD/2026/09/15/08h_ticks.bi5; waiting 40 s
+2026-12-14T12:08:41Z   HTTP 503 on EURAUD/2026/09/15/08h_ticks.bi5; waiting 40 s
+2026-12-14T12:09:04Z   HTTP 503 on AUDUSD/2026/09/15/08h_ticks.bi5; waiting 60 s
+2026-12-14T12:12:49Z forecast 86/123 logged (requests so far 3729)
+2026-12-14T12:14:20Z   HTTP 503 on EURNZD/2026/09/15/09h_ticks.bi5; waiting 10 s
+2026-12-14T12:14:23Z   HTTP 503 on GBPAUD/2026/09/15/09h_ticks.bi5; waiting 3 s
+2026-12-14T12:14:40Z   HTTP 503 on EURUSD/2026/09/15/09h_ticks.bi5; waiting 10 s
+2026-12-14T12:14:40Z   HTTP 503 on EURNZD/2026/09/15/09h_ticks.bi5; waiting 20 s
+2026-12-14T12:14:43Z   HTTP 503 on GBPCAD/2026/09/15/09h_ticks.bi5; waiting 3 s
+2026-12-14T12:15:06Z   HTTP 503 on GBPCAD/2026/09/15/09h_ticks.bi5; waiting 10 s
+2026-12-14T12:15:16Z   HTTP 503 on GBPCAD/2026/09/15/09h_ticks.bi5; waiting 20 s
+2026-12-14T12:15:39Z   HTTP 503 on GBPJPY/2026/09/15/09h_ticks.bi5; waiting 10 s
+2026-12-14T12:15:39Z   HTTP 503 on GBPCAD/2026/09/15/09h_ticks.bi5; waiting 40 s
+2026-12-14T12:15:58Z   HTTP 503 on EURNZD/2026/09/15/09h_ticks.bi5; waiting 60 s
+2026-12-14T12:16:00Z   HTTP 503 on GBPNZD/2026/09/15/09h_ticks.bi5; waiting 3 s
+2026-12-14T12:16:14Z   HTTP 503 on GBPNZD/2026/09/15/09h_ticks.bi5; waiting 10 s
+2026-12-14T12:16:19Z   HTTP 503 on GBPCAD/2026/09/15/09h_ticks.bi5; waiting 60 s
+2026-12-14T12:16:33Z   HTTP 503 on GBPUSD/2026/09/15/09h_ticks.bi5; waiting 3 s
+2026-12-14T12:16:34Z   HTTP 503 on GBPJPY/2026/09/15/09h_ticks.bi5; waiting 40 s
+2026-12-14T12:16:36Z   HTTP 503 on GBPUSD/2026/09/15/09h_ticks.bi5; waiting 10 s
+2026-12-14T12:16:58Z   HTTP 503 on NZDCAD/2026/09/15/09h_ticks.bi5; waiting 3 s
+2026-12-14T12:17:01Z   HTTP 503 on NZDCAD/2026/09/15/09h_ticks.bi5; waiting 10 s
+2026-12-14T12:17:04Z   HTTP 503 on GBPUSD/2026/09/15/09h_ticks.bi5; waiting 20 s
+2026-12-14T12:17:39Z   HTTP 503 on GBPUSD/2026/09/15/09h_ticks.bi5; waiting 40 s
+2026-12-14T12:19:20Z forecast 87/123: fetch failed (EURNZD/2026/09/15/09h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T12:21:23Z forecast 87/123 logged (requests so far 3764)
+2026-12-14T12:23:37Z   HTTP 503 on USDCHF/2026/09/15/10h_ticks.bi5; waiting 3 s
+2026-12-14T12:23:37Z   HTTP 503 on GBPJPY/2026/09/15/10h_ticks.bi5; waiting 10 s
+2026-12-14T12:23:37Z   HTTP 503 on USDJPY/2026/09/15/10h_ticks.bi5; waiting 3 s
+2026-12-14T12:23:40Z   HTTP 503 on USDCHF/2026/09/15/10h_ticks.bi5; waiting 10 s
+2026-12-14T12:23:40Z   HTTP 503 on USDCAD/2026/09/15/10h_ticks.bi5; waiting 3 s
+2026-12-14T12:23:40Z   HTTP 503 on USDJPY/2026/09/15/10h_ticks.bi5; waiting 10 s
+2026-12-14T12:23:43Z   HTTP 503 on USDCAD/2026/09/15/10h_ticks.bi5; waiting 10 s
+2026-12-14T12:23:47Z   HTTP 503 on GBPJPY/2026/09/15/10h_ticks.bi5; waiting 20 s
+2026-12-14T12:24:00Z   HTTP 503 on USDJPY/2026/09/15/10h_ticks.bi5; waiting 20 s
+2026-12-14T12:24:26Z   HTTP 503 on GBPJPY/2026/09/15/10h_ticks.bi5; waiting 40 s
+2026-12-14T12:24:26Z   HTTP 503 on USDJPY/2026/09/15/10h_ticks.bi5; waiting 40 s
+2026-12-14T12:24:49Z   HTTP 503 on USDCAD/2026/09/15/10h_ticks.bi5; waiting 40 s
+2026-12-14T12:25:12Z   HTTP 503 on GBPJPY/2026/09/15/10h_ticks.bi5; waiting 60 s
+2026-12-14T12:25:12Z   HTTP 503 on USDJPY/2026/09/15/10h_ticks.bi5; waiting 60 s
+2026-12-14T12:25:29Z   HTTP 503 on USDCAD/2026/09/15/10h_ticks.bi5; waiting 60 s
+2026-12-14T12:26:37Z forecast 88/123: fetch failed (USDJPY/2026/09/15/10h_ticks.bi5: URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))); retry in 60 s
+2026-12-14T12:28:10Z forecast 88/123 logged (requests so far 3817)
+2026-12-14T12:29:52Z   HTTP 503 on EURJPY/2026/09/15/11h_ticks.bi5; waiting 10 s
+2026-12-14T12:30:08Z   HTTP 503 on GBPCAD/2026/09/15/11h_ticks.bi5; waiting 3 s
+2026-12-14T12:30:12Z   HTTP 503 on EURUSD/2026/09/15/11h_ticks.bi5; waiting 3 s
+2026-12-14T12:30:12Z   HTTP 503 on GBPCAD/2026/09/15/11h_ticks.bi5; waiting 10 s
+2026-12-14T12:30:13Z   HTTP 503 on EURJPY/2026/09/15/11h_ticks.bi5; waiting 20 s
+2026-12-14T12:30:15Z   HTTP 503 on EURUSD/2026/09/15/11h_ticks.bi5; waiting 10 s
+2026-12-14T12:30:29Z   HTTP 503 on GBPCAD/2026/09/15/11h_ticks.bi5; waiting 20 s
+2026-12-14T12:30:29Z   HTTP 503 on GBPCHF/2026/09/15/11h_ticks.bi5; waiting 3 s
+2026-12-14T12:30:29Z   HTTP 503 on EURUSD/2026/09/15/11h_ticks.bi5; waiting 20 s
+2026-12-14T12:30:32Z   HTTP 503 on GBPCHF/2026/09/15/11h_ticks.bi5; waiting 10 s
+2026-12-14T12:30:33Z   HTTP 503 on EURJPY/2026/09/15/11h_ticks.bi5; waiting 40 s
+2026-12-14T12:31:21Z   HTTP 503 on USDCAD/2026/09/15/11h_ticks.bi5; waiting 3 s
+2026-12-14T12:31:24Z   HTTP 503 on USDCHF/2026/09/15/11h_ticks.bi5; waiting 3 s
+2026-12-14T12:31:24Z   HTTP 503 on USDJPY/2026/09/15/11h_ticks.bi5; waiting 3 s
+2026-12-14T12:31:24Z   HTTP 503 on USDCAD/2026/09/15/11h_ticks.bi5; waiting 10 s
+2026-12-14T12:31:41Z   HTTP 503 on USDCAD/2026/09/15/11h_ticks.bi5; waiting 20 s
+2026-12-14T12:32:01Z   HTTP 503 on USDCAD/2026/09/15/11h_ticks.bi5; waiting 40 s
+2026-12-14T12:32:22Z   HTTP 503 on USDCHF/2026/09/15/11h_ticks.bi5; waiting 20 s
+2026-12-14T12:32:22Z   HTTP 503 on USDJPY/2026/09/15/11h_ticks.bi5; waiting 20 s
+2026-12-14T12:32:46Z   HTTP 503 on USDCAD/2026/09/15/11h_ticks.bi5; waiting 60 s
+2026-12-14T12:32:46Z   HTTP 503 on USDCHF/2026/09/15/11h_ticks.bi5; waiting 40 s
+2026-12-14T12:32:46Z   HTTP 503 on USDJPY/2026/09/15/11h_ticks.bi5; waiting 40 s
+2026-12-14T12:33:40Z   HTTP 503 on USDCHF/2026/09/15/11h_ticks.bi5; waiting 60 s
+2026-12-14T12:34:47Z forecast 89/123: fetch failed (USDCAD/2026/09/15/11h_ticks.bi5: URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))); retry in 60 s
+2026-12-14T12:36:20Z forecast 89/123 logged (requests so far 3868)
+2026-12-14T12:37:02Z   HTTP 503 on EURCHF/2026/09/15/12h_ticks.bi5; waiting 3 s
+2026-12-14T12:37:21Z   HTTP 503 on EURUSD/2026/09/15/12h_ticks.bi5; waiting 3 s
+2026-12-14T12:37:27Z   HTTP 503 on GBPCAD/2026/09/15/12h_ticks.bi5; waiting 3 s
+2026-12-14T12:37:32Z   HTTP 503 on GBPCHF/2026/09/15/12h_ticks.bi5; waiting 3 s
+2026-12-14T12:37:51Z   HTTP 503 on GBPJPY/2026/09/15/12h_ticks.bi5; waiting 3 s
+2026-12-14T12:37:53Z   HTTP 503 on GBPNZD/2026/09/15/12h_ticks.bi5; waiting 3 s
+2026-12-14T12:37:56Z   HTTP 503 on GBPUSD/2026/09/15/12h_ticks.bi5; waiting 3 s
+2026-12-14T12:37:59Z   HTTP 503 on GBPUSD/2026/09/15/12h_ticks.bi5; waiting 10 s
+2026-12-14T12:39:18Z   HTTP 503 on USDCHF/2026/09/15/12h_ticks.bi5; waiting 10 s
+2026-12-14T12:39:35Z   HTTP 503 on USDCAD/2026/09/15/12h_ticks.bi5; waiting 20 s
+2026-12-14T12:39:35Z   HTTP 503 on USDCHF/2026/09/15/12h_ticks.bi5; waiting 20 s
+2026-12-14T12:39:36Z   HTTP 503 on NZDUSD/2026/09/15/12h_ticks.bi5; waiting 20 s
+2026-12-14T12:40:17Z   HTTP 503 on USDCAD/2026/09/15/12h_ticks.bi5; waiting 40 s
+2026-12-14T12:40:17Z   HTTP 503 on USDCHF/2026/09/15/12h_ticks.bi5; waiting 40 s
+2026-12-14T12:40:17Z   HTTP 503 on NZDUSD/2026/09/15/12h_ticks.bi5; waiting 40 s
+2026-12-14T12:42:18Z forecast 90/123: fetch failed (USDCHF/2026/09/15/12h_ticks.bi5: URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))); retry in 60 s
+2026-12-14T12:43:43Z forecast 90/123 logged (requests so far 3913)
+2026-12-14T12:46:57Z forecast 91/123 logged (requests so far 3962)
+2026-12-14T12:47:47Z   HTTP 503 on EURGBP/2026/09/15/14h_ticks.bi5; waiting 3 s
+2026-12-14T12:47:49Z   HTTP 503 on EURNZD/2026/09/15/14h_ticks.bi5; waiting 3 s
+2026-12-14T12:47:50Z   HTTP 503 on CHFJPY/2026/09/15/14h_ticks.bi5; waiting 10 s
+2026-12-14T12:47:51Z   HTTP 503 on EURJPY/2026/09/15/14h_ticks.bi5; waiting 3 s
+2026-12-14T12:47:51Z   HTTP 503 on EURGBP/2026/09/15/14h_ticks.bi5; waiting 10 s
+2026-12-14T12:47:52Z   HTTP 503 on EURNZD/2026/09/15/14h_ticks.bi5; waiting 10 s
+2026-12-14T12:47:54Z   HTTP 503 on EURJPY/2026/09/15/14h_ticks.bi5; waiting 10 s
+2026-12-14T12:48:00Z   HTTP 503 on CHFJPY/2026/09/15/14h_ticks.bi5; waiting 20 s
+2026-12-14T12:48:01Z   HTTP 503 on EURGBP/2026/09/15/14h_ticks.bi5; waiting 20 s
+2026-12-14T12:48:13Z   HTTP 503 on EURNZD/2026/09/15/14h_ticks.bi5; waiting 20 s
+2026-12-14T12:48:13Z   HTTP 503 on EURJPY/2026/09/15/14h_ticks.bi5; waiting 20 s
+2026-12-14T12:48:20Z   HTTP 503 on CHFJPY/2026/09/15/14h_ticks.bi5; waiting 40 s
+2026-12-14T12:48:21Z   HTTP 503 on EURGBP/2026/09/15/14h_ticks.bi5; waiting 40 s
+2026-12-14T12:49:08Z   HTTP 503 on CHFJPY/2026/09/15/14h_ticks.bi5; waiting 60 s
+2026-12-14T12:49:08Z   HTTP 503 on EURGBP/2026/09/15/14h_ticks.bi5; waiting 60 s
+2026-12-14T12:49:42Z   HTTP 503 on EURJPY/2026/09/15/14h_ticks.bi5; waiting 60 s
+2026-12-14T12:49:42Z   HTTP 503 on EURNZD/2026/09/15/14h_ticks.bi5; waiting 60 s
+2026-12-14T12:52:35Z forecast 92/123 logged (requests so far 4023)
+2026-12-14T12:55:43Z   HTTP 503 on USDCHF/2026/09/15/15h_ticks.bi5; waiting 3 s
+2026-12-14T12:55:43Z   HTTP 503 on USDJPY/2026/09/15/15h_ticks.bi5; waiting 3 s
+2026-12-14T12:55:46Z   HTTP 503 on USDCHF/2026/09/15/15h_ticks.bi5; waiting 10 s
+2026-12-14T12:55:51Z   HTTP 503 on USDJPY/2026/09/15/15h_ticks.bi5; waiting 10 s
+2026-12-14T12:56:08Z   HTTP 503 on USDJPY/2026/09/15/15h_ticks.bi5; waiting 20 s
+2026-12-14T12:56:48Z forecast 93/123 logged (requests so far 4074)
+2026-12-14T12:56:48Z   HTTP 503 on AUDCHF/2026/09/15/16h_ticks.bi5; waiting 3 s
+2026-12-14T12:56:48Z   HTTP 503 on AUDCAD/2026/09/15/16h_ticks.bi5; waiting 3 s
+2026-12-14T12:56:48Z   HTTP 503 on AUDNZD/2026/09/15/16h_ticks.bi5; waiting 3 s
+2026-12-14T12:56:48Z   HTTP 503 on AUDJPY/2026/09/15/16h_ticks.bi5; waiting 3 s
+2026-12-14T12:57:03Z   HTTP 503 on AUDUSD/2026/09/15/16h_ticks.bi5; waiting 3 s
+2026-12-14T12:57:15Z   HTTP 503 on AUDUSD/2026/09/15/16h_ticks.bi5; waiting 10 s
+2026-12-14T12:57:15Z   HTTP 503 on CADJPY/2026/09/15/16h_ticks.bi5; waiting 3 s
+2026-12-14T12:57:15Z   HTTP 503 on CADCHF/2026/09/15/16h_ticks.bi5; waiting 3 s
+2026-12-14T12:57:18Z   HTTP 503 on CADJPY/2026/09/15/16h_ticks.bi5; waiting 10 s
+2026-12-14T12:57:18Z   HTTP 503 on CADCHF/2026/09/15/16h_ticks.bi5; waiting 10 s
+2026-12-14T12:57:25Z   HTTP 503 on AUDUSD/2026/09/15/16h_ticks.bi5; waiting 20 s
+2026-12-14T12:57:27Z   HTTP 503 on AUDCAD/2026/09/15/16h_ticks.bi5; waiting 20 s
+2026-12-14T12:57:48Z   HTTP 503 on AUDUSD/2026/09/15/16h_ticks.bi5; waiting 40 s
+2026-12-14T13:01:33Z forecast 94/123 logged (requests so far 4138)
+2026-12-14T13:03:58Z   HTTP 503 on USDCAD/2026/09/15/17h_ticks.bi5; waiting 3 s
+2026-12-14T13:03:59Z   HTTP 503 on NZDCAD/2026/09/15/17h_ticks.bi5; waiting 10 s
+2026-12-14T13:04:01Z   HTTP 503 on USDCAD/2026/09/15/17h_ticks.bi5; waiting 10 s
+2026-12-14T13:04:05Z   HTTP 503 on USDCHF/2026/09/15/17h_ticks.bi5; waiting 3 s
+2026-12-14T13:04:08Z   HTTP 503 on USDCHF/2026/09/15/17h_ticks.bi5; waiting 10 s
+2026-12-14T13:04:15Z   HTTP 503 on USDJPY/2026/09/15/17h_ticks.bi5; waiting 3 s
+2026-12-14T13:04:29Z   HTTP 503 on NZDCAD/2026/09/15/17h_ticks.bi5; waiting 20 s
+2026-12-14T13:04:29Z   HTTP 503 on USDCAD/2026/09/15/17h_ticks.bi5; waiting 20 s
+2026-12-14T13:04:29Z   HTTP 503 on USDCHF/2026/09/15/17h_ticks.bi5; waiting 20 s
+2026-12-14T13:04:29Z   HTTP 503 on USDJPY/2026/09/15/17h_ticks.bi5; waiting 10 s
+2026-12-14T13:04:49Z   HTTP 503 on USDCAD/2026/09/15/17h_ticks.bi5; waiting 40 s
+2026-12-14T13:04:49Z   HTTP 503 on USDCHF/2026/09/15/17h_ticks.bi5; waiting 40 s
+2026-12-14T13:04:49Z   HTTP 503 on NZDCAD/2026/09/15/17h_ticks.bi5; waiting 40 s
+2026-12-14T13:05:28Z   HTTP 503 on USDJPY/2026/09/15/17h_ticks.bi5; waiting 40 s
+2026-12-14T13:05:29Z   HTTP 503 on USDCAD/2026/09/15/17h_ticks.bi5; waiting 60 s
+2026-12-14T13:05:29Z   HTTP 503 on USDCHF/2026/09/15/17h_ticks.bi5; waiting 60 s
+2026-12-14T13:05:29Z   HTTP 503 on NZDCAD/2026/09/15/17h_ticks.bi5; waiting 60 s
+2026-12-14T13:06:16Z   HTTP 503 on USDJPY/2026/09/15/17h_ticks.bi5; waiting 60 s
+2026-12-14T13:07:24Z forecast 95/123: fetch failed (NZDCAD/2026/09/15/17h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T13:08:57Z forecast 95/123 logged (requests so far 4176)
+2026-12-14T13:12:03Z forecast 96/123 logged (requests so far 4221)
+2026-12-14T13:12:29Z   HTTP 503 on EURCHF/2026/09/15/19h_ticks.bi5; waiting 3 s
+2026-12-14T13:12:29Z   HTTP 503 on EURGBP/2026/09/15/19h_ticks.bi5; waiting 3 s
+2026-12-14T13:12:32Z   HTTP 503 on EURGBP/2026/09/15/19h_ticks.bi5; waiting 10 s
+2026-12-14T13:12:34Z   HTTP 503 on EURAUD/2026/09/15/19h_ticks.bi5; waiting 3 s
+2026-12-14T13:12:34Z   HTTP 503 on EURCAD/2026/09/15/19h_ticks.bi5; waiting 3 s
+2026-12-14T13:12:34Z   HTTP 503 on EURCHF/2026/09/15/19h_ticks.bi5; waiting 10 s
+2026-12-14T13:12:37Z   HTTP 503 on EURAUD/2026/09/15/19h_ticks.bi5; waiting 10 s
+2026-12-14T13:12:37Z   HTTP 503 on EURCAD/2026/09/15/19h_ticks.bi5; waiting 10 s
+2026-12-14T13:12:47Z   HTTP 503 on EURCAD/2026/09/15/19h_ticks.bi5; waiting 20 s
+2026-12-14T13:13:07Z   HTTP 503 on EURCHF/2026/09/15/19h_ticks.bi5; waiting 20 s
+2026-12-14T13:13:07Z   HTTP 503 on EURAUD/2026/09/15/19h_ticks.bi5; waiting 20 s
+2026-12-14T13:13:08Z   HTTP 503 on EURCAD/2026/09/15/19h_ticks.bi5; waiting 40 s
+2026-12-14T13:13:34Z   HTTP 503 on EURGBP/2026/09/15/19h_ticks.bi5; waiting 40 s
+2026-12-14T13:13:34Z   HTTP 503 on EURAUD/2026/09/15/19h_ticks.bi5; waiting 40 s
+2026-12-14T13:13:35Z   HTTP 503 on EURCHF/2026/09/15/19h_ticks.bi5; waiting 40 s
+2026-12-14T13:13:48Z   HTTP 503 on EURCAD/2026/09/15/19h_ticks.bi5; waiting 60 s
+2026-12-14T13:14:30Z   HTTP 503 on GBPJPY/2026/09/15/19h_ticks.bi5; waiting 3 s
+2026-12-14T13:14:31Z   HTTP 503 on GBPCHF/2026/09/15/19h_ticks.bi5; waiting 3 s
+2026-12-14T13:14:31Z   HTTP 503 on GBPCAD/2026/09/15/19h_ticks.bi5; waiting 3 s
+2026-12-14T13:14:33Z   HTTP 503 on GBPJPY/2026/09/15/19h_ticks.bi5; waiting 10 s
+2026-12-14T13:14:34Z   HTTP 503 on GBPCAD/2026/09/15/19h_ticks.bi5; waiting 10 s
+2026-12-14T13:14:34Z   HTTP 503 on GBPCHF/2026/09/15/19h_ticks.bi5; waiting 10 s
+2026-12-14T13:14:45Z   HTTP 503 on GBPCAD/2026/09/15/19h_ticks.bi5; waiting 20 s
+2026-12-14T13:14:45Z   HTTP 503 on GBPCHF/2026/09/15/19h_ticks.bi5; waiting 20 s
+2026-12-14T13:17:06Z forecast 97/123 logged (requests so far 4285)
+2026-12-14T13:20:21Z forecast 98/123 logged (requests so far 4334)
+2026-12-14T13:20:59Z   HTTP 503 on USDCAD/2026/09/15/21h_ticks.bi5; waiting 3 s
+2026-12-14T13:20:59Z   HTTP 503 on USDCHF/2026/09/15/21h_ticks.bi5; waiting 3 s
+2026-12-14T13:20:59Z   HTTP 503 on USDJPY/2026/09/15/21h_ticks.bi5; waiting 3 s
+2026-12-14T13:21:02Z   HTTP 503 on USDCHF/2026/09/15/21h_ticks.bi5; waiting 10 s
+2026-12-14T13:21:12Z   HTTP 503 on NZDUSD/2026/09/15/21h_ticks.bi5; waiting 3 s
+2026-12-14T13:21:12Z   HTTP 503 on USDCAD/2026/09/15/21h_ticks.bi5; waiting 10 s
+2026-12-14T13:21:12Z   HTTP 503 on USDCHF/2026/09/15/21h_ticks.bi5; waiting 20 s
+2026-12-14T13:21:15Z   HTTP 503 on NZDUSD/2026/09/15/21h_ticks.bi5; waiting 10 s
+2026-12-14T13:21:28Z   HTTP 503 on USDCAD/2026/09/15/21h_ticks.bi5; waiting 20 s
+2026-12-14T13:21:28Z   HTTP 503 on NZDUSD/2026/09/15/21h_ticks.bi5; waiting 20 s
+2026-12-14T13:21:46Z   HTTP 503 on USDJPY/2026/09/15/21h_ticks.bi5; waiting 20 s
+2026-12-14T13:22:07Z   HTTP 503 on USDJPY/2026/09/15/21h_ticks.bi5; waiting 40 s
+2026-12-14T13:22:51Z   HTTP 503 on USDJPY/2026/09/15/21h_ticks.bi5; waiting 60 s
+2026-12-14T13:22:58Z   HTTP 503 on USDCAD/2026/09/15/21h_ticks.bi5; waiting 60 s
+2026-12-14T13:24:02Z forecast 99/123 logged (requests so far 4381)
+2026-12-14T13:27:07Z   HTTP 503 on USDJPY/2026/09/15/22h_ticks.bi5; waiting 10 s
+2026-12-14T13:27:31Z forecast 100/123 logged (requests so far 4429)
+2026-12-14T13:27:31Z   HTTP 503 on AUDCAD/2026/09/15/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T13:27:31Z   HTTP 503 on AUDNZD/2026/09/15/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T13:27:31Z   HTTP 503 on AUDJPY/2026/09/15/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T13:27:31Z   HTTP 503 on AUDCHF/2026/09/15/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T13:27:34Z   HTTP 503 on AUDCAD/2026/09/15/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T13:27:34Z   HTTP 503 on AUDNZD/2026/09/15/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T13:27:55Z   HTTP 503 on CADJPY/2026/09/15/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T13:29:05Z forecast 101/123 logged (requests so far 4467)
+2026-12-14T13:29:11Z   HTTP 503 on EURJPY/2026/09/16/00h_ticks.bi5; waiting 3 s
+2026-12-14T13:29:11Z   HTTP 503 on EURNZD/2026/09/16/00h_ticks.bi5; waiting 3 s
+2026-12-14T13:29:12Z   HTTP 503 on GBPAUD/2026/09/16/00h_ticks.bi5; waiting 3 s
+2026-12-14T13:29:26Z   HTTP 503 on EURJPY/2026/09/16/00h_ticks.bi5; waiting 10 s
+2026-12-14T13:29:26Z   HTTP 503 on EURNZD/2026/09/16/00h_ticks.bi5; waiting 10 s
+2026-12-14T13:29:31Z   HTTP 503 on GBPCAD/2026/09/16/00h_ticks.bi5; waiting 3 s
+2026-12-14T13:29:36Z   HTTP 503 on EURNZD/2026/09/16/00h_ticks.bi5; waiting 20 s
+2026-12-14T13:29:55Z   HTTP 503 on GBPCAD/2026/09/16/00h_ticks.bi5; waiting 10 s
+2026-12-14T13:29:55Z   HTTP 503 on EURJPY/2026/09/16/00h_ticks.bi5; waiting 20 s
+2026-12-14T13:29:55Z   HTTP 503 on GBPAUD/2026/09/16/00h_ticks.bi5; waiting 20 s
+2026-12-14T13:30:02Z   HTTP 503 on EURNZD/2026/09/16/00h_ticks.bi5; waiting 40 s
+2026-12-14T13:30:05Z   HTTP 503 on GBPCAD/2026/09/16/00h_ticks.bi5; waiting 20 s
+2026-12-14T13:30:17Z   HTTP 503 on GBPAUD/2026/09/16/00h_ticks.bi5; waiting 40 s
+2026-12-14T13:31:07Z   HTTP 503 on GBPAUD/2026/09/16/00h_ticks.bi5; waiting 60 s
+2026-12-14T13:33:01Z forecast 102/123 logged (requests so far 4521)
+2026-12-14T13:36:27Z forecast 103/123 logged (requests so far 4570)
+2026-12-14T13:37:10Z   HTTP 503 on GBPCAD/2026/09/16/02h_ticks.bi5; waiting 3 s
+2026-12-14T13:37:10Z   HTTP 503 on GBPCHF/2026/09/16/02h_ticks.bi5; waiting 3 s
+2026-12-14T13:37:11Z   HTTP 503 on GBPJPY/2026/09/16/02h_ticks.bi5; waiting 3 s
+2026-12-14T13:37:12Z   HTTP 503 on GBPNZD/2026/09/16/02h_ticks.bi5; waiting 3 s
+2026-12-14T13:37:13Z   HTTP 503 on GBPCAD/2026/09/16/02h_ticks.bi5; waiting 10 s
+2026-12-14T13:37:13Z   HTTP 503 on GBPCHF/2026/09/16/02h_ticks.bi5; waiting 10 s
+2026-12-14T13:37:14Z   HTTP 503 on GBPJPY/2026/09/16/02h_ticks.bi5; waiting 10 s
+2026-12-14T13:37:15Z   HTTP 503 on GBPNZD/2026/09/16/02h_ticks.bi5; waiting 10 s
+2026-12-14T13:37:29Z   HTTP 503 on GBPJPY/2026/09/16/02h_ticks.bi5; waiting 20 s
+2026-12-14T13:37:29Z   HTTP 503 on GBPCAD/2026/09/16/02h_ticks.bi5; waiting 20 s
+2026-12-14T13:37:29Z   HTTP 503 on GBPCHF/2026/09/16/02h_ticks.bi5; waiting 20 s
+2026-12-14T13:37:29Z   HTTP 503 on GBPNZD/2026/09/16/02h_ticks.bi5; waiting 20 s
+2026-12-14T13:37:51Z   HTTP 503 on GBPCHF/2026/09/16/02h_ticks.bi5; waiting 40 s
+2026-12-14T13:37:51Z   HTTP 503 on GBPCAD/2026/09/16/02h_ticks.bi5; waiting 40 s
+2026-12-14T13:38:06Z   HTTP 503 on GBPJPY/2026/09/16/02h_ticks.bi5; waiting 40 s
+2026-12-14T13:38:06Z   HTTP 503 on GBPNZD/2026/09/16/02h_ticks.bi5; waiting 40 s
+2026-12-14T13:38:31Z   HTTP 503 on GBPCAD/2026/09/16/02h_ticks.bi5; waiting 60 s
+2026-12-14T13:38:31Z   HTTP 503 on GBPCHF/2026/09/16/02h_ticks.bi5; waiting 60 s
+2026-12-14T13:38:46Z   HTTP 503 on GBPJPY/2026/09/16/02h_ticks.bi5; waiting 60 s
+2026-12-14T13:40:29Z forecast 104/123: fetch failed (GBPCAD/2026/09/16/02h_ticks.bi5: URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))); retry in 60 s
+2026-12-14T13:41:53Z   HTTP 503 on GBPCAD/2026/09/16/02h_ticks.bi5; waiting 10 s
+2026-12-14T13:41:53Z   HTTP 503 on GBPCHF/2026/09/16/02h_ticks.bi5; waiting 10 s
+2026-12-14T13:42:24Z   HTTP 503 on USDCAD/2026/09/16/02h_ticks.bi5; waiting 3 s
+2026-12-14T13:42:40Z   HTTP 503 on USDJPY/2026/09/16/02h_ticks.bi5; waiting 3 s
+2026-12-14T13:42:48Z   HTTP 503 on GBPCAD/2026/09/16/02h_ticks.bi5; waiting 40 s
+2026-12-14T13:44:22Z forecast 104/123 logged (requests so far 4605)
+2026-12-14T13:44:34Z   HTTP 503 on AUDUSD/2026/09/16/03h_ticks.bi5; waiting 3 s
+2026-12-14T13:44:45Z   HTTP 503 on AUDJPY/2026/09/16/03h_ticks.bi5; waiting 10 s
+2026-12-14T13:44:58Z   HTTP 503 on AUDNZD/2026/09/16/03h_ticks.bi5; waiting 10 s
+2026-12-14T13:44:58Z   HTTP 503 on CADCHF/2026/09/16/03h_ticks.bi5; waiting 3 s
+2026-12-14T13:44:58Z   HTTP 503 on AUDJPY/2026/09/16/03h_ticks.bi5; waiting 20 s
+2026-12-14T13:45:01Z   HTTP 503 on CADCHF/2026/09/16/03h_ticks.bi5; waiting 10 s
+2026-12-14T13:45:20Z   HTTP 503 on AUDJPY/2026/09/16/03h_ticks.bi5; waiting 40 s
+2026-12-14T13:45:22Z   HTTP 503 on AUDNZD/2026/09/16/03h_ticks.bi5; waiting 20 s
+2026-12-14T13:45:22Z   HTTP 503 on CADCHF/2026/09/16/03h_ticks.bi5; waiting 20 s
+2026-12-14T13:45:22Z   HTTP 503 on AUDUSD/2026/09/16/03h_ticks.bi5; waiting 20 s
+2026-12-14T13:45:45Z   HTTP 503 on CADCHF/2026/09/16/03h_ticks.bi5; waiting 40 s
+2026-12-14T13:45:45Z   HTTP 503 on AUDNZD/2026/09/16/03h_ticks.bi5; waiting 40 s
+2026-12-14T13:45:45Z   HTTP 503 on AUDUSD/2026/09/16/03h_ticks.bi5; waiting 40 s
+2026-12-14T13:46:19Z   HTTP 503 on CADJPY/2026/09/16/03h_ticks.bi5; waiting 3 s
+2026-12-14T13:46:25Z   HTTP 503 on CADCHF/2026/09/16/03h_ticks.bi5; waiting 60 s
+2026-12-14T13:46:25Z   HTTP 503 on AUDNZD/2026/09/16/03h_ticks.bi5; waiting 60 s
+2026-12-14T13:46:25Z   HTTP 503 on AUDUSD/2026/09/16/03h_ticks.bi5; waiting 60 s
+2026-12-14T13:48:15Z forecast 105/123: fetch failed (CADCHF/2026/09/16/03h_ticks.bi5: URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))); retry in 60 s
+2026-12-14T13:51:28Z forecast 105/123 logged (requests so far 4652)
+2026-12-14T13:52:38Z   HTTP 503 on EURCAD/2026/09/16/04h_ticks.bi5; waiting 10 s
+2026-12-14T13:52:41Z   HTTP 503 on EURGBP/2026/09/16/04h_ticks.bi5; waiting 10 s
+2026-12-14T13:52:44Z   HTTP 503 on EURNZD/2026/09/16/04h_ticks.bi5; waiting 3 s
+2026-12-14T13:52:46Z   HTTP 503 on EURUSD/2026/09/16/04h_ticks.bi5; waiting 3 s
+2026-12-14T13:52:47Z   HTTP 503 on EURNZD/2026/09/16/04h_ticks.bi5; waiting 10 s
+2026-12-14T13:52:48Z   HTTP 503 on EURCAD/2026/09/16/04h_ticks.bi5; waiting 20 s
+2026-12-14T13:52:49Z   HTTP 503 on EURUSD/2026/09/16/04h_ticks.bi5; waiting 10 s
+2026-12-14T13:52:51Z   HTTP 503 on EURGBP/2026/09/16/04h_ticks.bi5; waiting 20 s
+2026-12-14T13:53:02Z   HTTP 503 on EURNZD/2026/09/16/04h_ticks.bi5; waiting 20 s
+2026-12-14T13:53:02Z   HTTP 503 on EURUSD/2026/09/16/04h_ticks.bi5; waiting 20 s
+2026-12-14T13:53:09Z   HTTP 503 on EURCAD/2026/09/16/04h_ticks.bi5; waiting 40 s
+2026-12-14T13:53:26Z   HTTP 503 on EURUSD/2026/09/16/04h_ticks.bi5; waiting 40 s
+2026-12-14T13:53:29Z   HTTP 503 on EURNZD/2026/09/16/04h_ticks.bi5; waiting 40 s
+2026-12-14T13:53:49Z   HTTP 503 on EURCAD/2026/09/16/04h_ticks.bi5; waiting 60 s
+2026-12-14T13:54:09Z   HTTP 503 on EURGBP/2026/09/16/04h_ticks.bi5; waiting 60 s
+2026-12-14T13:56:05Z forecast 106/123: fetch failed (EURGBP/2026/09/16/04h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T13:57:59Z forecast 106/123 logged (requests so far 4681)
+2026-12-14T13:59:55Z   HTTP 503 on GBPCAD/2026/09/16/05h_ticks.bi5; waiting 3 s
+2026-12-14T14:00:09Z   HTTP 503 on GBPNZD/2026/09/16/05h_ticks.bi5; waiting 3 s
+2026-12-14T14:00:09Z   HTTP 503 on GBPCHF/2026/09/16/05h_ticks.bi5; waiting 3 s
+2026-12-14T14:00:10Z   HTTP 503 on GBPUSD/2026/09/16/05h_ticks.bi5; waiting 3 s
+2026-12-14T14:00:12Z   HTTP 503 on GBPNZD/2026/09/16/05h_ticks.bi5; waiting 10 s
+2026-12-14T14:00:12Z   HTTP 503 on GBPCHF/2026/09/16/05h_ticks.bi5; waiting 10 s
+2026-12-14T14:00:13Z   HTTP 503 on GBPUSD/2026/09/16/05h_ticks.bi5; waiting 10 s
+2026-12-14T14:00:15Z   HTTP 503 on GBPJPY/2026/09/16/05h_ticks.bi5; waiting 3 s
+2026-12-14T14:00:57Z   HTTP 503 on GBPJPY/2026/09/16/05h_ticks.bi5; waiting 20 s
+2026-12-14T14:01:10Z   HTTP 503 on NZDCAD/2026/09/16/05h_ticks.bi5; waiting 3 s
+2026-12-14T14:01:10Z   HTTP 503 on NZDCHF/2026/09/16/05h_ticks.bi5; waiting 3 s
+2026-12-14T14:01:51Z   HTTP 503 on NZDCHF/2026/09/16/05h_ticks.bi5; waiting 20 s
+2026-12-14T14:01:51Z   HTTP 503 on NZDCAD/2026/09/16/05h_ticks.bi5; waiting 20 s
+2026-12-14T14:02:17Z   HTTP 503 on GBPUSD/2026/09/16/05h_ticks.bi5; waiting 60 s
+2026-12-14T14:02:17Z   HTTP 503 on NZDCHF/2026/09/16/05h_ticks.bi5; waiting 40 s
+2026-12-14T14:02:17Z   HTTP 503 on GBPJPY/2026/09/16/05h_ticks.bi5; waiting 60 s
+2026-12-14T14:03:10Z   HTTP 503 on NZDCAD/2026/09/16/05h_ticks.bi5; waiting 60 s
+2026-12-14T14:04:43Z forecast 107/123: fetch failed (NZDCAD/2026/09/16/05h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T14:06:12Z forecast 107/123 logged (requests so far 4731)
+2026-12-14T14:08:46Z   HTTP 503 on GBPUSD/2026/09/16/06h_ticks.bi5; waiting 10 s
+2026-12-14T14:08:55Z   HTTP 503 on NZDCHF/2026/09/16/06h_ticks.bi5; waiting 10 s
+2026-12-14T14:08:56Z   HTTP 503 on GBPUSD/2026/09/16/06h_ticks.bi5; waiting 20 s
+2026-12-14T14:09:16Z   HTTP 503 on NZDCAD/2026/09/16/06h_ticks.bi5; waiting 10 s
+2026-12-14T14:09:16Z   HTTP 503 on NZDCHF/2026/09/16/06h_ticks.bi5; waiting 20 s
+2026-12-14T14:09:18Z   HTTP 503 on NZDJPY/2026/09/16/06h_ticks.bi5; waiting 10 s
+2026-12-14T14:09:18Z   HTTP 503 on GBPUSD/2026/09/16/06h_ticks.bi5; waiting 40 s
+2026-12-14T14:09:43Z   HTTP 503 on NZDCAD/2026/09/16/06h_ticks.bi5; waiting 20 s
+2026-12-14T14:09:43Z   HTTP 503 on NZDJPY/2026/09/16/06h_ticks.bi5; waiting 20 s
+2026-12-14T14:09:43Z   HTTP 503 on NZDCHF/2026/09/16/06h_ticks.bi5; waiting 40 s
+2026-12-14T14:10:08Z   HTTP 503 on GBPUSD/2026/09/16/06h_ticks.bi5; waiting 60 s
+2026-12-14T14:10:08Z   HTTP 503 on NZDJPY/2026/09/16/06h_ticks.bi5; waiting 40 s
+2026-12-14T14:10:08Z   HTTP 503 on NZDCAD/2026/09/16/06h_ticks.bi5; waiting 40 s
+2026-12-14T14:10:33Z   HTTP 503 on NZDCHF/2026/09/16/06h_ticks.bi5; waiting 60 s
+2026-12-14T14:11:13Z   HTTP 503 on NZDCAD/2026/09/16/06h_ticks.bi5; waiting 60 s
+2026-12-14T14:11:13Z   HTTP 503 on NZDJPY/2026/09/16/06h_ticks.bi5; waiting 60 s
+2026-12-14T14:11:39Z   HTTP 503 on NZDUSD/2026/09/16/06h_ticks.bi5; waiting 3 s
+2026-12-14T14:12:48Z forecast 108/123: fetch failed (NZDCHF/2026/09/16/06h_ticks.bi5: TimeoutError('The read operation timed out')); retry in 60 s
+2026-12-14T14:14:02Z forecast 108/123 logged (requests so far 4781)
+2026-12-14T14:14:16Z   HTTP 503 on CADCHF/2026/09/16/07h_ticks.bi5; waiting 3 s
+2026-12-14T14:14:16Z   HTTP 503 on CHFJPY/2026/09/16/07h_ticks.bi5; waiting 3 s
+2026-12-14T14:16:41Z forecast 109/123 logged (requests so far 4824)
+2026-12-14T14:17:06Z   HTTP 503 on AUDCAD/2026/09/16/08h_ticks.bi5; waiting 10 s
+2026-12-14T14:17:06Z   HTTP 503 on AUDCHF/2026/09/16/08h_ticks.bi5; waiting 10 s
+2026-12-14T14:17:06Z   HTTP 503 on AUDJPY/2026/09/16/08h_ticks.bi5; waiting 10 s
+2026-12-14T14:17:06Z   HTTP 503 on AUDNZD/2026/09/16/08h_ticks.bi5; waiting 10 s
+2026-12-14T14:17:16Z   HTTP 503 on AUDJPY/2026/09/16/08h_ticks.bi5; waiting 20 s
+2026-12-14T14:18:13Z   HTTP 503 on AUDUSD/2026/09/16/08h_ticks.bi5; waiting 3 s
+2026-12-14T14:18:13Z   HTTP 503 on AUDCAD/2026/09/16/08h_ticks.bi5; waiting 40 s
+2026-12-14T14:18:13Z   HTTP 503 on AUDNZD/2026/09/16/08h_ticks.bi5; waiting 40 s
+2026-12-14T14:18:39Z   HTTP 503 on AUDUSD/2026/09/16/08h_ticks.bi5; waiting 10 s
+2026-12-14T14:18:49Z   HTTP 503 on AUDUSD/2026/09/16/08h_ticks.bi5; waiting 20 s
+2026-12-14T14:18:56Z   HTTP 503 on AUDCHF/2026/09/16/08h_ticks.bi5; waiting 60 s
+2026-12-14T14:19:05Z   HTTP 503 on AUDCAD/2026/09/16/08h_ticks.bi5; waiting 60 s
+2026-12-14T14:19:05Z   HTTP 503 on AUDNZD/2026/09/16/08h_ticks.bi5; waiting 60 s
+2026-12-14T14:19:09Z   HTTP 503 on AUDUSD/2026/09/16/08h_ticks.bi5; waiting 40 s
+2026-12-14T14:20:01Z   HTTP 503 on AUDUSD/2026/09/16/08h_ticks.bi5; waiting 60 s
+2026-12-14T14:21:33Z forecast 110/123: fetch failed (AUDCAD/2026/09/16/08h_ticks.bi5: URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))); retry in 60 s
+2026-12-14T14:25:29Z   HTTP 503 on USDCHF/2026/09/16/08h_ticks.bi5; waiting 10 s
+2026-12-14T14:25:35Z   HTTP 503 on NZDJPY/2026/09/16/08h_ticks.bi5; waiting 20 s
+2026-12-14T14:26:58Z   HTTP 503 on NZDJPY/2026/09/16/08h_ticks.bi5; waiting 60 s
+2026-12-14T14:27:59Z forecast 110/123 logged (requests so far 4867)
+2026-12-14T14:29:31Z forecast 111/123 logged (requests so far 4901)
+2026-12-14T14:32:30Z forecast 112/123 logged (requests so far 4942)
+2026-12-14T14:33:38Z   HTTP 503 on CADJPY/2026/09/16/11h_ticks.bi5; waiting 10 s
+2026-12-14T14:33:41Z   HTTP 503 on CHFJPY/2026/09/16/11h_ticks.bi5; waiting 10 s
+2026-12-14T14:33:49Z   HTTP 503 on EURAUD/2026/09/16/11h_ticks.bi5; waiting 3 s
+2026-12-14T14:33:51Z   HTTP 503 on CHFJPY/2026/09/16/11h_ticks.bi5; waiting 20 s
+2026-12-14T14:34:11Z   HTTP 503 on CHFJPY/2026/09/16/11h_ticks.bi5; waiting 40 s
+2026-12-14T14:34:27Z   HTTP 503 on EURCAD/2026/09/16/11h_ticks.bi5; waiting 3 s
+2026-12-14T14:34:40Z   HTTP 503 on EURCHF/2026/09/16/11h_ticks.bi5; waiting 3 s
+2026-12-14T14:34:40Z   HTTP 503 on GBPJPY/2026/09/16/11h_ticks.bi5; waiting 3 s
+2026-12-14T14:34:40Z   HTTP 503 on GBPCHF/2026/09/16/11h_ticks.bi5; waiting 3 s
+2026-12-14T14:34:43Z   HTTP 503 on EURCHF/2026/09/16/11h_ticks.bi5; waiting 10 s
+2026-12-14T14:34:43Z   HTTP 503 on GBPJPY/2026/09/16/11h_ticks.bi5; waiting 10 s
+2026-12-14T14:34:43Z   HTTP 503 on GBPCHF/2026/09/16/11h_ticks.bi5; waiting 10 s
+2026-12-14T14:34:56Z   HTTP 503 on GBPJPY/2026/09/16/11h_ticks.bi5; waiting 20 s
+2026-12-14T14:34:56Z   HTTP 503 on CHFJPY/2026/09/16/11h_ticks.bi5; waiting 60 s
+2026-12-14T14:34:56Z   HTTP 503 on EURCHF/2026/09/16/11h_ticks.bi5; waiting 20 s
+2026-12-14T14:34:56Z   HTTP 503 on GBPCHF/2026/09/16/11h_ticks.bi5; waiting 20 s
+2026-12-14T14:35:16Z   HTTP 503 on GBPJPY/2026/09/16/11h_ticks.bi5; waiting 40 s
+2026-12-14T14:35:16Z   HTTP 503 on GBPCHF/2026/09/16/11h_ticks.bi5; waiting 40 s
+2026-12-14T14:35:16Z   HTTP 503 on EURCHF/2026/09/16/11h_ticks.bi5; waiting 40 s
+2026-12-14T14:36:02Z   HTTP 503 on EURCHF/2026/09/16/11h_ticks.bi5; waiting 60 s
+2026-12-14T14:36:02Z   HTTP 503 on GBPNZD/2026/09/16/11h_ticks.bi5; waiting 3 s
+2026-12-14T14:36:05Z   HTTP 503 on GBPNZD/2026/09/16/11h_ticks.bi5; waiting 10 s
+2026-12-14T14:36:35Z   HTTP 503 on GBPNZD/2026/09/16/11h_ticks.bi5; waiting 20 s
+2026-12-14T14:37:54Z forecast 113/123: fetch failed (CHFJPY/2026/09/16/11h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T14:40:14Z forecast 113/123 logged (requests so far 4976)
+2026-12-14T14:42:01Z   HTTP 503 on GBPNZD/2026/09/16/12h_ticks.bi5; waiting 3 s
+2026-12-14T14:42:03Z   HTTP 503 on GBPCAD/2026/09/16/12h_ticks.bi5; waiting 10 s
+2026-12-14T14:42:04Z   HTTP 503 on GBPNZD/2026/09/16/12h_ticks.bi5; waiting 10 s
+2026-12-14T14:42:13Z   HTTP 503 on GBPCAD/2026/09/16/12h_ticks.bi5; waiting 20 s
+2026-12-14T14:42:14Z   HTTP 503 on GBPNZD/2026/09/16/12h_ticks.bi5; waiting 20 s
+2026-12-14T14:42:27Z   HTTP 503 on GBPJPY/2026/09/16/12h_ticks.bi5; waiting 10 s
+2026-12-14T14:42:39Z   HTTP 503 on GBPCHF/2026/09/16/12h_ticks.bi5; waiting 10 s
+2026-12-14T14:42:39Z   HTTP 503 on GBPNZD/2026/09/16/12h_ticks.bi5; waiting 40 s
+2026-12-14T14:42:39Z   HTTP 503 on GBPCAD/2026/09/16/12h_ticks.bi5; waiting 40 s
+2026-12-14T14:43:19Z   HTTP 503 on GBPNZD/2026/09/16/12h_ticks.bi5; waiting 60 s
+2026-12-14T14:43:37Z   HTTP 503 on GBPCAD/2026/09/16/12h_ticks.bi5; waiting 60 s
+2026-12-14T14:43:38Z   HTTP 503 on GBPCHF/2026/09/16/12h_ticks.bi5; waiting 40 s
+2026-12-14T14:44:31Z   HTTP 503 on GBPCHF/2026/09/16/12h_ticks.bi5; waiting 60 s
+2026-12-14T14:44:31Z   HTTP 503 on NZDCHF/2026/09/16/12h_ticks.bi5; waiting 3 s
+2026-12-14T14:45:52Z forecast 114/123: fetch failed (GBPCHF/2026/09/16/12h_ticks.bi5: URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond', None, 10060, None))); retry in 60 s
+2026-12-14T14:47:18Z forecast 114/123 logged (requests so far 5008)
+2026-12-14T14:47:58Z   HTTP 503 on EURAUD/2026/09/16/13h_ticks.bi5; waiting 3 s
+2026-12-14T14:47:59Z   HTTP 503 on EURCAD/2026/09/16/13h_ticks.bi5; waiting 3 s
+2026-12-14T14:48:01Z   HTTP 503 on EURAUD/2026/09/16/13h_ticks.bi5; waiting 10 s
+2026-12-14T14:48:02Z   HTTP 503 on EURCAD/2026/09/16/13h_ticks.bi5; waiting 10 s
+2026-12-14T14:48:44Z   HTTP 503 on GBPCAD/2026/09/16/13h_ticks.bi5; waiting 3 s
+2026-12-14T14:48:44Z   HTTP 503 on EURGBP/2026/09/16/13h_ticks.bi5; waiting 10 s
+2026-12-14T14:48:47Z   HTTP 503 on GBPCAD/2026/09/16/13h_ticks.bi5; waiting 10 s
+2026-12-14T14:49:08Z   HTTP 503 on GBPNZD/2026/09/16/13h_ticks.bi5; waiting 3 s
+2026-12-14T14:49:10Z   HTTP 503 on GBPUSD/2026/09/16/13h_ticks.bi5; waiting 3 s
+2026-12-14T14:49:18Z   HTTP 503 on NZDCAD/2026/09/16/13h_ticks.bi5; waiting 3 s
+2026-12-14T14:49:45Z   HTTP 503 on NZDUSD/2026/09/16/13h_ticks.bi5; waiting 3 s
+2026-12-14T14:49:45Z   HTTP 503 on GBPCAD/2026/09/16/13h_ticks.bi5; waiting 40 s
+2026-12-14T14:49:48Z   HTTP 503 on NZDJPY/2026/09/16/13h_ticks.bi5; waiting 3 s
+2026-12-14T14:49:49Z   HTTP 503 on NZDUSD/2026/09/16/13h_ticks.bi5; waiting 10 s
+2026-12-14T14:50:10Z   HTTP 503 on NZDCHF/2026/09/16/13h_ticks.bi5; waiting 10 s
+2026-12-14T14:50:28Z   HTTP 503 on GBPCAD/2026/09/16/13h_ticks.bi5; waiting 60 s
+2026-12-14T14:50:30Z   HTTP 503 on USDCAD/2026/09/16/13h_ticks.bi5; waiting 10 s
+2026-12-14T14:50:33Z   HTTP 503 on USDCHF/2026/09/16/13h_ticks.bi5; waiting 3 s
+2026-12-14T14:50:40Z   HTTP 503 on USDCAD/2026/09/16/13h_ticks.bi5; waiting 20 s
+2026-12-14T14:50:55Z   HTTP 503 on NZDUSD/2026/09/16/13h_ticks.bi5; waiting 40 s
+2026-12-14T14:51:15Z   HTTP 503 on USDJPY/2026/09/16/13h_ticks.bi5; waiting 3 s
+2026-12-14T14:51:18Z   HTTP 503 on USDJPY/2026/09/16/13h_ticks.bi5; waiting 10 s
+2026-12-14T14:51:35Z   HTTP 503 on NZDUSD/2026/09/16/13h_ticks.bi5; waiting 60 s
+2026-12-14T14:52:35Z forecast 115/123: fetch failed (GBPCAD/2026/09/16/13h_ticks.bi5: TimeoutError('The read operation timed out')); retry in 60 s
+2026-12-14T14:54:06Z forecast 115/123 logged (requests so far 5036)
+2026-12-14T14:57:36Z   HTTP 503 on USDJPY/2026/09/16/14h_ticks.bi5; waiting 10 s
+2026-12-14T14:57:46Z   HTTP 503 on USDJPY/2026/09/16/14h_ticks.bi5; waiting 20 s
+2026-12-14T14:58:06Z   HTTP 503 on USDJPY/2026/09/16/14h_ticks.bi5; waiting 40 s
+2026-12-14T14:58:46Z forecast 116/123 logged (requests so far 5090)
+2026-12-14T14:59:02Z   HTTP 503 on NZDCAD/2026/09/16/15h_ticks.bi5; waiting 3 s
+2026-12-14T14:59:02Z   HTTP 503 on NZDCHF/2026/09/16/15h_ticks.bi5; waiting 3 s
+2026-12-14T14:59:05Z   HTTP 503 on NZDCHF/2026/09/16/15h_ticks.bi5; waiting 10 s
+2026-12-14T14:59:16Z   HTTP 503 on GBPUSD/2026/09/16/15h_ticks.bi5; waiting 3 s
+2026-12-14T14:59:16Z   HTTP 503 on NZDJPY/2026/09/16/15h_ticks.bi5; waiting 3 s
+2026-12-14T14:59:16Z   HTTP 503 on NZDCAD/2026/09/16/15h_ticks.bi5; waiting 10 s
+2026-12-14T14:59:18Z   HTTP 503 on NZDCHF/2026/09/16/15h_ticks.bi5; waiting 20 s
+2026-12-14T14:59:19Z   HTTP 503 on NZDJPY/2026/09/16/15h_ticks.bi5; waiting 10 s
+2026-12-14T14:59:19Z   HTTP 503 on GBPUSD/2026/09/16/15h_ticks.bi5; waiting 10 s
+2026-12-14T14:59:34Z   HTTP 503 on NZDCAD/2026/09/16/15h_ticks.bi5; waiting 20 s
+2026-12-14T14:59:34Z   HTTP 503 on GBPUSD/2026/09/16/15h_ticks.bi5; waiting 20 s
+2026-12-14T15:00:14Z   HTTP 503 on NZDJPY/2026/09/16/15h_ticks.bi5; waiting 40 s
+2026-12-14T15:00:37Z   HTTP 503 on NZDCHF/2026/09/16/15h_ticks.bi5; waiting 60 s
+2026-12-14T15:00:56Z   HTTP 503 on GBPUSD/2026/09/16/15h_ticks.bi5; waiting 60 s
+2026-12-14T15:00:56Z   HTTP 503 on NZDCAD/2026/09/16/15h_ticks.bi5; waiting 60 s
+2026-12-14T15:00:56Z   HTTP 503 on NZDJPY/2026/09/16/15h_ticks.bi5; waiting 60 s
+2026-12-14T15:02:40Z forecast 117/123 logged (requests so far 5141)
+2026-12-14T15:06:06Z   HTTP 503 on USDJPY/2026/09/16/16h_ticks.bi5; waiting 10 s
+2026-12-14T15:06:32Z   HTTP 503 on USDJPY/2026/09/16/16h_ticks.bi5; waiting 20 s
+2026-12-14T15:06:58Z   HTTP 503 on USDJPY/2026/09/16/16h_ticks.bi5; waiting 40 s
+2026-12-14T15:07:47Z   HTTP 503 on USDJPY/2026/09/16/16h_ticks.bi5; waiting 60 s
+2026-12-14T15:08:47Z forecast 118/123 logged (requests so far 5195)
+2026-12-14T15:11:49Z forecast 119/123 logged (requests so far 5241)
+2026-12-14T15:13:53Z   HTTP 503 on GBPUSD/2026/09/16/18h_ticks.bi5; waiting 3 s
+2026-12-14T15:13:56Z   HTTP 503 on GBPUSD/2026/09/16/18h_ticks.bi5; waiting 10 s
+2026-12-14T15:14:08Z   HTTP 503 on GBPNZD/2026/09/16/18h_ticks.bi5; waiting 10 s
+2026-12-14T15:14:08Z   HTTP 503 on GBPUSD/2026/09/16/18h_ticks.bi5; waiting 20 s
+2026-12-14T15:14:33Z   HTTP 503 on GBPNZD/2026/09/16/18h_ticks.bi5; waiting 20 s
+2026-12-14T15:14:33Z   HTTP 503 on GBPUSD/2026/09/16/18h_ticks.bi5; waiting 40 s
+2026-12-14T15:14:54Z   HTTP 503 on USDCAD/2026/09/16/18h_ticks.bi5; waiting 3 s
+2026-12-14T15:14:57Z   HTTP 503 on USDCAD/2026/09/16/18h_ticks.bi5; waiting 10 s
+2026-12-14T15:15:00Z   HTTP 503 on GBPNZD/2026/09/16/18h_ticks.bi5; waiting 40 s
+2026-12-14T15:15:17Z   HTTP 503 on GBPUSD/2026/09/16/18h_ticks.bi5; waiting 60 s
+2026-12-14T15:15:18Z   HTTP 503 on USDCHF/2026/09/16/18h_ticks.bi5; waiting 3 s
+2026-12-14T15:15:32Z   HTTP 503 on USDJPY/2026/09/16/18h_ticks.bi5; waiting 3 s
+2026-12-14T15:15:45Z   HTTP 503 on GBPNZD/2026/09/16/18h_ticks.bi5; waiting 60 s
+2026-12-14T15:16:32Z   HTTP 503 on USDJPY/2026/09/16/18h_ticks.bi5; waiting 20 s
+2026-12-14T15:16:53Z   HTTP 503 on USDJPY/2026/09/16/18h_ticks.bi5; waiting 40 s
+2026-12-14T15:17:33Z forecast 120/123: fetch failed (GBPNZD/2026/09/16/18h_ticks.bi5: <HTTPError 503: 'Service Unavailable'>); retry in 60 s
+2026-12-14T15:19:08Z forecast 120/123 logged (requests so far 5276)
+2026-12-14T15:22:32Z   HTTP 503 on GBPUSD/2026/09/16/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T15:22:56Z   HTTP 503 on GBPUSD/2026/09/16/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T15:22:59Z   HTTP 503 on NZDCAD/2026/09/17/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T15:22:59Z   HTTP 503 on GBPNZD/2026/09/17/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T15:23:02Z   HTTP 503 on GBPNZD/2026/09/17/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T15:23:02Z   HTTP 503 on NZDCAD/2026/09/17/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T15:23:03Z   HTTP 503 on GBPJPY/2026/09/17/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T15:23:13Z   HTTP 503 on GBPNZD/2026/09/17/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T15:23:13Z   HTTP 503 on NZDCAD/2026/09/17/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T15:23:27Z   HTTP 503 on GBPJPY/2026/09/17/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T15:23:37Z   HTTP 503 on USDCAD/2026/09/16/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T15:23:40Z   HTTP 503 on USDCAD/2026/09/16/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T15:23:54Z   HTTP 503 on NZDJPY/2026/09/17/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T15:23:54Z   HTTP 503 on NZDUSD/2026/09/16/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T15:23:54Z   HTTP 503 on USDCAD/2026/09/16/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T15:23:58Z   HTTP 503 on GBPJPY/2026/09/17/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T15:23:58Z   HTTP 503 on NZDJPY/2026/09/17/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T15:23:58Z   HTTP 503 on NZDUSD/2026/09/16/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T15:24:31Z   HTTP 503 on NZDJPY/2026/09/17/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T15:24:31Z   HTTP 503 on NZDUSD/2026/09/16/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T15:24:32Z   HTTP 503 on USDCAD/2026/09/17/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T15:24:35Z   HTTP 503 on USDCAD/2026/09/17/BID_candles_min_1.bi5; waiting 10 s
+2026-12-14T15:24:45Z   HTTP 503 on USDCAD/2026/09/17/BID_candles_min_1.bi5; waiting 20 s
+2026-12-14T15:25:05Z   HTTP 503 on USDCAD/2026/09/17/BID_candles_min_1.bi5; waiting 40 s
+2026-12-14T15:25:30Z   HTTP 503 on USDCHF/2026/09/16/BID_candles_min_1.bi5; waiting 3 s
+2026-12-14T15:26:48Z forecast 121/123 logged (requests so far 5383)
+2026-12-14T15:26:49Z forecast 122/123 logged (requests so far 5383)
+2026-12-14T15:30:41Z forecast 123/123 logged (requests so far 5433)
+2026-12-14T15:31:10Z   HTTP 503 on GBPUSD/2026/09/11/20h_ticks.bi5; waiting 5 s
+2026-12-14T15:31:46Z   HTTP 503 on USDJPY/2026/09/11/20h_ticks.bi5; waiting 5 s
+2026-12-14T15:32:20Z   HTTP 503 on USDCHF/2026/09/11/20h_ticks.bi5; waiting 5 s
+2026-12-14T15:32:49Z   HTTP 503 on AUDUSD/2026/09/11/20h_ticks.bi5; waiting 5 s
+2026-12-14T15:32:55Z   HTTP 503 on AUDUSD/2026/09/11/20h_ticks.bi5; waiting 15 s
+2026-12-14T15:33:20Z   HTTP 503 on AUDUSD/2026/09/11/20h_ticks.bi5; waiting 30 s
+2026-12-14T15:34:43Z realised 1/123 logged
+2026-12-14T15:34:43Z realised 2/123 logged
+2026-12-14T15:35:38Z realised 3/123 logged
+2026-12-14T15:35:38Z realised 4/123 logged
+2026-12-14T15:35:38Z realised 5/123 logged
+2026-12-14T15:35:38Z realised 6/123 logged
+2026-12-14T15:35:38Z realised 7/123 logged
+2026-12-14T15:35:38Z realised 8/123 logged
+2026-12-14T15:35:38Z realised 9/123 logged
+2026-12-14T15:35:38Z realised 10/123 logged
+2026-12-14T15:35:38Z realised 11/123 logged
+2026-12-14T15:35:38Z realised 12/123 logged
+2026-12-14T15:35:38Z realised 13/123 logged
+2026-12-14T15:35:39Z realised 14/123 logged
+2026-12-14T15:35:39Z realised 15/123 logged
+2026-12-14T15:35:39Z realised 16/123 logged
+2026-12-14T15:35:39Z realised 17/123 logged
+2026-12-14T15:35:39Z realised 18/123 logged
+2026-12-14T15:35:39Z realised 19/123 logged
+2026-12-14T15:35:39Z realised 20/123 logged
+2026-12-14T15:35:39Z realised 21/123 logged
+2026-12-14T15:35:39Z realised 22/123 logged
+2026-12-14T15:35:39Z realised 23/123 logged
+2026-12-14T15:35:39Z realised 24/123 logged
+2026-12-14T15:35:39Z realised 25/123 logged
+2026-12-14T15:35:39Z realised 26/123 logged
+2026-12-14T15:36:56Z realised 27/123 logged
+2026-12-14T15:36:56Z realised 28/123 logged
+2026-12-14T15:36:56Z realised 29/123 logged
+2026-12-14T15:36:56Z realised 30/123 logged
+2026-12-14T15:36:56Z realised 31/123 logged
+2026-12-14T15:36:56Z realised 32/123 logged
+2026-12-14T15:36:56Z realised 33/123 logged
+2026-12-14T15:36:56Z realised 34/123 logged
+2026-12-14T15:36:56Z realised 35/123 logged
+2026-12-14T15:36:56Z realised 36/123 logged
+2026-12-14T15:36:56Z realised 37/123 logged
+2026-12-14T15:36:56Z realised 38/123 logged
+2026-12-14T15:36:57Z realised 39/123 logged
+2026-12-14T15:36:57Z realised 40/123 logged
+2026-12-14T15:36:57Z realised 41/123 logged
+2026-12-14T15:36:57Z realised 42/123 logged
+2026-12-14T15:36:57Z realised 43/123 logged
+2026-12-14T15:36:57Z realised 44/123 logged
+2026-12-14T15:36:57Z realised 45/123 logged
+2026-12-14T15:36:57Z realised 46/123 logged
+2026-12-14T15:36:57Z realised 47/123 logged
+2026-12-14T15:36:57Z realised 48/123 logged
+2026-12-14T15:36:57Z realised 49/123 logged
+2026-12-14T15:36:57Z realised 50/123 logged
+2026-12-14T15:38:21Z realised 51/123 logged
+2026-12-14T15:38:21Z realised 52/123 logged
+2026-12-14T15:38:21Z realised 53/123 logged
+2026-12-14T15:38:21Z realised 54/123 logged
+2026-12-14T15:38:21Z realised 55/123 logged
+2026-12-14T15:38:21Z realised 56/123 logged
+2026-12-14T15:38:21Z realised 57/123 logged
+2026-12-14T15:38:21Z realised 58/123 logged
+2026-12-14T15:38:21Z realised 59/123 logged
+2026-12-14T15:38:21Z realised 60/123 logged
+2026-12-14T15:38:21Z realised 61/123 logged
+2026-12-14T15:38:22Z realised 62/123 logged
+2026-12-14T15:38:22Z realised 63/123 logged
+2026-12-14T15:38:22Z realised 64/123 logged
+2026-12-14T15:38:22Z realised 65/123 logged
+2026-12-14T15:38:22Z realised 66/123 logged
+2026-12-14T15:38:22Z realised 67/123 logged
+2026-12-14T15:38:22Z realised 68/123 logged
+2026-12-14T15:38:22Z realised 69/123 logged
+2026-12-14T15:38:22Z realised 70/123 logged
+2026-12-14T15:38:22Z realised 71/123 logged
+2026-12-14T15:38:22Z realised 72/123 logged
+2026-12-14T15:38:23Z realised 73/123 logged
+2026-12-14T15:38:23Z realised 74/123 logged
+2026-12-14T15:39:18Z   HTTP 503 on USDCAD/2026/09/14/23h_ticks.bi5; waiting 5 s
+2026-12-14T15:39:23Z   HTTP 503 on USDCAD/2026/09/14/23h_ticks.bi5; waiting 15 s
+2026-12-14T15:39:43Z   HTTP 503 on USDCAD/2026/09/14/23h_ticks.bi5; waiting 30 s
+2026-12-14T15:40:28Z   HTTP 503 on USDCAD/2026/09/14/23h_ticks.bi5; waiting 60 s
+2026-12-14T15:41:28Z   HTTP 503 on USDCAD/2026/09/14/23h_ticks.bi5; waiting 120 s
+2026-12-14T15:43:56Z realised 75/123 logged
+2026-12-14T15:43:56Z realised 76/123 logged
+2026-12-14T15:43:56Z realised 77/123 logged
+2026-12-14T15:43:56Z realised 78/123 logged
+2026-12-14T15:43:56Z realised 79/123 logged
+2026-12-14T15:43:56Z realised 80/123 logged
+2026-12-14T15:43:56Z realised 81/123 logged
+2026-12-14T15:43:56Z realised 82/123 logged
+2026-12-14T15:43:56Z realised 83/123 logged
+2026-12-14T15:43:57Z realised 84/123 logged
+2026-12-14T15:43:57Z realised 85/123 logged
+2026-12-14T15:43:57Z realised 86/123 logged
+2026-12-14T15:43:57Z realised 87/123 logged
+2026-12-14T15:43:57Z realised 88/123 logged
+2026-12-14T15:43:57Z realised 89/123 logged
+2026-12-14T15:43:57Z realised 90/123 logged
+2026-12-14T15:43:57Z realised 91/123 logged
+2026-12-14T15:43:57Z realised 92/123 logged
+2026-12-14T15:43:57Z realised 93/123 logged
+2026-12-14T15:43:57Z realised 94/123 logged
+2026-12-14T15:43:57Z realised 95/123 logged
+2026-12-14T15:43:57Z realised 96/123 logged
+2026-12-14T15:43:58Z realised 97/123 logged
+2026-12-14T15:43:58Z realised 98/123 logged
+2026-12-14T15:45:13Z realised 99/123 logged
+2026-12-14T15:45:13Z realised 100/123 logged
+2026-12-14T15:45:13Z realised 101/123 logged
+2026-12-14T15:45:13Z realised 102/123 logged
+2026-12-14T15:45:13Z realised 103/123 logged
+2026-12-14T15:45:13Z realised 104/123 logged
+2026-12-14T15:45:13Z realised 105/123 logged
+2026-12-14T15:45:13Z realised 106/123 logged
+2026-12-14T15:45:13Z realised 107/123 logged
+2026-12-14T15:45:13Z realised 108/123 logged
+2026-12-14T15:45:14Z realised 109/123 logged
+2026-12-14T15:45:14Z realised 110/123 logged
+2026-12-14T15:45:14Z realised 111/123 logged
+2026-12-14T15:45:14Z realised 112/123 logged
+2026-12-14T15:45:14Z realised 113/123 logged
+2026-12-14T15:45:14Z realised 114/123 logged
+2026-12-14T15:45:14Z realised 115/123 logged
+2026-12-14T15:45:14Z realised 116/123 logged
+2026-12-14T15:45:14Z realised 117/123 logged
+2026-12-14T15:45:14Z realised 118/123 logged
+2026-12-14T15:45:38Z   HTTP 503 on GBPUSD/2026/09/16/19h_ticks.bi5; waiting 5 s
+2026-12-14T15:46:11Z   HTTP 503 on USDJPY/2026/09/16/19h_ticks.bi5; waiting 5 s
+2026-12-14T15:46:16Z   HTTP 503 on USDJPY/2026/09/16/19h_ticks.bi5; waiting 15 s
+2026-12-14T15:46:41Z   HTTP 503 on USDJPY/2026/09/16/19h_ticks.bi5; waiting 30 s
+2026-12-14T15:47:31Z   HTTP 503 on USDCHF/2026/09/16/19h_ticks.bi5; waiting 5 s
+2026-12-14T15:47:39Z   HTTP 503 on USDCHF/2026/09/16/19h_ticks.bi5; waiting 15 s
+2026-12-14T15:48:02Z realised 119/123 logged
+2026-12-14T15:48:12Z realised 120/123 logged
+2026-12-14T15:48:17Z realised 121/123 logged
+2026-12-14T15:48:22Z realised 122/123 logged
+2026-12-14T15:48:26Z realised 123/123 logged
