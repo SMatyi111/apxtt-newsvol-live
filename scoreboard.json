@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T05:24:16Z",
+ "generated_utc": "2026-12-16T05:45:34Z",
  "log_start_utc": "2026-10-19T00:00:00Z",
  "first_formal_read_utc": "2026-12-14T00:00:00Z",
  "pairs": [
@@ -258,7 +258,7 @@
  "dm_pooled_mse_log": {
   "atr": {
    "mean_diff": 0.10795041608410837,
-   "hac_t_lag24": 13.22477028780367,
+   "hac_t_lag24": 13.224770287803667,
    "n_hours": 993
   },
   "sh20": {
@@ -281,7 +281,7 @@
   "model_mse_log": 0.1648975677587445,
   "baseline_mse_log": 0.2007310169292424,
   "mse_ratio": 0.8214852407033381,
-  "hac_t": 3.3160548266169374,
+  "hac_t": 3.316054826616938,
   "hours": 940,
   "reading_if_read_now": "PASS"
  },
