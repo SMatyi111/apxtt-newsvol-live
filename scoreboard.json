@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T13:27:43Z",
+ "generated_utc": "2026-12-25T13:45:56Z",
  "log_start_utc": "2026-10-19T00:00:00Z",
  "first_formal_read_utc": "2026-12-14T00:00:00Z",
  "pairs": [
@@ -17,7 +17,7 @@
   "forecasts": true,
   "realized": true
  },
- "forecast_hours": 1179,
+ "forecast_hours": 1180,
  "late_hours": 0,
  "hours_without_receipt": 1,
  "status": "live",
@@ -29,7 +29,7 @@
   "mean_range_pips": 11.855033018140347,
   "model": {
    "mse_log": 0.16109041328357865,
-   "qlike": 0.4821657662675339,
+   "qlike": 0.4821657662675338,
    "mae_pips": 3.676826173291327,
    "hit25": 0.48907917597418715
   },
@@ -151,7 +151,7 @@
    },
    "atr": {
     "mse_log": 0.25849782753109096,
-    "qlike": 0.8622327157645948,
+    "qlike": 0.8622327157645947,
     "mae_pips": 6.168465760172609,
     "hit25": 0.43500866551126516
    },
@@ -180,7 +180,7 @@
    },
    "sh20": {
     "mse_log": 0.20047832782945174,
-    "qlike": 0.6738069653479724,
+    "qlike": 0.6738069653479722,
     "mae_pips": 3.905477336712739,
     "hit25": 0.43826086956521737
    }
@@ -237,7 +237,7 @@
    "mean_range_pips": 8.375317890595163,
    "model": {
     "mse_log": 0.1577933620784612,
-    "qlike": 0.7368287820562426,
+    "qlike": 0.7368287820562425,
     "mae_pips": 2.561116119071223,
     "hit25": 0.5021682567215958
    },
@@ -258,7 +258,7 @@
  "dm_pooled_mse_log": {
   "atr": {
    "mean_diff": 0.10826316145925612,
-   "hac_t_lag24": 13.843140657137845,
+   "hac_t_lag24": 13.843140657137848,
    "n_hours": 1157
   },
   "sh20": {
@@ -281,12 +281,61 @@
   "model_mse_log": 0.1648975677587445,
   "baseline_mse_log": 0.2007310169292424,
   "mse_ratio": 0.8214852407033381,
-  "hac_t": 3.316054826616938,
+  "hac_t": 3.3160548266169374,
   "hours": 940,
   "reading_if_read_now": "PASS"
  },
  "pass_rule": "PASS if, over scored hours 2026-10-19 00:00 .. 2026-12-13 23:00 UTC, the model's pooled MSE-log is lower than the best free baseline's and the pooled Diebold-Mariano HAC t (lag 24) > 1.96; FAIL if not lower; else INDETERMINATE (needs >= 600 scored hours)",
  "last_forecasts": [
+  {
+   "target_hour_utc": "2026-12-25T14:00:00Z",
+   "events": [],
+   "on_time": true,
+   "pairs": {
+    "EURUSD": {
+     "model": 9.083,
+     "atr": 8.234,
+     "sh20": 16.91,
+     "actual": null
+    },
+    "GBPUSD": {
+     "model": 11.408,
+     "atr": 13.878,
+     "sh20": 19.985,
+     "actual": null
+    },
+    "USDJPY": {
+     "model": 23.602,
+     "atr": 8.865,
+     "sh20": 17.749,
+     "actual": null
+    },
+    "USDCHF": {
+     "model": 10.036,
+     "atr": 9.958,
+     "sh20": 17.212,
+     "actual": null
+    },
+    "AUDUSD": {
+     "model": 6.243,
+     "atr": 5.305,
+     "sh20": 13.72,
+     "actual": null
+    },
+    "USDCAD": {
+     "model": 38.502,
+     "atr": 10.787,
+     "sh20": 25.219,
+     "actual": null
+    },
+    "NZDUSD": {
+     "model": 5.906,
+     "atr": 4.449,
+     "sh20": 11.159,
+     "actual": null
+    }
+   }
+  },
   {
    "target_hour_utc": "2026-12-25T13:00:00Z",
    "events": [],
@@ -1411,57 +1460,6 @@
      "atr": 5.497,
      "sh20": 10.511,
      "actual": 14.9
-    }
-   }
-  },
-  {
-   "target_hour_utc": "2026-12-24T14:00:00Z",
-   "events": [
-    "ev_claims_post"
-   ],
-   "on_time": true,
-   "pairs": {
-    "EURUSD": {
-     "model": 11.615,
-     "atr": 7.621,
-     "sh20": 16.827,
-     "actual": 14.6
-    },
-    "GBPUSD": {
-     "model": 15.846,
-     "atr": 10.203,
-     "sh20": 19.473,
-     "actual": 30.4
-    },
-    "USDJPY": {
-     "model": 9.148,
-     "atr": 7.143,
-     "sh20": 17.541,
-     "actual": 11.1
-    },
-    "USDCHF": {
-     "model": 11.224,
-     "atr": 6.985,
-     "sh20": 16.851,
-     "actual": 22.0
-    },
-    "AUDUSD": {
-     "model": 8.616,
-     "atr": 5.82,
-     "sh20": 13.459,
-     "actual": 13.5
-    },
-    "USDCAD": {
-     "model": 15.382,
-     "atr": 8.322,
-     "sh20": 24.934,
-     "actual": 28.1
-    },
-    "NZDUSD": {
-     "model": 7.03,
-     "atr": 5.282,
-     "sh20": 11.068,
-     "actual": 11.6
     }
    }
   }
