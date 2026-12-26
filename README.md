@@ -20,7 +20,7 @@ ATR(14) on the hourly chart and the 20-day average range of the same hour.
 | file | SHA-256 |
 |---|---|
 | `model/coefficients.csv` | `21663b2aedcd6ecec87a6d13f482b4c4d87adb2ae261d1a9eb035a5c8d18ced4` |
-| `model/events_utc.csv` | `da1da082e25f011829ac4320144098b84dc82e891328ff31be8acef7bbb65e1b` |
+| `model/events_utc.csv` | `af49a4d6326e84af8862a6dc647f91a7f087b848aa566ba9f185bc3f84d53508` |
 
 Every forecast record carries both hashes. Check them yourself: `sha256sum model/coefficients.csv model/events_utc.csv`.
 

@@ -1,6 +1,7 @@
 # APXTT 12-event calendar for the live log (UTC release minute). Built 2026-10-17 from the macro-event-calendar skill
 # (official schedules; claims/ISM rule-based; BoJ time APPROXIMATE 11:45 JST) + SNB 2026-12-10 added by hand.
 # Frozen with the coefficients; changes only by a dated amendment and only for hours not yet forecast.
+# Amendment A3: rows from 2027 on replaced: ISM January moved to 5 Jan, PPI/BoE/SNB added, all 12 events to 2027-12-30.
 event,utc_time,provenance,status,note
 ism,2026-09-01 14:00,rule,released,RULE-BASED: first US business day
 boc,2026-09-02 13:45,archived,released,BoC 2026 schedule press release
@@ -55,23 +56,26 @@ claims,2026-12-17 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thurs
 boj,2026-12-18 02:45,archived,scheduled,BoJ MPM schedule (statement not yet out); APPROXIMATE: statement time varies ~11:30-13:00 JST
 claims,2026-12-24 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 claims,2026-12-31 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
-ism,2027-01-04 15:00,rule,scheduled,RULE-BASED: first US business day
+ism,2027-01-05 15:00,rule,scheduled,ISM report calendar: first US business day of the month; January the second
 claims,2027-01-07 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 nfp,2027-01-08 13:30,archived,scheduled,BLS schedule page
 cpi,2027-01-13 13:30,archived,scheduled,BLS schedule page
 claims,2027-01-14 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+ppi,2027-01-14 13:30,archived,scheduled,BLS schedule page
 claims,2027-01-21 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 boj,2027-01-22 02:45,archived,scheduled,BoJ MPM schedule (statement not yet out); APPROXIMATE: statement time varies ~11:30-13:00 JST
 boc,2027-01-27 14:45,archived,scheduled,BoC 2027 schedule press release
 fomc,2027-01-27 19:00,archived,scheduled,Fed meeting calendar; statement; press conference 14:30
 claims,2027-01-28 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 ism,2027-02-01 15:00,rule,scheduled,RULE-BASED: first US business day
+boe,2027-02-04 12:00,archived,scheduled,BoE news release 'MPC dates for 2027' (17 Sep 2026)
 ecb,2027-02-04 13:15,archived,scheduled,GC meeting calendar; decision; press conference 14:45
 claims,2027-02-04 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 nfp,2027-02-05 13:30,archived,scheduled,BLS schedule page
 rba,2027-02-09 03:30,archived,scheduled,RBA board meeting schedule
 claims,2027-02-11 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 cpi,2027-02-11 13:30,archived,scheduled,BLS schedule page
+ppi,2027-02-12 13:30,archived,scheduled,BLS schedule page
 claims,2027-02-18 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 claims,2027-02-25 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 ism,2027-03-01 15:00,rule,scheduled,RULE-BASED: first US business day
@@ -80,8 +84,11 @@ claims,2027-03-04 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thurs
 nfp,2027-03-05 13:30,archived,scheduled,BLS schedule page
 cpi,2027-03-10 13:30,archived,scheduled,BLS schedule page
 claims,2027-03-11 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+ppi,2027-03-12 13:30,archived,scheduled,BLS schedule page
 fomc,2027-03-17 18:00,archived,scheduled,Fed meeting calendar; statement; press conference 14:30
 boj,2027-03-18 02:45,archived,scheduled,BoJ MPM schedule (statement not yet out); APPROXIMATE: statement time varies ~11:30-13:00 JST
+snb,2027-03-18 08:30,archived,scheduled,SNB event schedule page (fetched 2026-10-24)
+boe,2027-03-18 12:00,archived,scheduled,BoE news release 'MPC dates for 2027' (17 Sep 2026)
 claims,2027-03-18 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 ecb,2027-03-18 13:15,archived,scheduled,GC meeting calendar; decision; press conference 14:45
 rba,2027-03-23 03:30,archived,scheduled,RBA board meeting schedule
@@ -91,11 +98,13 @@ ism,2027-04-01 14:00,rule,scheduled,RULE-BASED: first US business day
 nfp,2027-04-02 12:30,archived,scheduled,BLS schedule page
 claims,2027-04-08 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 cpi,2027-04-13 12:30,archived,scheduled,BLS schedule page
+ppi,2027-04-14 12:30,archived,scheduled,BLS schedule page
 claims,2027-04-15 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 claims,2027-04-22 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 boj,2027-04-28 02:45,archived,scheduled,BoJ MPM schedule (statement not yet out); APPROXIMATE: statement time varies ~11:30-13:00 JST
 boc,2027-04-28 13:45,archived,scheduled,BoC 2027 schedule press release
 fomc,2027-04-28 18:00,archived,scheduled,Fed meeting calendar; statement; press conference 14:30
+boe,2027-04-29 11:00,archived,scheduled,BoE news release 'MPC dates for 2027' (17 Sep 2026)
 ecb,2027-04-29 12:15,archived,scheduled,GC meeting calendar; decision; press conference 14:45
 claims,2027-04-29 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 ism,2027-05-03 14:00,rule,scheduled,RULE-BASED: first US business day
@@ -104,6 +113,7 @@ claims,2027-05-06 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thurs
 nfp,2027-05-07 12:30,archived,scheduled,BLS schedule page
 cpi,2027-05-12 12:30,archived,scheduled,BLS schedule page
 claims,2027-05-13 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+ppi,2027-05-13 12:30,archived,scheduled,BLS schedule page
 claims,2027-05-20 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 claims,2027-05-27 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 ism,2027-06-01 14:00,rule,scheduled,RULE-BASED: first US business day
@@ -115,6 +125,85 @@ ecb,2027-06-10 12:15,archived,scheduled,GC meeting calendar; decision; press con
 claims,2027-06-10 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 cpi,2027-06-10 12:30,archived,scheduled,BLS schedule page
 boj,2027-06-11 02:45,archived,scheduled,BoJ MPM schedule (statement not yet out); APPROXIMATE: statement time varies ~11:30-13:00 JST
+ppi,2027-06-11 12:30,archived,scheduled,BLS schedule page
+boe,2027-06-17 11:00,archived,scheduled,BoE news release 'MPC dates for 2027' (17 Sep 2026)
 claims,2027-06-17 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
 rba,2027-06-22 04:30,archived,scheduled,RBA board meeting schedule
+snb,2027-06-24 07:30,archived,scheduled,SNB event schedule page (fetched 2026-10-24)
 claims,2027-06-24 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+claims,2027-07-01 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+ism,2027-07-01 14:00,rule,scheduled,RULE-BASED: first US business day
+nfp,2027-07-02 12:30,archived,scheduled,BLS schedule page
+claims,2027-07-08 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+cpi,2027-07-14 12:30,archived,scheduled,BLS schedule page
+claims,2027-07-15 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+ppi,2027-07-15 12:30,archived,scheduled,BLS schedule page
+boc,2027-07-21 13:45,archived,scheduled,BoC 2027 schedule press release
+boj,2027-07-22 02:45,archived,scheduled,BoJ MPM schedule (statement not yet out); APPROXIMATE: statement time varies ~11:30-13:00 JST
+ecb,2027-07-22 12:15,archived,scheduled,GC meeting calendar; decision; press conference 14:45
+claims,2027-07-22 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+fomc,2027-07-28 18:00,archived,scheduled,Fed meeting calendar; statement; press conference 14:30
+boe,2027-07-29 11:00,archived,scheduled,BoE news release 'MPC dates for 2027' (17 Sep 2026)
+claims,2027-07-29 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+ism,2027-08-02 14:00,rule,scheduled,RULE-BASED: first US business day
+claims,2027-08-05 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+nfp,2027-08-06 12:30,archived,scheduled,BLS schedule page
+rba,2027-08-10 04:30,archived,scheduled,RBA board meeting schedule
+ppi,2027-08-10 12:30,archived,scheduled,BLS schedule page
+cpi,2027-08-11 12:30,archived,scheduled,BLS schedule page
+claims,2027-08-12 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+claims,2027-08-19 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+claims,2027-08-26 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+ism,2027-09-01 14:00,rule,scheduled,RULE-BASED: first US business day
+claims,2027-09-02 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+nfp,2027-09-03 12:30,archived,scheduled,BLS schedule page
+boc,2027-09-08 13:45,archived,scheduled,BoC 2027 schedule press release
+ecb,2027-09-09 12:15,archived,scheduled,GC meeting calendar; decision; press conference 14:45
+claims,2027-09-09 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+ppi,2027-09-10 12:30,archived,scheduled,BLS schedule page
+cpi,2027-09-14 12:30,archived,scheduled,BLS schedule page
+fomc,2027-09-15 18:00,archived,scheduled,Fed meeting calendar; statement; press conference 14:30
+boe,2027-09-16 11:00,archived,scheduled,BoE news release 'MPC dates for 2027' (17 Sep 2026)
+claims,2027-09-16 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+boj,2027-09-22 02:45,archived,scheduled,BoJ MPM schedule (statement not yet out); APPROXIMATE: statement time varies ~11:30-13:00 JST
+snb,2027-09-23 07:30,archived,scheduled,SNB event schedule page (fetched 2026-10-24)
+claims,2027-09-23 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+rba,2027-09-28 04:30,archived,scheduled,RBA board meeting schedule
+claims,2027-09-30 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+ism,2027-10-01 14:00,rule,scheduled,RULE-BASED: first US business day
+claims,2027-10-07 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+nfp,2027-10-08 12:30,archived,scheduled,BLS schedule page
+claims,2027-10-14 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+cpi,2027-10-14 12:30,archived,scheduled,BLS schedule page
+ppi,2027-10-15 12:30,archived,scheduled,BLS schedule page
+claims,2027-10-21 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+boc,2027-10-27 13:45,archived,scheduled,BoC 2027 schedule press release
+ecb,2027-10-28 12:15,archived,scheduled,GC meeting calendar; decision; press conference 14:45
+claims,2027-10-28 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+boj,2027-10-29 02:45,archived,scheduled,BoJ MPM schedule (statement not yet out); APPROXIMATE: statement time varies ~11:30-13:00 JST
+ism,2027-11-01 14:00,rule,scheduled,RULE-BASED: first US business day
+rba,2027-11-02 03:30,archived,scheduled,RBA board meeting schedule
+boe,2027-11-04 12:00,archived,scheduled,BoE news release 'MPC dates for 2027' (17 Sep 2026)
+claims,2027-11-04 12:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+nfp,2027-11-05 12:30,archived,scheduled,BLS schedule page
+claims,2027-11-10 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+cpi,2027-11-10 13:30,archived,scheduled,BLS schedule page
+ppi,2027-11-12 13:30,archived,scheduled,BLS schedule page
+fomc,2027-11-17 19:00,archived,scheduled,Fed meeting calendar; statement; press conference 14:30
+claims,2027-11-18 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+claims,2027-11-24 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+ism,2027-12-01 15:00,rule,scheduled,RULE-BASED: first US business day
+claims,2027-12-02 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+nfp,2027-12-03 13:30,archived,scheduled,BLS schedule page
+boc,2027-12-08 14:45,archived,scheduled,BoC 2027 schedule press release
+claims,2027-12-09 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+cpi,2027-12-10 13:30,archived,scheduled,BLS schedule page
+rba,2027-12-14 03:30,archived,scheduled,RBA board meeting schedule
+ppi,2027-12-15 13:30,archived,scheduled,BLS schedule page
+snb,2027-12-16 08:30,archived,scheduled,SNB event schedule page (fetched 2026-10-24)
+boe,2027-12-16 12:00,archived,scheduled,BoE news release 'MPC dates for 2027' (17 Sep 2026)
+ecb,2027-12-16 13:15,archived,scheduled,GC meeting calendar; decision; press conference 14:45
+claims,2027-12-16 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+boj,2027-12-17 02:45,archived,scheduled,BoJ MPM schedule (statement not yet out); APPROXIMATE: statement time varies ~11:30-13:00 JST
+claims,2027-12-23 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"
+claims,2027-12-30 13:30,rule,scheduled,"RULE-BASED: Thursday, Wednesday if Thursday is a US federal holiday"

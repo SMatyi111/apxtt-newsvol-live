@@ -66,3 +66,19 @@ onto Node 24. To keep the runner from changing under the live log, both workflow
 and the actions move to their Node 24 majors: checkout v5, setup-python v6 (Python stays 3.12), cache restore/save v5,
 upload-artifact v6. The model, frozen files, scoring, timing rule and PASS/FAIL rules are unchanged. A cache miss
 only means the raw Dukascopy files are fetched again.
+
+## A3 (2026-12-26T13:43Z; event file only, PREREGISTRATION.md section 8; written while live outcomes exist)
+
+`model/events_utc.csv` had a wrong row and gaps from January 2027 on. Every changed hour lies at least 24 h after the
+push of this amendment; no hour already forecast is touched.
+- *ISM manufacturing in January:* it is released on the second business day in January (ISM report calendar), not on the
+  first. Row 2027-01-04 15:00 UTC is replaced by 2027-01-05 15:00 UTC.
+- *Missing releases:* there were no 2027 rows for US PPI, the Bank of England and the SNB. Added from the official
+  schedules (BLS, Bank of England, SNB).
+- *End of the file:* it ended on 2027-06-24. All 12 events now run to 2027-12-30. FOMC follows the calendar the Fed revised
+  on 2026-11-12: the last decision of 2027 is on 17 November, and the meeting of 26-27 October has no decision.
+- New SHA-256 of `model/events_utc.csv`: `af49a4d6326e84af8862a6dc647f91a7f087b848aa566ba9f185bc3f84d53508`. Records written before this
+  amendment carry the old one, `da1da082e25f011829ac4320144098b84dc82e891328ff31be8acef7bbb65e1b`. `confirm/replay_sealed.py`
+  keeps the old value: it belongs to a finished one-shot reading.
+
+The model, the coefficients, the scoring, the timing rule and the PASS/FAIL rules are unchanged.
