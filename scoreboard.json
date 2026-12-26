@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-26T11:20:40Z",
+ "generated_utc": "2026-12-26T13:45:28Z",
  "log_start_utc": "2026-10-19T00:00:00Z",
  "first_formal_read_utc": "2026-12-14T00:00:00Z",
  "pairs": [
@@ -12,7 +12,7 @@
   "NZDUSD"
  ],
  "coefficients_sha256": "21663b2aedcd6ecec87a6d13f482b4c4d87adb2ae261d1a9eb035a5c8d18ced4",
- "events_sha256": "da1da082e25f011829ac4320144098b84dc82e891328ff31be8acef7bbb65e1b",
+ "events_sha256": "af49a4d6326e84af8862a6dc647f91a7f087b848aa566ba9f185bc3f84d53508",
  "chains_ok": {
   "forecasts": true,
   "realized": true
