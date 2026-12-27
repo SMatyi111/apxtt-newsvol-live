@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27T23:14:19Z",
+ "generated_utc": "2026-12-27T23:19:22Z",
  "log_start_utc": "2026-10-19T00:00:00Z",
  "first_formal_read_utc": "2026-12-14T00:00:00Z",
  "pairs": [
@@ -394,43 +394,43 @@
      "model": 5.742,
      "atr": 8.234,
      "sh20": 6.444,
-     "actual": null
+     "actual": 9.3
     },
     "GBPUSD": {
      "model": 8.279,
      "atr": 13.878,
      "sh20": 9.091,
-     "actual": null
+     "actual": 14.2
     },
     "USDJPY": {
      "model": 16.32,
      "atr": 8.865,
      "sh20": 11.118,
-     "actual": null
+     "actual": 9.0
     },
     "USDCHF": {
      "model": 10.259,
      "atr": 9.958,
      "sh20": 12.152,
-     "actual": null
+     "actual": 21.2
     },
     "AUDUSD": {
      "model": 5.101,
      "atr": 5.305,
      "sh20": 7.81,
-     "actual": null
+     "actual": 22.1
     },
     "USDCAD": {
      "model": 23.483,
      "atr": 10.787,
      "sh20": 10.732,
-     "actual": null
+     "actual": 11.6
     },
     "NZDUSD": {
      "model": 5.926,
      "atr": 4.449,
      "sh20": 8.968,
-     "actual": null
+     "actual": 8.5
     }
    }
   },
