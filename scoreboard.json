@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T19:45:35Z",
+ "generated_utc": "2027-01-01T20:23:14Z",
  "log_start_utc": "2026-10-19T00:00:00Z",
  "first_formal_read_utc": "2026-12-14T00:00:00Z",
  "pairs": [
@@ -17,7 +17,7 @@
   "forecasts": true,
   "realized": true
  },
- "forecast_hours": 1306,
+ "forecast_hours": 1307,
  "late_hours": 0,
  "hours_without_receipt": 1,
  "status": "live",
@@ -35,7 +35,7 @@
   },
   "atr": {
    "mse_log": 0.26903195983348355,
-   "qlike": 0.8359612964567321,
+   "qlike": 0.835961296456732,
    "mae_pips": 4.696879034428055,
    "hit25": 0.3883918329892177
   },
@@ -81,7 +81,7 @@
   },
   "atr": {
    "mse_log": 0.6156732966760566,
-   "qlike": 2.774019434730644,
+   "qlike": 2.7740194347306435,
    "mae_pips": 11.843695706968068,
    "hit25": 0.13333333333333333
   },
@@ -197,7 +197,7 @@
    },
    "atr": {
     "mse_log": 0.24418425806749022,
-    "qlike": 0.6980301675467913,
+    "qlike": 0.6980301675467911,
     "mae_pips": 3.713064926649526,
     "hit25": 0.3937449879711307
    },
@@ -258,7 +258,7 @@
  "dm_pooled_mse_log": {
   "atr": {
    "mean_diff": 0.10733047720967397,
-   "hac_t_lag24": 14.706439987787691,
+   "hac_t_lag24": 14.706439987787693,
    "n_hours": 1252
   },
   "sh20": {
@@ -281,12 +281,61 @@
   "model_mse_log": 0.1648975677587445,
   "baseline_mse_log": 0.2007310169292424,
   "mse_ratio": 0.8214852407033381,
-  "hac_t": 3.316054826616938,
+  "hac_t": 3.3160548266169374,
   "hours": 940,
   "reading_if_read_now": "PASS"
  },
  "pass_rule": "PASS if, over scored hours 2026-10-19 00:00 .. 2026-12-13 23:00 UTC, the model's pooled MSE-log is lower than the best free baseline's and the pooled Diebold-Mariano HAC t (lag 24) > 1.96; FAIL if not lower; else INDETERMINATE (needs >= 600 scored hours)",
  "last_forecasts": [
+  {
+   "target_hour_utc": "2027-01-01T21:00:00Z",
+   "events": [],
+   "on_time": true,
+   "pairs": {
+    "EURUSD": {
+     "model": 4.336,
+     "atr": 11.012,
+     "sh20": 5.336,
+     "actual": null
+    },
+    "GBPUSD": {
+     "model": 5.868,
+     "atr": 13.318,
+     "sh20": 6.179,
+     "actual": null
+    },
+    "USDJPY": {
+     "model": 5.539,
+     "atr": 8.66,
+     "sh20": 6.825,
+     "actual": null
+    },
+    "USDCHF": {
+     "model": 5.111,
+     "atr": 10.131,
+     "sh20": 4.944,
+     "actual": null
+    },
+    "AUDUSD": {
+     "model": 3.83,
+     "atr": 7.895,
+     "sh20": 4.704,
+     "actual": null
+    },
+    "USDCAD": {
+     "model": 9.868,
+     "atr": 13.039,
+     "sh20": 9.172,
+     "actual": null
+    },
+    "NZDUSD": {
+     "model": 3.851,
+     "atr": 6.993,
+     "sh20": 3.711,
+     "actual": null
+    }
+   }
+  },
   {
    "target_hour_utc": "2027-01-01T20:00:00Z",
    "events": [],
@@ -1411,55 +1460,6 @@
      "atr": 7.259,
      "sh20": 8.853,
      "actual": null
-    }
-   }
-  },
-  {
-   "target_hour_utc": "2026-12-31T21:00:00Z",
-   "events": [],
-   "on_time": true,
-   "pairs": {
-    "EURUSD": {
-     "model": 5.113,
-     "atr": 11.785,
-     "sh20": 5.201,
-     "actual": 6.0
-    },
-    "GBPUSD": {
-     "model": 6.324,
-     "atr": 14.473,
-     "sh20": 6.118,
-     "actual": 4.5
-    },
-    "USDJPY": {
-     "model": 4.979,
-     "atr": 9.329,
-     "sh20": 6.852,
-     "actual": 4.4
-    },
-    "USDCHF": {
-     "model": 5.657,
-     "atr": 11.205,
-     "sh20": 4.928,
-     "actual": 3.1
-    },
-    "AUDUSD": {
-     "model": 3.99,
-     "atr": 8.354,
-     "sh20": 4.458,
-     "actual": 7.4
-    },
-    "USDCAD": {
-     "model": 9.203,
-     "atr": 13.576,
-     "sh20": 9.04,
-     "actual": 11.4
-    },
-    "NZDUSD": {
-     "model": 3.867,
-     "atr": 7.533,
-     "sh20": 3.641,
-     "actual": 4.0
     }
    }
   }
